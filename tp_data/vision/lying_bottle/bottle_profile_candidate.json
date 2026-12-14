@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "kind": "measured_body_cap_profile_candidate",
+  "candidate_only": true,
+  "robot_motion": false,
+  "applied_to_moveit": false,
+  "physical_review_required": true,
+  "frame": "tool0",
+  "source": "Previously supplied 128 mm bottle, 40 mm body, 26 mm cap, 25 mm cap length",
+  "components": [
+    {
+      "name": "bottle_body_and_unmeasured_shoulder",
+      "primitive": "cylinder",
+      "dimensions_m": [
+        0.10700000000000001,
+        0.022000000000000002
+      ],
+      "T_tool0_shape": [
+        [
+          -0.0002610777906794648,
+          0.000466659526547547,
+          -0.9999998570336266,
+          0.06892883270295769
+        ],
+        [
+          0.000466659526547547,
+          0.9999997822857267,
+          0.0004665376572101137,
+          0.0008495324328451389
+        ],
+        [
+          0.9999998570336266,
+          -0.0004665376572101137,
+          -0.000261295504952741,
+          0.14653084448575898
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "measured_cap",
+      "primitive": "cylinder",
+      "dimensions_m": [
+        0.029000000000000005,
+        0.015000000000000001
+      ],
+      "T_tool0_shape": [
+        [
+          -0.0002610777906794648,
+          0.000466659526547547,
+          -0.9999998570336266,
+          0.004928841852805586
+        ],
+        [
+          0.000466659526547547,
+          0.9999997822857267,
+          0.0004665376572101137,
+          0.0008793908429065862
+        ],
+        [
+          0.9999998570336266,
+          -0.0004665376572101137,
+          -0.000261295504952741,
+          0.146514121573442
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "shoulder_policy": "Full body diameter up to measured cap boundary; no inferred taper",
+  "release_clearance_validated": false
+}

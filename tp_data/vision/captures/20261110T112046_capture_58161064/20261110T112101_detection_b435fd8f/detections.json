@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "robot_motion": false,
+  "depth_used": false,
+  "capture_directory": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/captures/20261110T112046_capture_58161064",
+  "image_sha256": "7147ac0106b182e55c9cd749dee4a0f2f299ad39c8fe07c36fd92fd22f48fefd",
+  "camera_frame": "camera_color_optical_frame",
+  "dictionary": "DICT_4X4_50",
+  "marker_black_square_side_m": 0.079,
+  "markers": [],
+  "pose_convention": "T_camera_marker maps marker coordinates into RGB optical coordinates",
+  "pose_warning": "Planar pose candidates are ambiguous; reprojection alone is not validation. No hand-eye transform or robot target is computed."
+}

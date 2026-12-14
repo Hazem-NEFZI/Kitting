@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "outcome": "stopped",
+  "failure": "UR program, mode, or safety state is not ready",
+  "started_at_unix_s": 1794828408.211057,
+  "elapsed_s": 2.8659794949999196,
+  "sequence_elapsed_s": null,
+  "execute_requested": true,
+  "visual_align": true,
+  "horizontal_plane": true,
+  "recipe": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/kitting/recipe_horizontal.json",
+  "recipe_sha256": "b5d099e4f9381e7eaa77b3bcc51000fee193aa31f0a92aff254bb1cd7cf385c6",
+  "scene": null,
+  "planned_tool_targets_m": {},
+  "events": [],
+  "physical_success_verified": false
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "camera_model": "D435",
+  "source": "https://raw.githubusercontent.com/IntelRealSense/realsense-ros/ros2-development/realsense2_description/urdf/_d435.urdf.xacro",
+  "source_checked_date": "2026-11-26",
+  "description": "Nominal manufacturer housing and frame geometry; not a new measurement of the mounted unit.",
+  "body_dimensions_camera_link_m": [0.02505, 0.09, 0.025],
+  "body_centre_camera_link_m": [-0.008225, -0.0175, 0.0],
+  "T_camera_link_color_optical": [
+    [0.0, 0.0, 1.0, 0.0],
+    [-1.0, 0.0, 0.0, 0.015],
+    [0.0, -1.0, 0.0, 0.0],
+    [0.0, 0.0, 0.0, 1.0]
+  ]
+}

@@ -1,0 +1,3905 @@
+{
+  "robot_motion": false,
+  "samples": [
+    {
+      "image_stamp_ns": 1792748666483267090,
+      "position_error_mm": 10.605310640790442,
+      "orientation_error_deg": 1.4720414525415386,
+      "corner_rms_px": 3.311014186683825,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6598695824983829,
+        "median_rms_px": 0.6218408672458063,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748666516624023,
+      "position_error_mm": 10.502672244969897,
+      "orientation_error_deg": 1.4539161196172485,
+      "corner_rms_px": 3.320012305408434,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5912985468757676,
+        "median_rms_px": 0.6210798577041773,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748666549980713,
+      "position_error_mm": 10.54041981459188,
+      "orientation_error_deg": 1.4643361083469615,
+      "corner_rms_px": 3.3236487029083177,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6425670128085631,
+        "median_rms_px": 0.6194168614041898,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748666583337646,
+      "position_error_mm": 10.869974923300592,
+      "orientation_error_deg": 1.5085184196307655,
+      "corner_rms_px": 3.288105479485578,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6448132446695817,
+        "median_rms_px": 0.6121850254713583,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748666616694336,
+      "position_error_mm": 10.58995729073741,
+      "orientation_error_deg": 1.4695394087490146,
+      "corner_rms_px": 3.40206646351809,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3780829479022477,
+        "median_rms_px": 0.6194074314820124,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748666650051270,
+      "position_error_mm": 10.318292912612563,
+      "orientation_error_deg": 1.4317113802085955,
+      "corner_rms_px": 3.3926040478262407,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3925936574405095,
+        "median_rms_px": 0.5946237238377694,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748666683407959,
+      "position_error_mm": 10.255802576884935,
+      "orientation_error_deg": 1.420985453648651,
+      "corner_rms_px": 3.4004400643873267,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.38445665381300986,
+        "median_rms_px": 0.596510892357746,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748666716764893,
+      "position_error_mm": 10.247146515444403,
+      "orientation_error_deg": 1.4208227586723337,
+      "corner_rms_px": 3.4249625653865277,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3704225930693711,
+        "median_rms_px": 0.5985670297961853,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748666750121582,
+      "position_error_mm": 10.232484764047244,
+      "orientation_error_deg": 1.4192584506031942,
+      "corner_rms_px": 3.3381875212174252,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5848907849791143,
+        "median_rms_px": 0.5848907849791143,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748666783478516,
+      "position_error_mm": 10.244493754432106,
+      "orientation_error_deg": 1.4234978624881813,
+      "corner_rms_px": 3.333517602934382,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6902231240237255,
+        "median_rms_px": 0.5841199874590474,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748666816835205,
+      "position_error_mm": 10.364199994866029,
+      "orientation_error_deg": 1.4375325019615046,
+      "corner_rms_px": 3.303551186671197,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6663554742299842,
+        "median_rms_px": 0.5836946420848254,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748666850192139,
+      "position_error_mm": 9.974884193518495,
+      "orientation_error_deg": 1.3819040411796069,
+      "corner_rms_px": 3.4327529678119992,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3585771909946576,
+        "median_rms_px": 0.3911414031705157,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748666883549072,
+      "position_error_mm": 9.899151048883978,
+      "orientation_error_deg": 1.3704617770211045,
+      "corner_rms_px": 3.344742905667,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6330490705844855,
+        "median_rms_px": 0.3915545041713481,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748666916905762,
+      "position_error_mm": 10.11957092993528,
+      "orientation_error_deg": 1.404211046683817,
+      "corner_rms_px": 3.350886480130004,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.624468938605996,
+        "median_rms_px": 0.5884468124578565,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748666950262695,
+      "position_error_mm": 10.255338688922567,
+      "orientation_error_deg": 1.4202212898840672,
+      "corner_rms_px": 3.352321967125498,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5358999123879183,
+        "median_rms_px": 0.5849830150431644,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748666983619629,
+      "position_error_mm": 10.45694463634517,
+      "orientation_error_deg": 1.450607484622376,
+      "corner_rms_px": 3.342469591678754,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5905651040601411,
+        "median_rms_px": 0.5905651040601411,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667016976563,
+      "position_error_mm": 10.406734392733828,
+      "orientation_error_deg": 1.441173058707484,
+      "corner_rms_px": 3.4153079456188937,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3503707535286268,
+        "median_rms_px": 0.5899826104264595,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667050333252,
+      "position_error_mm": 10.508629447538487,
+      "orientation_error_deg": 1.4544688279785496,
+      "corner_rms_px": 3.3707236198022748,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5931310959666914,
+        "median_rms_px": 0.5931310959666914,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667083690186,
+      "position_error_mm": 10.290898454285287,
+      "orientation_error_deg": 1.42480176595509,
+      "corner_rms_px": 3.407978339241254,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.36966201759632117,
+        "median_rms_px": 0.5968532552414779,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667117047119,
+      "position_error_mm": 10.314698439638152,
+      "orientation_error_deg": 1.428210418035511,
+      "corner_rms_px": 3.325308033625059,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6616420289950082,
+        "median_rms_px": 0.5975394522110047,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667150403809,
+      "position_error_mm": 10.62744931680745,
+      "orientation_error_deg": 1.4751672974960695,
+      "corner_rms_px": 3.323442045901059,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5854230184261686,
+        "median_rms_px": 0.5896232672354977,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667183760742,
+      "position_error_mm": 10.774739390547724,
+      "orientation_error_deg": 1.4926449231361731,
+      "corner_rms_px": 3.3419447306178984,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6237137008197319,
+        "median_rms_px": 0.5891016422233489,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667217117676,
+      "position_error_mm": 10.791680093489024,
+      "orientation_error_deg": 1.494900413133686,
+      "corner_rms_px": 3.356066409576214,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5879630302390112,
+        "median_rms_px": 0.5879630302390112,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667250474609,
+      "position_error_mm": 10.856446625298696,
+      "orientation_error_deg": 1.5058629301582107,
+      "corner_rms_px": 3.322123510050943,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6058192546763366,
+        "median_rms_px": 0.5906351094080882,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667283831299,
+      "position_error_mm": 10.912817664944155,
+      "orientation_error_deg": 1.513675382479867,
+      "corner_rms_px": 3.3423101619381916,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5489695660632006,
+        "median_rms_px": 0.5862499409712382,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667317188232,
+      "position_error_mm": 10.969091094522572,
+      "orientation_error_deg": 1.5232561408551333,
+      "corner_rms_px": 3.4238141481035718,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3725689005430219,
+        "median_rms_px": 0.5865977882476927,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667350545166,
+      "position_error_mm": 10.912167082341949,
+      "orientation_error_deg": 1.515659140460851,
+      "corner_rms_px": 3.3442763719218638,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5926866675936631,
+        "median_rms_px": 0.5868523023180169,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667383902100,
+      "position_error_mm": 11.175406466771433,
+      "orientation_error_deg": 1.550256824557848,
+      "corner_rms_px": 3.3167061072632307,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6288608127188994,
+        "median_rms_px": 0.5855870812535067,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667417259033,
+      "position_error_mm": 10.860684940565775,
+      "orientation_error_deg": 1.5115835706814638,
+      "corner_rms_px": 3.3923405596043983,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4272971080510333,
+        "median_rms_px": 0.584844725209536,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667450615723,
+      "position_error_mm": 10.634036632769378,
+      "orientation_error_deg": 1.4746764607847076,
+      "corner_rms_px": 3.4073434843156827,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.39879050112872616,
+        "median_rms_px": 0.5896322479006549,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667483972656,
+      "position_error_mm": 10.496539285850215,
+      "orientation_error_deg": 1.456822953416217,
+      "corner_rms_px": 3.3277380608858236,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6154729087159658,
+        "median_rms_px": 0.590998163936074,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667517329590,
+      "position_error_mm": 10.119501308266166,
+      "orientation_error_deg": 1.4033868020364109,
+      "corner_rms_px": 3.4025599534669966,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3259576031310831,
+        "median_rms_px": 0.5595822836162911,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667550686523,
+      "position_error_mm": 10.078400752352906,
+      "orientation_error_deg": 1.3973360696675656,
+      "corner_rms_px": 3.3153238201835933,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.598363962863168,
+        "median_rms_px": 0.5605121662078976,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667584043457,
+      "position_error_mm": 10.032393938402548,
+      "orientation_error_deg": 1.3900947485843846,
+      "corner_rms_px": 3.3251547640931047,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6151972387225481,
+        "median_rms_px": 0.5990217504694674,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667617400146,
+      "position_error_mm": 10.199505509230244,
+      "orientation_error_deg": 1.4144097350246063,
+      "corner_rms_px": 3.325673478093591,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5488264070198684,
+        "median_rms_px": 0.5912548888016594,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667650757080,
+      "position_error_mm": 10.237974991627524,
+      "orientation_error_deg": 1.4200545940316684,
+      "corner_rms_px": 3.311393356891539,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5834669366657824,
+        "median_rms_px": 0.5834669366657824,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667684114014,
+      "position_error_mm": 10.217963559966758,
+      "orientation_error_deg": 1.4199284340155587,
+      "corner_rms_px": 3.3345470083537374,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6131285441811007,
+        "median_rms_px": 0.5860920286252496,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667717470947,
+      "position_error_mm": 10.27674607226656,
+      "orientation_error_deg": 1.4265703181537552,
+      "corner_rms_px": 3.413726765573679,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.39164688161042416,
+        "median_rms_px": 0.5864141667299708,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667750827881,
+      "position_error_mm": 10.211965088642383,
+      "orientation_error_deg": 1.4168223781349398,
+      "corner_rms_px": 3.3993892301062867,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3853170653729577,
+        "median_rms_px": 0.5883876442817787,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667784184570,
+      "position_error_mm": 10.23717945096588,
+      "orientation_error_deg": 1.4181148515907942,
+      "corner_rms_px": 3.316333503589806,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6051130451948986,
+        "median_rms_px": 0.5864941855939736,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667817541504,
+      "position_error_mm": 10.676979322302119,
+      "orientation_error_deg": 1.4812171995271703,
+      "corner_rms_px": 3.334374931908034,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.630493420673679,
+        "median_rms_px": 0.5866417800529081,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667850898438,
+      "position_error_mm": 10.745662436334076,
+      "orientation_error_deg": 1.4916241747091905,
+      "corner_rms_px": 3.31831133965468,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5961507577250463,
+        "median_rms_px": 0.5961507577250463,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667884255371,
+      "position_error_mm": 10.739310499891515,
+      "orientation_error_deg": 1.4885231459780603,
+      "corner_rms_px": 3.3402251430645955,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.573656979521163,
+        "median_rms_px": 0.5771099118617012,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667917612305,
+      "position_error_mm": 10.376885228623797,
+      "orientation_error_deg": 1.4394911363808565,
+      "corner_rms_px": 3.4225085022289443,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3456004674289828,
+        "median_rms_px": 0.5872335981021746,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667950969238,
+      "position_error_mm": 10.339363400542082,
+      "orientation_error_deg": 1.433506561047785,
+      "corner_rms_px": 3.287579775923927,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6934996115130253,
+        "median_rms_px": 0.6058088735093384,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748667984326172,
+      "position_error_mm": 10.088017521714148,
+      "orientation_error_deg": 1.39822003627555,
+      "corner_rms_px": 3.4146559286218334,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3741276852074127,
+        "median_rms_px": 0.5875570126324577,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668017683105,
+      "position_error_mm": 10.064089731307156,
+      "orientation_error_deg": 1.3969296669315137,
+      "corner_rms_px": 3.3930838888422263,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.39343274279450446,
+        "median_rms_px": 0.5900083921732235,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668051040039,
+      "position_error_mm": 10.320760347193923,
+      "orientation_error_deg": 1.4325622905326751,
+      "corner_rms_px": 3.322533073784867,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6915407174161208,
+        "median_rms_px": 0.603940842513942,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668084396973,
+      "position_error_mm": 10.317068907883598,
+      "orientation_error_deg": 1.4293891723527128,
+      "corner_rms_px": 3.3293970933754875,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.622837213674058,
+        "median_rms_px": 0.6043939422817604,
+        "evaluations": 3
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668117753906,
+      "position_error_mm": 10.030157770302676,
+      "orientation_error_deg": 1.390606977394981,
+      "corner_rms_px": 3.4425572458973206,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3733392795620977,
+        "median_rms_px": 0.5878920963487606,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668151110840,
+      "position_error_mm": 10.112074750050605,
+      "orientation_error_deg": 1.4023247126116494,
+      "corner_rms_px": 3.324688132633375,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6532459317260072,
+        "median_rms_px": 0.5889122727940782,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668184467773,
+      "position_error_mm": 10.091850742611065,
+      "orientation_error_deg": 1.3966929755017878,
+      "corner_rms_px": 3.341868190683228,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5699310119281131,
+        "median_rms_px": 0.5699310119281131,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668217824951,
+      "position_error_mm": 10.366266793861776,
+      "orientation_error_deg": 1.4394583223790929,
+      "corner_rms_px": 3.3402672797344026,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5786389944506539,
+        "median_rms_px": 0.5786389944506539,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668251181885,
+      "position_error_mm": 10.418968710170843,
+      "orientation_error_deg": 1.4472971045323806,
+      "corner_rms_px": 3.3060386229327707,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6379777065285824,
+        "median_rms_px": 0.578016282288717,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668284538818,
+      "position_error_mm": 10.645923435943146,
+      "orientation_error_deg": 1.473368510643364,
+      "corner_rms_px": 3.311651380323117,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6326369904873002,
+        "median_rms_px": 0.6150147049173077,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668317895752,
+      "position_error_mm": 11.021548529738963,
+      "orientation_error_deg": 1.5254921576142122,
+      "corner_rms_px": 3.338809672131661,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6018818848938143,
+        "median_rms_px": 0.6060803413616427,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668351252686,
+      "position_error_mm": 11.00045984496676,
+      "orientation_error_deg": 1.5275430834984112,
+      "corner_rms_px": 3.3418772603334492,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5887860774568745,
+        "median_rms_px": 0.6037967139642325,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668384609619,
+      "position_error_mm": 10.949354108374441,
+      "orientation_error_deg": 1.5165423561262843,
+      "corner_rms_px": 3.3196863963275622,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5898447535765642,
+        "median_rms_px": 0.5898447535765642,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668417966553,
+      "position_error_mm": 11.288226333217585,
+      "orientation_error_deg": 1.562723813444468,
+      "corner_rms_px": 3.340206785803665,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6348272839242088,
+        "median_rms_px": 0.5961543122514917,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668451323486,
+      "position_error_mm": 10.903676431595077,
+      "orientation_error_deg": 1.5104415031704979,
+      "corner_rms_px": 3.4229001908341163,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.38327927184951005,
+        "median_rms_px": 0.5887105354691877,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668484680420,
+      "position_error_mm": 10.879038008155115,
+      "orientation_error_deg": 1.5074182192511918,
+      "corner_rms_px": 3.339046509887902,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6088350635421953,
+        "median_rms_px": 0.6040118010816855,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668518037354,
+      "position_error_mm": 10.98437704431632,
+      "orientation_error_deg": 1.5192730047164498,
+      "corner_rms_px": 3.3219588440736123,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6196573002658187,
+        "median_rms_px": 0.6086803543990031,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668551394531,
+      "position_error_mm": 11.024421636345064,
+      "orientation_error_deg": 1.5252164533786197,
+      "corner_rms_px": 3.288757914148487,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7076353047931366,
+        "median_rms_px": 0.6087118950396293,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668584751465,
+      "position_error_mm": 10.753077869985345,
+      "orientation_error_deg": 1.488174777131223,
+      "corner_rms_px": 3.4190513850413162,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.376921061132515,
+        "median_rms_px": 0.6127256973331295,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668618108398,
+      "position_error_mm": 10.41612670003431,
+      "orientation_error_deg": 1.4435271471223832,
+      "corner_rms_px": 3.389804234013431,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.38593975049443807,
+        "median_rms_px": 0.6036049531309708,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668651465332,
+      "position_error_mm": 10.387038302250865,
+      "orientation_error_deg": 1.4411533275800799,
+      "corner_rms_px": 3.297695960039613,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6577484181208377,
+        "median_rms_px": 0.6227082743418402,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668684822266,
+      "position_error_mm": 10.423757565574242,
+      "orientation_error_deg": 1.4426578112772293,
+      "corner_rms_px": 3.312351829103362,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5836797209405505,
+        "median_rms_px": 0.6219333279277439,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668718179199,
+      "position_error_mm": 10.375023356372672,
+      "orientation_error_deg": 1.438155178182513,
+      "corner_rms_px": 3.328123147909871,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6082285010002819,
+        "median_rms_px": 0.6082285010002819,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668751536377,
+      "position_error_mm": 10.317827733515786,
+      "orientation_error_deg": 1.430617537771418,
+      "corner_rms_px": 3.407364992360015,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.37318293634902205,
+        "median_rms_px": 0.6099232154037505,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668784893311,
+      "position_error_mm": 10.312540981780662,
+      "orientation_error_deg": 1.4352456394022703,
+      "corner_rms_px": 3.32565119607047,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6754073260869611,
+        "median_rms_px": 0.6086819304956498,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668818250244,
+      "position_error_mm": 9.957923523961039,
+      "orientation_error_deg": 1.380974820489771,
+      "corner_rms_px": 3.4253369352249354,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.360449648869048,
+        "median_rms_px": 0.594381185469353,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668851607178,
+      "position_error_mm": 9.968928640764096,
+      "orientation_error_deg": 1.3833421096590235,
+      "corner_rms_px": 3.32820694958911,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6276139080049995,
+        "median_rms_px": 0.5941622652201947,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668884963867,
+      "position_error_mm": 9.851349539097761,
+      "orientation_error_deg": 1.3694782065474196,
+      "corner_rms_px": 3.4060493613582343,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3711924960418358,
+        "median_rms_px": 0.5944911992489907,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668918320801,
+      "position_error_mm": 10.071652254070905,
+      "orientation_error_deg": 1.3980544962615307,
+      "corner_rms_px": 3.361628802672929,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5800987103302874,
+        "median_rms_px": 0.5893589556416052,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668951677734,
+      "position_error_mm": 10.118434331496537,
+      "orientation_error_deg": 1.4013198166113434,
+      "corner_rms_px": 3.308564238022424,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6900600718999634,
+        "median_rms_px": 0.5895481284066602,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748668985034668,
+      "position_error_mm": 10.168909759163558,
+      "orientation_error_deg": 1.4086549921829399,
+      "corner_rms_px": 3.293603792819966,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6958033285460707,
+        "median_rms_px": 0.6125575774844771,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669018391602,
+      "position_error_mm": 10.247234584041877,
+      "orientation_error_deg": 1.4219327326956543,
+      "corner_rms_px": 3.323632851585425,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.669488468690365,
+        "median_rms_px": 0.6184198763288961,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669051748535,
+      "position_error_mm": 10.211124258845134,
+      "orientation_error_deg": 1.4150771944685254,
+      "corner_rms_px": 3.414820078462907,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3711837871252412,
+        "median_rms_px": 0.6192019407170277,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669085105225,
+      "position_error_mm": 10.292529477061533,
+      "orientation_error_deg": 1.4275218559335485,
+      "corner_rms_px": 3.323752446364848,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6386376865718835,
+        "median_rms_px": 0.6211248950880351,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669118462158,
+      "position_error_mm": 10.68466588465635,
+      "orientation_error_deg": 1.483402943088679,
+      "corner_rms_px": 3.369258842856693,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5582243470003239,
+        "median_rms_px": 0.609784877241171,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669151819092,
+      "position_error_mm": 10.53254819930983,
+      "orientation_error_deg": 1.4630233196498834,
+      "corner_rms_px": 3.3656312363699086,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5929372129252992,
+        "median_rms_px": 0.5929372129252992,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669185176025,
+      "position_error_mm": 10.589028897577558,
+      "orientation_error_deg": 1.4675388676038634,
+      "corner_rms_px": 3.4349133117955515,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.35852128213097256,
+        "median_rms_px": 0.5927429651595549,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669218532959,
+      "position_error_mm": 10.759919890940166,
+      "orientation_error_deg": 1.4900320424067721,
+      "corner_rms_px": 3.3602214180496217,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6053776075177955,
+        "median_rms_px": 0.6053776075177955,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669251889893,
+      "position_error_mm": 10.739764990618587,
+      "orientation_error_deg": 1.484075434340982,
+      "corner_rms_px": 3.3520026614112237,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6161316256186976,
+        "median_rms_px": 0.6042619616002646,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669285246582,
+      "position_error_mm": 10.717681804739565,
+      "orientation_error_deg": 1.4841325501498888,
+      "corner_rms_px": 3.3264382412943356,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5963649979690422,
+        "median_rms_px": 0.5963649979690422,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669318603516,
+      "position_error_mm": 10.389201480433437,
+      "orientation_error_deg": 1.4416557559231231,
+      "corner_rms_px": 3.397865001983958,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3808990659428697,
+        "median_rms_px": 0.5984712227514061,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669351960449,
+      "position_error_mm": 10.356889507951518,
+      "orientation_error_deg": 1.4376116134903814,
+      "corner_rms_px": 3.4320911690060374,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.38925091044472715,
+        "median_rms_px": 0.5973788519841916,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669385317383,
+      "position_error_mm": 10.071362994615951,
+      "orientation_error_deg": 1.3949629543487756,
+      "corner_rms_px": 3.3952684968396003,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.38134886748814867,
+        "median_rms_px": 0.5715973712121282,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669418674316,
+      "position_error_mm": 9.891494365748963,
+      "orientation_error_deg": 1.3673093808500139,
+      "corner_rms_px": 3.3967958485727476,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3889058173570586,
+        "median_rms_px": 0.3889058173570586,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669452031250,
+      "position_error_mm": 9.966105092470874,
+      "orientation_error_deg": 1.3777636991736488,
+      "corner_rms_px": 3.3246527908702292,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.591457896604877,
+        "median_rms_px": 0.3886767106472284,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669485388184,
+      "position_error_mm": 10.194407161577473,
+      "orientation_error_deg": 1.4129010575307703,
+      "corner_rms_px": 3.338373288998434,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6563621814398343,
+        "median_rms_px": 0.5828198735569458,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669518744873,
+      "position_error_mm": 9.799991695281275,
+      "orientation_error_deg": 1.3543065249179937,
+      "corner_rms_px": 3.4224026740175844,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3749687619218265,
+        "median_rms_px": 0.3890653089170928,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669552101807,
+      "position_error_mm": 9.64290015813048,
+      "orientation_error_deg": 1.3356312074399768,
+      "corner_rms_px": 3.4088877250715153,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3819516624286356,
+        "median_rms_px": 0.3832305480037679,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669585458740,
+      "position_error_mm": 9.401626145625972,
+      "orientation_error_deg": 1.3026981117383996,
+      "corner_rms_px": 3.4224872246539473,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.33855051686668314,
+        "median_rms_px": 0.38198105733268994,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669618815674,
+      "position_error_mm": 9.56977149608265,
+      "orientation_error_deg": 1.323114434770453,
+      "corner_rms_px": 3.3320182857292533,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5905709696955804,
+        "median_rms_px": 0.3825920346931115,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669652172607,
+      "position_error_mm": 9.846468137008369,
+      "orientation_error_deg": 1.3617608046676588,
+      "corner_rms_px": 3.3126735549761195,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6411711118180144,
+        "median_rms_px": 0.3886612410434522,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669685529541,
+      "position_error_mm": 10.103737724175787,
+      "orientation_error_deg": 1.4031800660692815,
+      "corner_rms_px": 3.362016055620099,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5565894476445552,
+        "median_rms_px": 0.5565894476445552,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669718886475,
+      "position_error_mm": 10.197762678235119,
+      "orientation_error_deg": 1.4142491937665793,
+      "corner_rms_px": 3.3557305563333215,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5898907630331853,
+        "median_rms_px": 0.5757617603112786,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669752243408,
+      "position_error_mm": 10.181088184047479,
+      "orientation_error_deg": 1.4130786508503312,
+      "corner_rms_px": 3.317254810933866,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6357126022615597,
+        "median_rms_px": 0.5751941944442742,
+        "evaluations": 3
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669785600098,
+      "position_error_mm": 9.867168090139002,
+      "orientation_error_deg": 1.3693475332417264,
+      "corner_rms_px": 3.4229848314873785,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3684016160397476,
+        "median_rms_px": 0.5605500301929562,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669818957031,
+      "position_error_mm": 10.090478528942475,
+      "orientation_error_deg": 1.4001998255725383,
+      "corner_rms_px": 3.359049084554766,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5662855974456908,
+        "median_rms_px": 0.5662855974456908,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669852313965,
+      "position_error_mm": 10.29380637383685,
+      "orientation_error_deg": 1.4258603653618092,
+      "corner_rms_px": 3.328900543390696,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5880841317911276,
+        "median_rms_px": 0.5749210819723402,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669885670898,
+      "position_error_mm": 10.361242312427532,
+      "orientation_error_deg": 1.4398151001143311,
+      "corner_rms_px": 3.40758830714153,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3958035019918891,
+        "median_rms_px": 0.5726665245735035,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669919027588,
+      "position_error_mm": 10.38407578261944,
+      "orientation_error_deg": 1.4403141215778548,
+      "corner_rms_px": 3.345062389387023,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5751243037276383,
+        "median_rms_px": 0.5751243037276383,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669952384521,
+      "position_error_mm": 10.446487683874233,
+      "orientation_error_deg": 1.4516974865954504,
+      "corner_rms_px": 3.316562188061348,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6421581374546338,
+        "median_rms_px": 0.5742415617592709,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748669985741211,
+      "position_error_mm": 10.45393384062334,
+      "orientation_error_deg": 1.4502497858968055,
+      "corner_rms_px": 3.314726777195079,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6408230626917293,
+        "median_rms_px": 0.5832879303617206,
+        "evaluations": 3
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670019098145,
+      "position_error_mm": 10.557122227593227,
+      "orientation_error_deg": 1.4678323110029623,
+      "corner_rms_px": 3.3381619427045415,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5925255803685527,
+        "median_rms_px": 0.5827810696753016,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670052455078,
+      "position_error_mm": 10.611063201998014,
+      "orientation_error_deg": 1.4701122488463387,
+      "corner_rms_px": 3.3455464509974417,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6198337523387168,
+        "median_rms_px": 0.5839876948459429,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670085811768,
+      "position_error_mm": 10.723629126291259,
+      "orientation_error_deg": 1.4864898478352444,
+      "corner_rms_px": 3.399625257255059,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.37566504075673157,
+        "median_rms_px": 0.5804437487761482,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670119168701,
+      "position_error_mm": 10.766769172313143,
+      "orientation_error_deg": 1.4910745887622714,
+      "corner_rms_px": 3.344668265665329,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.569632245452397,
+        "median_rms_px": 0.5796250678197439,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670152525391,
+      "position_error_mm": 10.733872932509648,
+      "orientation_error_deg": 1.4858754874805384,
+      "corner_rms_px": 3.336581010849295,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5596367431521362,
+        "median_rms_px": 0.5698559127127752,
+        "evaluations": 3
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670185882324,
+      "position_error_mm": 10.818737481313974,
+      "orientation_error_deg": 1.4984870390541274,
+      "corner_rms_px": 3.3768051498580305,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3927046588100069,
+        "median_rms_px": 0.5679741106565449,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670219239258,
+      "position_error_mm": 10.89345881663843,
+      "orientation_error_deg": 1.5103129680885454,
+      "corner_rms_px": 3.3013776860431574,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6911463994269242,
+        "median_rms_px": 0.584672019540148,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670252595947,
+      "position_error_mm": 10.750929846137845,
+      "orientation_error_deg": 1.489827182281422,
+      "corner_rms_px": 3.3244836912683335,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.634052311244431,
+        "median_rms_px": 0.5849393540401387,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670285952881,
+      "position_error_mm": 10.697108142527975,
+      "orientation_error_deg": 1.4814245143171334,
+      "corner_rms_px": 3.350468456605735,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5607711815925208,
+        "median_rms_px": 0.5690073544617407,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670319309814,
+      "position_error_mm": 10.35370081086929,
+      "orientation_error_deg": 1.4328351652376434,
+      "corner_rms_px": 3.41488669633903,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.37900084072970985,
+        "median_rms_px": 0.567154192021486,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670352666504,
+      "position_error_mm": 10.002034650552229,
+      "orientation_error_deg": 1.3874415019433834,
+      "corner_rms_px": 3.418691385896627,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.37132873058002164,
+        "median_rms_px": 0.5727757845961196,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670386023438,
+      "position_error_mm": 10.23225525159844,
+      "orientation_error_deg": 1.419688800138361,
+      "corner_rms_px": 3.313918095705188,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7220483228726183,
+        "median_rms_px": 0.5702903650033472,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670419380371,
+      "position_error_mm": 10.2402705506362,
+      "orientation_error_deg": 1.4244292572036676,
+      "corner_rms_px": 3.3553262203676693,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6230038701342884,
+        "median_rms_px": 0.5701568308905218,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670452737061,
+      "position_error_mm": 10.031547759344061,
+      "orientation_error_deg": 1.3917610561323461,
+      "corner_rms_px": 3.4076063765125206,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3878206100156682,
+        "median_rms_px": 0.5746360906277472,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670486093994,
+      "position_error_mm": 10.25168627133891,
+      "orientation_error_deg": 1.423155339503256,
+      "corner_rms_px": 3.3227599162852384,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7541535341501068,
+        "median_rms_px": 0.6234857090864262,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670519450684,
+      "position_error_mm": 10.046338452544404,
+      "orientation_error_deg": 1.395702929127131,
+      "corner_rms_px": 3.403812433639306,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.40953566380960404,
+        "median_rms_px": 0.5758096772479658,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670552807617,
+      "position_error_mm": 10.08734935644907,
+      "orientation_error_deg": 1.3994193517119489,
+      "corner_rms_px": 3.3348892473133107,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6619338925543862,
+        "median_rms_px": 0.5759309186824895,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670586164551,
+      "position_error_mm": 10.098870449145624,
+      "orientation_error_deg": 1.3994499136906444,
+      "corner_rms_px": 3.33649873145705,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6080112536550457,
+        "median_rms_px": 0.6080112536550457,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670619521240,
+      "position_error_mm": 10.34204005294706,
+      "orientation_error_deg": 1.437845287164289,
+      "corner_rms_px": 3.3078196356521548,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5801154214992909,
+        "median_rms_px": 0.6012106113719186,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670652878174,
+      "position_error_mm": 10.647075108224325,
+      "orientation_error_deg": 1.4786397718913376,
+      "corner_rms_px": 3.320820370836389,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6289776588497725,
+        "median_rms_px": 0.6112059336902299,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670686235107,
+      "position_error_mm": 10.29598678774463,
+      "orientation_error_deg": 1.4301235224256588,
+      "corner_rms_px": 3.398905718928075,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.37461840512916766,
+        "median_rms_px": 0.5984805100804064,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670719591797,
+      "position_error_mm": 10.09454708391641,
+      "orientation_error_deg": 1.4028272055510589,
+      "corner_rms_px": 3.412546658833886,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.379558033804711,
+        "median_rms_px": 0.5802443229781593,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670752948730,
+      "position_error_mm": 10.479842238677303,
+      "orientation_error_deg": 1.453992265027075,
+      "corner_rms_px": 3.32585854233701,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6623325530215449,
+        "median_rms_px": 0.5957348683150704,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670786305664,
+      "position_error_mm": 10.132309068814093,
+      "orientation_error_deg": 1.406747487953535,
+      "corner_rms_px": 3.419924158387843,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3912947960708368,
+        "median_rms_px": 0.5803067887929483,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670819662354,
+      "position_error_mm": 10.4322106757874,
+      "orientation_error_deg": 1.4460232073552228,
+      "corner_rms_px": 3.320624959541378,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6623493917909248,
+        "median_rms_px": 0.5980072223797646,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670853019531,
+      "position_error_mm": 10.329376839570783,
+      "orientation_error_deg": 1.4320331325997668,
+      "corner_rms_px": 3.351890694350807,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5914098789653939,
+        "median_rms_px": 0.5914098789653939,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670886376465,
+      "position_error_mm": 10.392917838041791,
+      "orientation_error_deg": 1.4404743665650752,
+      "corner_rms_px": 3.3344387719855817,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6693639748125059,
+        "median_rms_px": 0.5900163000450106,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670919733398,
+      "position_error_mm": 10.374339438085265,
+      "orientation_error_deg": 1.436913308136894,
+      "corner_rms_px": 3.315782757219321,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5636445722205696,
+        "median_rms_px": 0.5909715837246744,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670953090332,
+      "position_error_mm": 10.346284763372536,
+      "orientation_error_deg": 1.4349068595755292,
+      "corner_rms_px": 3.328145564199695,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5349728570720405,
+        "median_rms_px": 0.563743396087173,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748670986447266,
+      "position_error_mm": 10.771519759224237,
+      "orientation_error_deg": 1.4930352576030166,
+      "corner_rms_px": 3.324844856295805,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6186584173211883,
+        "median_rms_px": 0.5865403593328494,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671019804443,
+      "position_error_mm": 11.057208145923095,
+      "orientation_error_deg": 1.535360052828711,
+      "corner_rms_px": 3.3077397772535093,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6117544903905283,
+        "median_rms_px": 0.6117544903905283,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671053161377,
+      "position_error_mm": 10.579124194650463,
+      "orientation_error_deg": 1.4648770711462251,
+      "corner_rms_px": 3.4404171596827964,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.38626574482574827,
+        "median_rms_px": 0.5895750136418734,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671086518311,
+      "position_error_mm": 10.892103482543705,
+      "orientation_error_deg": 1.509942136618116,
+      "corner_rms_px": 3.3469493183859034,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5745722267262832,
+        "median_rms_px": 0.5838660528436526,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671119875244,
+      "position_error_mm": 10.765509160295885,
+      "orientation_error_deg": 1.495264393994815,
+      "corner_rms_px": 3.325651167265508,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5434421979633597,
+        "median_rms_px": 0.5777106205024859,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671153232422,
+      "position_error_mm": 10.540074175165682,
+      "orientation_error_deg": 1.4659796507979914,
+      "corner_rms_px": 3.4067052335824184,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4019302164551111,
+        "median_rms_px": 0.5617892147400856,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671186589355,
+      "position_error_mm": 10.302628375907384,
+      "orientation_error_deg": 1.432596460383708,
+      "corner_rms_px": 3.4091090016433983,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.39484141207881485,
+        "median_rms_px": 0.5505093947140156,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671219946289,
+      "position_error_mm": 10.405490426661851,
+      "orientation_error_deg": 1.4466984487159982,
+      "corner_rms_px": 3.311542415848058,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6628210084182683,
+        "median_rms_px": 0.5500162645893828,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671253303223,
+      "position_error_mm": 10.4624062903486,
+      "orientation_error_deg": 1.4524402411079953,
+      "corner_rms_px": 3.3402149796745535,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5992939969947573,
+        "median_rms_px": 0.5873440107432936,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671286660400,
+      "position_error_mm": 10.425476779288582,
+      "orientation_error_deg": 1.4481360126141132,
+      "corner_rms_px": 3.3320639428917387,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6563028539501415,
+        "median_rms_px": 0.5872303355889034,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671320017334,
+      "position_error_mm": 10.442137787638329,
+      "orientation_error_deg": 1.4488741783843706,
+      "corner_rms_px": 3.3355202540611093,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5754753659696544,
+        "median_rms_px": 0.5754753659696544,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671353374268,
+      "position_error_mm": 10.776937739223262,
+      "orientation_error_deg": 1.4962882878219388,
+      "corner_rms_px": 3.307096071043343,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6130204410282599,
+        "median_rms_px": 0.5784346993988512,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671386731445,
+      "position_error_mm": 10.757448454714986,
+      "orientation_error_deg": 1.494465358993579,
+      "corner_rms_px": 3.3460551571435353,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5440417573902628,
+        "median_rms_px": 0.5686257305151841,
+        "evaluations": 3
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671420088379,
+      "position_error_mm": 10.401443318480489,
+      "orientation_error_deg": 1.4479075124313934,
+      "corner_rms_px": 3.3856858279429662,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.37846103561332184,
+        "median_rms_px": 0.5731969275779824,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671453445313,
+      "position_error_mm": 10.432236740591703,
+      "orientation_error_deg": 1.452331759707417,
+      "corner_rms_px": 3.399740101382219,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4235352975235114,
+        "median_rms_px": 0.5718814163958458,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671486802246,
+      "position_error_mm": 10.348371592223659,
+      "orientation_error_deg": 1.4375851657007552,
+      "corner_rms_px": 3.430290011815659,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.37990842704988864,
+        "median_rms_px": 0.5744379794504362,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671520159424,
+      "position_error_mm": 10.346228365724732,
+      "orientation_error_deg": 1.4368964409696992,
+      "corner_rms_px": 3.3342821360469554,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6874429773339323,
+        "median_rms_px": 0.5741608660538866,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671553516357,
+      "position_error_mm": 10.354752008394302,
+      "orientation_error_deg": 1.439457692110982,
+      "corner_rms_px": 3.3262708052784546,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5448675014013898,
+        "median_rms_px": 0.5486462194663041,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671586873291,
+      "position_error_mm": 10.2832564842951,
+      "orientation_error_deg": 1.4303911507015645,
+      "corner_rms_px": 3.3438688466169175,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5366307108858492,
+        "median_rms_px": 0.5448467346193736,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671620230469,
+      "position_error_mm": 10.208718302865314,
+      "orientation_error_deg": 1.4167984307759467,
+      "corner_rms_px": 3.325477002907681,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5872458766780085,
+        "median_rms_px": 0.5460202875914164,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671653587402,
+      "position_error_mm": 10.001379589167762,
+      "orientation_error_deg": 1.3889004558372529,
+      "corner_rms_px": 3.406712960882073,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.39932269769991086,
+        "median_rms_px": 0.5425285705624072,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671686944336,
+      "position_error_mm": 10.085684731315059,
+      "orientation_error_deg": 1.3980639458028163,
+      "corner_rms_px": 3.2951913471930836,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6809912904008442,
+        "median_rms_px": 0.5408464818320425,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671720301514,
+      "position_error_mm": 10.421677294135453,
+      "orientation_error_deg": 1.4437599758241084,
+      "corner_rms_px": 3.311965154976838,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6098030037860472,
+        "median_rms_px": 0.5432347322155706,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671753658447,
+      "position_error_mm": 10.706741264787867,
+      "orientation_error_deg": 1.4842263715639856,
+      "corner_rms_px": 3.3514848107152613,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5975839522759884,
+        "median_rms_px": 0.5817040477727531,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671787015381,
+      "position_error_mm": 10.667504060156027,
+      "orientation_error_deg": 1.4796583502421736,
+      "corner_rms_px": 3.409273677398415,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3717875260278364,
+        "median_rms_px": 0.5815370446114988,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671820372559,
+      "position_error_mm": 10.60815476242832,
+      "orientation_error_deg": 1.4705074397733904,
+      "corner_rms_px": 3.3214208272143013,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5980918320695798,
+        "median_rms_px": 0.5812081813009924,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671853729492,
+      "position_error_mm": 10.386316798269547,
+      "orientation_error_deg": 1.43775766652643,
+      "corner_rms_px": 3.4421471165737922,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.36483404518500595,
+        "median_rms_px": 0.5879939096551122,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671887086670,
+      "position_error_mm": 10.227536105438915,
+      "orientation_error_deg": 1.4155543620360227,
+      "corner_rms_px": 3.3972881444067555,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3661136179929219,
+        "median_rms_px": 0.5913325880584167,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671920443604,
+      "position_error_mm": 9.94213928475433,
+      "orientation_error_deg": 1.374517242456425,
+      "corner_rms_px": 3.4256531838161677,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.34029007451744286,
+        "median_rms_px": 0.3989023044084366,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671953800781,
+      "position_error_mm": 9.87863206847213,
+      "orientation_error_deg": 1.367431581287907,
+      "corner_rms_px": 3.4235192958206,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3532273944293612,
+        "median_rms_px": 0.365976332064373,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748671987157959,
+      "position_error_mm": 9.633560723665388,
+      "orientation_error_deg": 1.3316934528822666,
+      "corner_rms_px": 3.4005059077414828,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.37766866588134523,
+        "median_rms_px": 0.3659429096664489,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672020514893,
+      "position_error_mm": 9.550433684698136,
+      "orientation_error_deg": 1.3197792907505475,
+      "corner_rms_px": 3.3410045397590316,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5707028515076242,
+        "median_rms_px": 0.36684645518714337,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672053872070,
+      "position_error_mm": 9.303910545712604,
+      "orientation_error_deg": 1.282575102467153,
+      "corner_rms_px": 3.399632512155284,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.35295670487709896,
+        "median_rms_px": 0.35959534358842526,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672087229248,
+      "position_error_mm": 9.490758072482057,
+      "orientation_error_deg": 1.311982662565331,
+      "corner_rms_px": 3.3299496690774135,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6404747806755706,
+        "median_rms_px": 0.3665871758507844,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672120586182,
+      "position_error_mm": 9.456223602728029,
+      "orientation_error_deg": 1.3074524957618614,
+      "corner_rms_px": 3.356469343500264,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5708286063853717,
+        "median_rms_px": 0.3666505811047588,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672153943359,
+      "position_error_mm": 9.595355781622107,
+      "orientation_error_deg": 1.3314008630684577,
+      "corner_rms_px": 3.325331556299564,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6663990103825563,
+        "median_rms_px": 0.37729926627612365,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672187300537,
+      "position_error_mm": 9.556106343616667,
+      "orientation_error_deg": 1.3225527587559722,
+      "corner_rms_px": 3.401582239103545,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.41095380052370656,
+        "median_rms_px": 0.41095380052370656,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672220657471,
+      "position_error_mm": 9.833433454094097,
+      "orientation_error_deg": 1.3597539829679806,
+      "corner_rms_px": 3.3454646375774986,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6036648675414592,
+        "median_rms_px": 0.5554317557644061,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672254014648,
+      "position_error_mm": 9.849391839164563,
+      "orientation_error_deg": 1.3661446101262364,
+      "corner_rms_px": 3.4128800073535652,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.365880976389228,
+        "median_rms_px": 0.5542806846900002,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672287371826,
+      "position_error_mm": 10.070828746088296,
+      "orientation_error_deg": 1.3923637735492707,
+      "corner_rms_px": 3.3312900116674027,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6377140546911932,
+        "median_rms_px": 0.5518234247574209,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672320729004,
+      "position_error_mm": 9.890147418810807,
+      "orientation_error_deg": 1.3707152190073375,
+      "corner_rms_px": 3.382856512801708,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3858961810674992,
+        "median_rms_px": 0.5555206180042317,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672354085938,
+      "position_error_mm": 10.108465486254502,
+      "orientation_error_deg": 1.3980893175964066,
+      "corner_rms_px": 3.3181951249693227,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6160392122448227,
+        "median_rms_px": 0.5966330874070565,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672387443115,
+      "position_error_mm": 9.90531975605197,
+      "orientation_error_deg": 1.3726741132292115,
+      "corner_rms_px": 3.4277868278583186,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3927321146120536,
+        "median_rms_px": 0.5552670124148213,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672420800293,
+      "position_error_mm": 9.745305349355878,
+      "orientation_error_deg": 1.34540270155721,
+      "corner_rms_px": 3.409732338410799,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3515688227251118,
+        "median_rms_px": 0.41394317150423376,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672454157227,
+      "position_error_mm": 9.739313290856249,
+      "orientation_error_deg": 1.3451142697393568,
+      "corner_rms_px": 3.321336761699486,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5806694241941401,
+        "median_rms_px": 0.41234904855319476,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672487514404,
+      "position_error_mm": 9.756780253384843,
+      "orientation_error_deg": 1.3496481733112105,
+      "corner_rms_px": 3.394746885571478,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.38314195574906346,
+        "median_rms_px": 0.39129296218823795,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672520871582,
+      "position_error_mm": 9.804991416192381,
+      "orientation_error_deg": 1.3583967743107086,
+      "corner_rms_px": 3.301863979526582,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6557970800426038,
+        "median_rms_px": 0.3911611080396415,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672554228760,
+      "position_error_mm": 10.043209502536069,
+      "orientation_error_deg": 1.392903361058566,
+      "corner_rms_px": 3.3202333959547943,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6419685303887891,
+        "median_rms_px": 0.5774900163974438,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672587585693,
+      "position_error_mm": 10.096076409567827,
+      "orientation_error_deg": 1.3985738604165614,
+      "corner_rms_px": 3.320389360593273,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6542882012889255,
+        "median_rms_px": 0.5755973917993481,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672620942871,
+      "position_error_mm": 10.347642689931801,
+      "orientation_error_deg": 1.4345862567475172,
+      "corner_rms_px": 3.339765619597156,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6561506638185116,
+        "median_rms_px": 0.617610504416723,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672654300049,
+      "position_error_mm": 10.387237573910285,
+      "orientation_error_deg": 1.4405676486739827,
+      "corner_rms_px": 3.3124887750404786,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6599629406424418,
+        "median_rms_px": 0.6341643296442394,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672687657227,
+      "position_error_mm": 10.62507016330384,
+      "orientation_error_deg": 1.474242231002659,
+      "corner_rms_px": 3.3259493358809715,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5976180867865725,
+        "median_rms_px": 0.6266389396065829,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672721014404,
+      "position_error_mm": 11.025582477439524,
+      "orientation_error_deg": 1.5247358400186535,
+      "corner_rms_px": 3.3247347322340493,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6672246969381467,
+        "median_rms_px": 0.6208508474763623,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672754371338,
+      "position_error_mm": 11.127456685884473,
+      "orientation_error_deg": 1.540283836929448,
+      "corner_rms_px": 3.3368886913390465,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5808977290654155,
+        "median_rms_px": 0.6214917340957912,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672787728516,
+      "position_error_mm": 11.558081276780035,
+      "orientation_error_deg": 1.5984195132103607,
+      "corner_rms_px": 3.3198466645004494,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6034204230730266,
+        "median_rms_px": 0.6127680091294836,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672821085693,
+      "position_error_mm": 11.136363337675109,
+      "orientation_error_deg": 1.5434700619158777,
+      "corner_rms_px": 3.391973086966908,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.41529080424898945,
+        "median_rms_px": 0.6174467400010606,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672854442871,
+      "position_error_mm": 11.110340372499698,
+      "orientation_error_deg": 1.5395116774421065,
+      "corner_rms_px": 3.3064139275454307,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6367763867126605,
+        "median_rms_px": 0.628486561232068,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672887800049,
+      "position_error_mm": 11.018403313081079,
+      "orientation_error_deg": 1.5293615432270862,
+      "corner_rms_px": 3.330988428987771,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5959941543705852,
+        "median_rms_px": 0.6123568839663345,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672921156982,
+      "position_error_mm": 10.76449166587982,
+      "orientation_error_deg": 1.491115876518146,
+      "corner_rms_px": 3.39215690044092,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3840184615621487,
+        "median_rms_px": 0.6023188378682162,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672954514160,
+      "position_error_mm": 10.520501970955788,
+      "orientation_error_deg": 1.4579524744070476,
+      "corner_rms_px": 3.388418025392433,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.38810411844079556,
+        "median_rms_px": 0.6015241968831311,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748672987871338,
+      "position_error_mm": 10.298177706735041,
+      "orientation_error_deg": 1.4276764886883695,
+      "corner_rms_px": 3.384154295404,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4128779166558333,
+        "median_rms_px": 0.597571190160288,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673021228516,
+      "position_error_mm": 9.914012332628582,
+      "orientation_error_deg": 1.374955851981935,
+      "corner_rms_px": 3.389269075822954,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3859677827863546,
+        "median_rms_px": 0.4124707360949256,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673054585693,
+      "position_error_mm": 9.737873041090028,
+      "orientation_error_deg": 1.3448406163013313,
+      "corner_rms_px": 3.4305039192368385,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.35390763479448295,
+        "median_rms_px": 0.39112424471957313,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673087942627,
+      "position_error_mm": 9.64903768059037,
+      "orientation_error_deg": 1.3319673097302214,
+      "corner_rms_px": 3.311126648718304,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6752903919177402,
+        "median_rms_px": 0.3913578146710678,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673121299805,
+      "position_error_mm": 9.677997824055216,
+      "orientation_error_deg": 1.3359681305205489,
+      "corner_rms_px": 3.409862803815366,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3763032410095561,
+        "median_rms_px": 0.3836379506620362,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673154656982,
+      "position_error_mm": 9.66065648705612,
+      "orientation_error_deg": 1.3316700726210393,
+      "corner_rms_px": 3.361830203312347,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.572213140651169,
+        "median_rms_px": 0.3839339735832028,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673188014160,
+      "position_error_mm": 9.786264067329062,
+      "orientation_error_deg": 1.353516784074916,
+      "corner_rms_px": 3.3204568262942087,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7059395883068483,
+        "median_rms_px": 0.3854932985876332,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673221371338,
+      "position_error_mm": 10.014413448060559,
+      "orientation_error_deg": 1.3842369693157448,
+      "corner_rms_px": 3.3376481980162724,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5896222174420892,
+        "median_rms_px": 0.4131750702497864,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673254728516,
+      "position_error_mm": 10.23841748663053,
+      "orientation_error_deg": 1.421084709413733,
+      "corner_rms_px": 3.3153167846941103,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.630596140514789,
+        "median_rms_px": 0.5616367965264699,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673288085693,
+      "position_error_mm": 10.369706479053765,
+      "orientation_error_deg": 1.4357901991053916,
+      "corner_rms_px": 3.3219213697281598,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5695388746227474,
+        "median_rms_px": 0.5695388746227474,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673321442627,
+      "position_error_mm": 10.686071247842785,
+      "orientation_error_deg": 1.4830722278675559,
+      "corner_rms_px": 3.3269829596468203,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5716484919844518,
+        "median_rms_px": 0.5716484919844518,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673354799805,
+      "position_error_mm": 10.738827318062578,
+      "orientation_error_deg": 1.4870337461993854,
+      "corner_rms_px": 3.400737380963987,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.38269578700454254,
+        "median_rms_px": 0.5699247407737456,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673388156982,
+      "position_error_mm": 10.287853403934827,
+      "orientation_error_deg": 1.4208451871125358,
+      "corner_rms_px": 3.435572611475607,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3689818844338021,
+        "median_rms_px": 0.5701933304046471,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673421514160,
+      "position_error_mm": 10.531446085629785,
+      "orientation_error_deg": 1.4603065801370418,
+      "corner_rms_px": 3.3429298509209806,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6407486422079423,
+        "median_rms_px": 0.5763505723227307,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673454871338,
+      "position_error_mm": 10.535076335098726,
+      "orientation_error_deg": 1.4591299005006984,
+      "corner_rms_px": 3.3073053675442527,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6047701219974262,
+        "median_rms_px": 0.5790979996374787,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673488228516,
+      "position_error_mm": 10.620338050179448,
+      "orientation_error_deg": 1.469076108357021,
+      "corner_rms_px": 3.319517274777702,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7058688883228024,
+        "median_rms_px": 0.5794451736143001,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673521585693,
+      "position_error_mm": 10.633718111946513,
+      "orientation_error_deg": 1.4718706426221106,
+      "corner_rms_px": 3.333809095266219,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5684795869500452,
+        "median_rms_px": 0.5769553938099286,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673554942871,
+      "position_error_mm": 10.671112568106464,
+      "orientation_error_deg": 1.4783524343847068,
+      "corner_rms_px": 3.3428647279807837,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.642570335697908,
+        "median_rms_px": 0.5775539893510262,
+        "evaluations": 3
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673588300049,
+      "position_error_mm": 10.496359000430148,
+      "orientation_error_deg": 1.453064809546129,
+      "corner_rms_px": 3.400495858248351,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.37758388311906244,
+        "median_rms_px": 0.5840750787874383,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673621657227,
+      "position_error_mm": 10.335490060663147,
+      "orientation_error_deg": 1.4283002860391623,
+      "corner_rms_px": 3.430203175771022,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3776743893668781,
+        "median_rms_px": 0.576983145240706,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673655014404,
+      "position_error_mm": 10.263080705060329,
+      "orientation_error_deg": 1.4157989813994813,
+      "corner_rms_px": 3.404622709399838,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3593905657454836,
+        "median_rms_px": 0.5786694680607587,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673688371582,
+      "position_error_mm": 10.65759510413228,
+      "orientation_error_deg": 1.4737340125440777,
+      "corner_rms_px": 3.3121872265718078,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6452523785706262,
+        "median_rms_px": 0.6124197403114426,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673721728760,
+      "position_error_mm": 10.365835663929701,
+      "orientation_error_deg": 1.4341564433814096,
+      "corner_rms_px": 3.405442008677608,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.41697214254010834,
+        "median_rms_px": 0.5754934928676934,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673755085938,
+      "position_error_mm": 10.29268717583335,
+      "orientation_error_deg": 1.4229272842023162,
+      "corner_rms_px": 3.3241803438392568,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6334484915416674,
+        "median_rms_px": 0.5761646166578388,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673788443115,
+      "position_error_mm": 10.181232639113004,
+      "orientation_error_deg": 1.4051154249677698,
+      "corner_rms_px": 3.3463973611487723,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6116859792419096,
+        "median_rms_px": 0.5778834405242926,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673821800293,
+      "position_error_mm": 10.091953851699522,
+      "orientation_error_deg": 1.3936441528309742,
+      "corner_rms_px": 3.3440460051808403,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5902991617641765,
+        "median_rms_px": 0.5902991617641765,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673855157227,
+      "position_error_mm": 10.121573585880645,
+      "orientation_error_deg": 1.3996288667820602,
+      "corner_rms_px": 3.3062556134040495,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7051817786431452,
+        "median_rms_px": 0.5878858256739427,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673888514160,
+      "position_error_mm": 10.138948104922052,
+      "orientation_error_deg": 1.4032541579952988,
+      "corner_rms_px": 3.4143766540977136,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.37384215501824336,
+        "median_rms_px": 0.5883884180869228,
+        "evaluations": 3
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673921871094,
+      "position_error_mm": 10.168545562177849,
+      "orientation_error_deg": 1.4020064436735205,
+      "corner_rms_px": 3.434714163349255,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3805905414516574,
+        "median_rms_px": 0.5896514339751971,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673955228027,
+      "position_error_mm": 10.241714823205859,
+      "orientation_error_deg": 1.4185804189582985,
+      "corner_rms_px": 3.41273983031454,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4061331256135184,
+        "median_rms_px": 0.5857497495614357,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748673988584961,
+      "position_error_mm": 9.960070206326947,
+      "orientation_error_deg": 1.3754411596547356,
+      "corner_rms_px": 3.3985720975459257,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3801551595284032,
+        "median_rms_px": 0.4138575752935476,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674021941895,
+      "position_error_mm": 10.195780970556704,
+      "orientation_error_deg": 1.409212327291113,
+      "corner_rms_px": 3.3301087052416305,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5848681347780521,
+        "median_rms_px": 0.5831667819741104,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674055298828,
+      "position_error_mm": 10.261431977865533,
+      "orientation_error_deg": 1.4199282731686125,
+      "corner_rms_px": 3.3140376840765304,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6004847427155368,
+        "median_rms_px": 0.5841198523620317,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674088655762,
+      "position_error_mm": 10.273545553244205,
+      "orientation_error_deg": 1.4202108991639577,
+      "corner_rms_px": 3.3495938247555914,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5626060706476035,
+        "median_rms_px": 0.5626060706476035,
+        "evaluations": 3
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674122012695,
+      "position_error_mm": 10.33534203104539,
+      "orientation_error_deg": 1.431578809462404,
+      "corner_rms_px": 3.3178563531031893,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6589599714098038,
+        "median_rms_px": 0.5628538616288845,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674155369629,
+      "position_error_mm": 10.19401426167356,
+      "orientation_error_deg": 1.4119984741088787,
+      "corner_rms_px": 3.321557956086553,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.608279586157878,
+        "median_rms_px": 0.5649145863950857,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674188726807,
+      "position_error_mm": 10.516596417713206,
+      "orientation_error_deg": 1.4568764415579474,
+      "corner_rms_px": 3.3239977283411246,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6294669206440378,
+        "median_rms_px": 0.5776826497852342,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674222083740,
+      "position_error_mm": 10.742552847507188,
+      "orientation_error_deg": 1.4917580247911015,
+      "corner_rms_px": 3.3337475234721854,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.551962778535594,
+        "median_rms_px": 0.5710247742047017,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674255440674,
+      "position_error_mm": 10.90951889108469,
+      "orientation_error_deg": 1.5145062268145821,
+      "corner_rms_px": 3.333289509829888,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5812206667724515,
+        "median_rms_px": 0.5812206667724515,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674288797607,
+      "position_error_mm": 11.230256675054497,
+      "orientation_error_deg": 1.5554333462230991,
+      "corner_rms_px": 3.3195914439319956,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5647398456695399,
+        "median_rms_px": 0.5760290543880758,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674322154541,
+      "position_error_mm": 11.262458508214769,
+      "orientation_error_deg": 1.5636022542476735,
+      "corner_rms_px": 3.3145296677860037,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5875268155746626,
+        "median_rms_px": 0.5803887663726764,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674355511475,
+      "position_error_mm": 11.27479029435825,
+      "orientation_error_deg": 1.5609325118246469,
+      "corner_rms_px": 3.3423921212303536,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6004106437106808,
+        "median_rms_px": 0.5857531277919574,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674388868408,
+      "position_error_mm": 11.277380552871199,
+      "orientation_error_deg": 1.5638472015314,
+      "corner_rms_px": 3.326155655160789,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6066264056134095,
+        "median_rms_px": 0.5866397538991325,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674422225342,
+      "position_error_mm": 11.23394084443842,
+      "orientation_error_deg": 1.5589708578405101,
+      "corner_rms_px": 3.3293053966446537,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5744596045054914,
+        "median_rms_px": 0.5860003343931975,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674455582275,
+      "position_error_mm": 11.254898133764376,
+      "orientation_error_deg": 1.5612342222082922,
+      "corner_rms_px": 3.3066926330239426,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6360018159263339,
+        "median_rms_px": 0.5874459201095693,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674488939453,
+      "position_error_mm": 10.902482577937642,
+      "orientation_error_deg": 1.5091317894717726,
+      "corner_rms_px": 3.447079811685486,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.39426505924022226,
+        "median_rms_px": 0.5833615415604925,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674522296387,
+      "position_error_mm": 10.569826974920158,
+      "orientation_error_deg": 1.4625288707960422,
+      "corner_rms_px": 3.4162038524118072,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.36234699853869423,
+        "median_rms_px": 0.5883378924223287,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674555653320,
+      "position_error_mm": 10.526318538346693,
+      "orientation_error_deg": 1.4581051224396397,
+      "corner_rms_px": 3.343111010876736,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5928964262372048,
+        "median_rms_px": 0.5928964262372048,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674589010254,
+      "position_error_mm": 10.611286885206649,
+      "orientation_error_deg": 1.4654669191093084,
+      "corner_rms_px": 3.3427329150815823,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6594499015534699,
+        "median_rms_px": 0.5994375437525059,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674622367188,
+      "position_error_mm": 10.612070985498644,
+      "orientation_error_deg": 1.4687028556029795,
+      "corner_rms_px": 3.3246506998976924,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6081181753994799,
+        "median_rms_px": 0.6081181753994799,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674655724121,
+      "position_error_mm": 10.620279591051002,
+      "orientation_error_deg": 1.4673656322226651,
+      "corner_rms_px": 3.331747559936896,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5993784720746027,
+        "median_rms_px": 0.5993784720746027,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674689081055,
+      "position_error_mm": 10.659659479313667,
+      "orientation_error_deg": 1.4713745299809462,
+      "corner_rms_px": 3.320944693599604,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6468374175541276,
+        "median_rms_px": 0.5996426846310601,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674722437988,
+      "position_error_mm": 10.722041522459516,
+      "orientation_error_deg": 1.481932527929272,
+      "corner_rms_px": 3.368898561842333,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.566999363891088,
+        "median_rms_px": 0.5985253650011717,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674755795166,
+      "position_error_mm": 10.748641557367632,
+      "orientation_error_deg": 1.483691910253496,
+      "corner_rms_px": 3.3244208071162733,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6132248148446576,
+        "median_rms_px": 0.5974128306032004,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674789152100,
+      "position_error_mm": 11.069635218242349,
+      "orientation_error_deg": 1.5311137677079396,
+      "corner_rms_px": 3.335118267291941,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6567024020280764,
+        "median_rms_px": 0.5987783128736469,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674822509033,
+      "position_error_mm": 11.186384033711883,
+      "orientation_error_deg": 1.5475569906475706,
+      "corner_rms_px": 3.395335304056566,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3987429513308321,
+        "median_rms_px": 0.5969892267425657,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674855865723,
+      "position_error_mm": 10.948280228806674,
+      "orientation_error_deg": 1.5103301970179823,
+      "corner_rms_px": 3.4068673841478287,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.37872742052006386,
+        "median_rms_px": 0.6019461855556181,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674889222656,
+      "position_error_mm": 10.591873937692387,
+      "orientation_error_deg": 1.4639302165888688,
+      "corner_rms_px": 3.4070068533794537,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.38074451183968455,
+        "median_rms_px": 0.60014449806837,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674922579346,
+      "position_error_mm": 10.537359668228197,
+      "orientation_error_deg": 1.4561945998753476,
+      "corner_rms_px": 3.3130567915615825,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6333098630894807,
+        "median_rms_px": 0.6000931428107117,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674955936035,
+      "position_error_mm": 10.525066314523084,
+      "orientation_error_deg": 1.4555990937625503,
+      "corner_rms_px": 3.3325717468988505,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5788505045118651,
+        "median_rms_px": 0.5788505045118651,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748674989292969,
+      "position_error_mm": 10.51673800145011,
+      "orientation_error_deg": 1.4546548131148307,
+      "corner_rms_px": 3.3313751744623374,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6033186162846448,
+        "median_rms_px": 0.5792824820313711,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675022649658,
+      "position_error_mm": 10.483529344704824,
+      "orientation_error_deg": 1.4517503673871055,
+      "corner_rms_px": 3.3331963120111987,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6773052903913803,
+        "median_rms_px": 0.6037258071787187,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675056006592,
+      "position_error_mm": 10.31014623553158,
+      "orientation_error_deg": 1.4237884004358474,
+      "corner_rms_px": 3.391020315525799,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.36984767342108205,
+        "median_rms_px": 0.5855490123409988,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675089363281,
+      "position_error_mm": 10.00337906997928,
+      "orientation_error_deg": 1.3837034320427297,
+      "corner_rms_px": 3.413823189739689,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3794184257627842,
+        "median_rms_px": 0.3857356259863058,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675122719971,
+      "position_error_mm": 10.145835403973088,
+      "orientation_error_deg": 1.4019674338208246,
+      "corner_rms_px": 3.3481950141873424,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6182175812228897,
+        "median_rms_px": 0.5881876500434603,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675156076904,
+      "position_error_mm": 10.455049375664396,
+      "orientation_error_deg": 1.4476224109799976,
+      "corner_rms_px": 3.3340168898435216,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6576741922471514,
+        "median_rms_px": 0.6073490321938042,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675189433594,
+      "position_error_mm": 10.697550075646518,
+      "orientation_error_deg": 1.4781761584819217,
+      "corner_rms_px": 3.324867636319221,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6485268700568073,
+        "median_rms_px": 0.6052513699725712,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675222790283,
+      "position_error_mm": 10.736706813669302,
+      "orientation_error_deg": 1.4876257881200852,
+      "corner_rms_px": 3.326735160847145,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5936144939829107,
+        "median_rms_px": 0.5999517008584163,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675256147217,
+      "position_error_mm": 10.448959636400964,
+      "orientation_error_deg": 1.4476586523992023,
+      "corner_rms_px": 3.3862764001306758,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.35895524677688456,
+        "median_rms_px": 0.6052614252154087,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675289503906,
+      "position_error_mm": 10.429085924799262,
+      "orientation_error_deg": 1.4435228247392868,
+      "corner_rms_px": 3.317087832422111,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.63560477774734,
+        "median_rms_px": 0.6103740933105661,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675322860840,
+      "position_error_mm": 10.210307835208852,
+      "orientation_error_deg": 1.4131686286787617,
+      "corner_rms_px": 3.394578779424948,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.37109568861158654,
+        "median_rms_px": 0.605474952113814,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675356217529,
+      "position_error_mm": 10.046066601092996,
+      "orientation_error_deg": 1.3841109651992116,
+      "corner_rms_px": 3.4118522425897457,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3627033814599393,
+        "median_rms_px": 0.6087898712539357,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675389574219,
+      "position_error_mm": 10.289272187120192,
+      "orientation_error_deg": 1.4233735495877686,
+      "corner_rms_px": 3.3437562588000818,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6439217668920626,
+        "median_rms_px": 0.6132997257101491,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675422931152,
+      "position_error_mm": 9.990329520213523,
+      "orientation_error_deg": 1.3782976766041382,
+      "corner_rms_px": 3.411885327556064,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.39731618303059146,
+        "median_rms_px": 0.6070877465324567,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675456287842,
+      "position_error_mm": 9.949024903103139,
+      "orientation_error_deg": 1.3748017443690908,
+      "corner_rms_px": 3.3723153792520524,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6274302859844326,
+        "median_rms_px": 0.6071512002878876,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675489644531,
+      "position_error_mm": 10.05508083154579,
+      "orientation_error_deg": 1.3895379207267953,
+      "corner_rms_px": 3.3282654859352583,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6759116121265414,
+        "median_rms_px": 0.6066907547251031,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675523001465,
+      "position_error_mm": 10.08376237684855,
+      "orientation_error_deg": 1.3931901956890151,
+      "corner_rms_px": 3.3032862908867924,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.655340971843056,
+        "median_rms_px": 0.6261438843334902,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675556358154,
+      "position_error_mm": 10.00538709984154,
+      "orientation_error_deg": 1.3808795583068856,
+      "corner_rms_px": 3.4109675683484744,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3847492371581239,
+        "median_rms_px": 0.627500371616888,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675589714844,
+      "position_error_mm": 10.06120673081752,
+      "orientation_error_deg": 1.3872204126862215,
+      "corner_rms_px": 3.314463556183329,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.704422257160833,
+        "median_rms_px": 0.626249258382102,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675623071777,
+      "position_error_mm": 10.173351167677401,
+      "orientation_error_deg": 1.4058227628976645,
+      "corner_rms_px": 3.3079346021865974,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6127522021344932,
+        "median_rms_px": 0.61782063532075,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675656428467,
+      "position_error_mm": 10.64693256900863,
+      "orientation_error_deg": 1.474132535449612,
+      "corner_rms_px": 3.331226817593342,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6100669751814338,
+        "median_rms_px": 0.6100669751814338,
+        "evaluations": 5
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675689785156,
+      "position_error_mm": 10.643396461672802,
+      "orientation_error_deg": 1.476648021173806,
+      "corner_rms_px": 3.3303071186486837,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6197155015446836,
+        "median_rms_px": 0.6104760382608505,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675723142090,
+      "position_error_mm": 10.76459680930167,
+      "orientation_error_deg": 1.4880695238881505,
+      "corner_rms_px": 3.4193056529446957,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.41081359057803923,
+        "median_rms_px": 0.6111174756702361,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675756498779,
+      "position_error_mm": 10.770573196163339,
+      "orientation_error_deg": 1.4908118508191996,
+      "corner_rms_px": 3.3253642972430892,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6478811598599329,
+        "median_rms_px": 0.6187273968767968,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675789855469,
+      "position_error_mm": 10.630274857918979,
+      "orientation_error_deg": 1.4748294052072537,
+      "corner_rms_px": 3.3252389915301563,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6027093308490097,
+        "median_rms_px": 0.6112708672146722,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675823212402,
+      "position_error_mm": 10.673316497764603,
+      "orientation_error_deg": 1.4791743910510529,
+      "corner_rms_px": 3.337574967980624,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5806635674701445,
+        "median_rms_px": 0.6032531125644268,
+        "evaluations": 3
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675856569092,
+      "position_error_mm": 11.014702664509436,
+      "orientation_error_deg": 1.5288769793262522,
+      "corner_rms_px": 3.334232681964481,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5655411470181596,
+        "median_rms_px": 0.5961049727147412,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675889926025,
+      "position_error_mm": 11.048381093542176,
+      "orientation_error_deg": 1.5318491959288947,
+      "corner_rms_px": 3.3139229573206967,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5992333221125921,
+        "median_rms_px": 0.5959346205727938,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675923282959,
+      "position_error_mm": 11.135579065381938,
+      "orientation_error_deg": 1.5427394144437827,
+      "corner_rms_px": 3.3110593160670434,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6365205547156837,
+        "median_rms_px": 0.6001965400097736,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675956639648,
+      "position_error_mm": 10.706700044101463,
+      "orientation_error_deg": 1.482606088506105,
+      "corner_rms_px": 3.410092391607148,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.365297086855386,
+        "median_rms_px": 0.6061817783442722,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748675989996582,
+      "position_error_mm": 10.643250233842188,
+      "orientation_error_deg": 1.4773150401170412,
+      "corner_rms_px": 3.3226606355933357,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5934327325986292,
+        "median_rms_px": 0.5934327325986292,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748676023353271,
+      "position_error_mm": 10.929692519092962,
+      "orientation_error_deg": 1.5146900050323489,
+      "corner_rms_px": 3.2882438693405063,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6794410881668135,
+        "median_rms_px": 0.5975852080608994,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748676056710205,
+      "position_error_mm": 10.573176901254515,
+      "orientation_error_deg": 1.4695109162370907,
+      "corner_rms_px": 3.399517370385964,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3875512690074423,
+        "median_rms_px": 0.5931144584194358,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748676090067139,
+      "position_error_mm": 10.38428581329762,
+      "orientation_error_deg": 1.441341397333882,
+      "corner_rms_px": 3.4112198602066712,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4025692646187663,
+        "median_rms_px": 0.5888641048489407,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748676123423828,
+      "position_error_mm": 10.341147247193355,
+      "orientation_error_deg": 1.4359199539565064,
+      "corner_rms_px": 3.3361131684623597,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5583869587970306,
+        "median_rms_px": 0.5804950927035804,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748676156780762,
+      "position_error_mm": 10.381887685434082,
+      "orientation_error_deg": 1.4417728094154467,
+      "corner_rms_px": 3.3087460082863402,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6293644892935633,
+        "median_rms_px": 0.600501084282753,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748676190137695,
+      "position_error_mm": 10.28561967972687,
+      "orientation_error_deg": 1.4259594421216206,
+      "corner_rms_px": 3.326960348795893,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5961490315118111,
+        "median_rms_px": 0.5961490315118111,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748676223494385,
+      "position_error_mm": 10.191246625013829,
+      "orientation_error_deg": 1.4151424558811676,
+      "corner_rms_px": 3.3299585393611104,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6183930581746421,
+        "median_rms_px": 0.5956614265814871,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748676256851318,
+      "position_error_mm": 10.283319215373961,
+      "orientation_error_deg": 1.4283985669885468,
+      "corner_rms_px": 3.406141624143256,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3901502804585302,
+        "median_rms_px": 0.594472000834119,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748676290208252,
+      "position_error_mm": 9.926622754829673,
+      "orientation_error_deg": 1.3753109419251572,
+      "corner_rms_px": 3.423285231917279,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3500051923235227,
+        "median_rms_px": 0.5641274591309351,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748676323564941,
+      "position_error_mm": 10.02317641179056,
+      "orientation_error_deg": 1.3898807860323101,
+      "corner_rms_px": 3.324592675759505,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7596445842890293,
+        "median_rms_px": 0.5630600473012651,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748676356921875,
+      "position_error_mm": 10.293326877158295,
+      "orientation_error_deg": 1.4264436781515522,
+      "corner_rms_px": 3.3514126919878975,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5845719191893695,
+        "median_rms_px": 0.5845719191893695,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748676390278809,
+      "position_error_mm": 10.526245968677971,
+      "orientation_error_deg": 1.4604769051930413,
+      "corner_rms_px": 3.2983626876831873,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6938349658321525,
+        "median_rms_px": 0.5893214703404428,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748676423635498,
+      "position_error_mm": 10.26813603984867,
+      "orientation_error_deg": 1.4204676779142016,
+      "corner_rms_px": 3.40119872946225,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.37951493333335135,
+        "median_rms_px": 0.5959617792326025,
+        "evaluations": 4
+      }
+    },
+    {
+      "image_stamp_ns": 1792748676456992432,
+      "position_error_mm": 10.162560672120668,
+      "orientation_error_deg": 1.4124932707745241,
+      "corner_rms_px": 3.3324484370717973,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5466105373080548,
+        "median_rms_px": 0.5842144356126439,
+        "evaluations": 4
+      }
+    }
+  ]
+}

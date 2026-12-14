@@ -1,0 +1,133 @@
+{
+  "reference_frame": "base_link",
+  "tool_frame": "tool0",
+  "group": "ur_manipulator",
+  "selected_controller": "scaled_joint_trajectory_controller",
+  "nodes": [
+    "/move_group",
+    "/move_group_private_101146114949232",
+    "/transform_listener_impl_5bfdea427620",
+    "/move_group",
+    "/_ros2cli_daemon_30_5e85366e7698497cbd17fe7c53547dd7",
+    "/controller_manager",
+    "/joint_trajectory_controller",
+    "/joint_state_broadcaster",
+    "/forward_velocity_controller",
+    "/io_and_status_controller",
+    "/forward_position_controller",
+    "/forward_effort_controller",
+    "/speed_scaling_state_broadcaster",
+    "/force_mode_controller",
+    "/transform_listener_impl_701cac004b50",
+    "/force_torque_sensor_broadcaster",
+    "/passthrough_trajectory_controller",
+    "/tcp_pose_broadcaster",
+    "/freedrive_mode_controller",
+    "/tool_contact_controller",
+    "/ur_configuration_controller",
+    "/scaled_joint_trajectory_controller",
+    "/dashboard_client",
+    "/ur_robot_state_helper",
+    "/controller_stopper",
+    "/urscript_interface",
+    "/robot_state_publisher",
+    "/rviz2",
+    "/transform_listener_impl_623dd32644c0",
+    "/trajectory_until_node",
+    "/ur_cartesian_tp_cli"
+  ],
+  "motion_unavailable_reasons": [
+    "Active driver does not use extracted factory calibration; restart driver and MoveIt with the same calibration file, then re-save poses"
+  ],
+  "model": {
+    "robot_name": "ur",
+    "groups": [
+      "ur_manipulator"
+    ],
+    "chain": {
+      "base_link": "base_link",
+      "tip_link": "tool0"
+    },
+    "links": [
+      "world",
+      "base_link",
+      "base_link_inertia",
+      "shoulder_link",
+      "upper_arm_link",
+      "forearm_link",
+      "wrist_1_link",
+      "wrist_2_link",
+      "wrist_3_link",
+      "ft_frame",
+      "base",
+      "flange",
+      "tool0"
+    ]
+  },
+  "measured_joints_rad": {
+    "shoulder_pan_joint": 2.09808349609375e-05,
+    "shoulder_lift_joint": -1.570817609826559,
+    "elbow_joint": 2.2236500875294496e-05,
+    "wrist_1_joint": -1.570810934106344,
+    "wrist_2_joint": 4.1200728446710855e-05,
+    "wrist_3_joint": -3.034273256474762e-05
+  },
+  "measured_tool_pose": {
+    "translation_m": [
+      -1.462201856729416e-05,
+      0.22314999975784386,
+      0.6939499998392077
+    ],
+    "quaternion_xyzw": [
+      -0.7071067804614813,
+      -3.7539640761159194e-05,
+      6.429364380737522e-06,
+      0.707106780885912
+    ]
+  },
+  "controllers": {
+    "joint_trajectory_controller": "inactive",
+    "joint_state_broadcaster": "active",
+    "forward_velocity_controller": "inactive",
+    "io_and_status_controller": "active",
+    "forward_position_controller": "inactive",
+    "forward_effort_controller": "inactive",
+    "speed_scaling_state_broadcaster": "active",
+    "force_mode_controller": "inactive",
+    "force_torque_sensor_broadcaster": "active",
+    "passthrough_trajectory_controller": "inactive",
+    "tcp_pose_broadcaster": "active",
+    "freedrive_mode_controller": "inactive",
+    "tool_contact_controller": "inactive",
+    "ur_configuration_controller": "active",
+    "scaled_joint_trajectory_controller": "active"
+  },
+  "ur_signals": {
+    "program": {
+      "value": {
+        "data": true
+      },
+      "received_age_s": 1.538187277000361
+    },
+    "robot_mode": {
+      "value": {
+        "mode": 7
+      },
+      "received_age_s": 1.5380782320003163
+    },
+    "safety_mode": {
+      "value": {
+        "mode": 1
+      },
+      "received_age_s": 1.5372827319997668
+    }
+  },
+  "tf_frames_yaml": "base_link: \n  parent: 'world'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\nbase: \n  parent: 'base_link'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\nbase_link_inertia: \n  parent: 'base_link'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\ntool0: \n  parent: 'flange'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\nflange: \n  parent: 'wrist_3_link'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\nwrist_3_link: \n  parent: 'wrist_2_link'\n  broadcaster: 'default_authority'\n  rate: 19.966\n  most_recent_transform: 1791284477.506048\n  oldest_transform: 1791284475.152040\n  buffer_length: 2.354\nft_frame: \n  parent: 'wrist_3_link'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\nforearm_link: \n  parent: 'upper_arm_link'\n  broadcaster: 'default_authority'\n  rate: 19.966\n  most_recent_transform: 1791284477.506048\n  oldest_transform: 1791284475.152040\n  buffer_length: 2.354\nupper_arm_link: \n  parent: 'shoulder_link'\n  broadcaster: 'default_authority'\n  rate: 19.966\n  most_recent_transform: 1791284477.506048\n  oldest_transform: 1791284475.152040\n  buffer_length: 2.354\nshoulder_link: \n  parent: 'base_link_inertia'\n  broadcaster: 'default_authority'\n  rate: 19.966\n  most_recent_transform: 1791284477.506048\n  oldest_transform: 1791284475.152040\n  buffer_length: 2.354\nwrist_1_link: \n  parent: 'forearm_link'\n  broadcaster: 'default_authority'\n  rate: 19.966\n  most_recent_transform: 1791284477.506048\n  oldest_transform: 1791284475.152040\n  buffer_length: 2.354\nwrist_2_link: \n  parent: 'wrist_1_link'\n  broadcaster: 'default_authority'\n  rate: 19.966\n  most_recent_transform: 1791284477.506048\n  oldest_transform: 1791284475.152040\n  buffer_length: 2.354\ntool0_controller: \n  parent: 'base'\n  broadcaster: 'default_authority'\n  rate: 500.705\n  most_recent_transform: 1791284477.512042\n  oldest_transform: 1791284476.090046\n  buffer_length: 1.422\n",
+  "moveit_services": [
+    "/check_state_validity",
+    "/compute_cartesian_path",
+    "/compute_fk",
+    "/get_planning_scene",
+    "/plan_kinematic_path"
+  ]
+}

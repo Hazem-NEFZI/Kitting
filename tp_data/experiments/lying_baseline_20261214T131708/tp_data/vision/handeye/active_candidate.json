@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "candidate": "calibration_remount_20261211_20261211T161908/candidate.json",
+  "candidate_sha256": "13979a5c5bb9375718459c9659d2b142f79785d8ba500508ad431216842006d9",
+  "independent_validation": "validation_20261211T162115.json",
+  "independent_point_rms_px": 3.36578194530808,
+  "selected_at_utc": "2026-12-11T16:24:08.713576+00:00",
+  "robot_motion": false,
+  "requires_new_scene_review": true
+}

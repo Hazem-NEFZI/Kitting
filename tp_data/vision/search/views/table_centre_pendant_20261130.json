@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "name": "table_centre_pendant_20261130",
+  "joints": {
+    "shoulder_pan_joint": 1.5707963267948966,
+    "shoulder_lift_joint": -2.0943951023931953,
+    "elbow_joint": 0.6983062337229312,
+    "wrist_1_joint": -0.5235987755982988,
+    "wrist_2_joint": -1.5707963267948966,
+    "wrist_3_joint": 1.5707963267948966
+  },
+  "joints_degrees": {
+    "shoulder_pan_joint": 90.0,
+    "shoulder_lift_joint": -120.0,
+    "elbow_joint": 40.01,
+    "wrist_1_joint": -30.0,
+    "wrist_2_joint": -90.0,
+    "wrist_3_joint": 90.0
+  },
+  "T_base_tool0": [
+    [
+      -0.03930509314218294,
+      -0.9988916806232984,
+      0.025894401608204196,
+      -0.12582114128829347
+    ],
+    [
+      -0.9395077190946441,
+      0.045768179634921614,
+      0.3394562114536795,
+      0.032517314681391206
+    ],
+    [
+      -0.34026512518132657,
+      -0.010985632183365197,
+      -0.9402653670485095,
+      0.51481000381209
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_base_camera": [
+    [
+      0.9982805027633035,
+      -0.05341412499947441,
+      0.024144752083768695,
+      -0.1556382257511676
+    ],
+    [
+      -0.05849711550501409,
+      -0.9341993407567571,
+      0.3519228313241892,
+      0.10423444504749002
+    ],
+    [
+      0.0037583613768728706,
+      -0.3527300993396808,
+      -0.9357175598114957,
+      0.5097116171123655
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "candidate_sha256": "13979a5c5bb9375718459c9659d2b142f79785d8ba500508ad431216842006d9",
+  "model_sha256": "4f36289a0d701acf6b28e57cfc061a5d90a48eb4c4e2995ce83c39c09bd5d414",
+  "source": "user pendant photo 2026-11-30; not a live measured snapshot; transforms recomputed from unchanged target joints and independently screened camera-remount calibration",
+  "validated_motion_path": false,
+  "recomputed_at_utc": "2026-12-11T16:33:31.728290+00:00",
+  "previous_view_backup": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/handeye/calibration_remount_20261211_20261211T161908/previous_state/table_centre_pendant_20261130.json"
+}

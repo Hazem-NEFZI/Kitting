@@ -1,0 +1,7 @@
+trial,item,method,execute_requested,attempted,outcome,run_elapsed_s,sequence_elapsed_s,pick,place,physical_result_reported,human_reported_success,placement_error_mm,final_alignment_xy_error_mm,failure,notes
+20261116T112608_699f8c4a,bottle,visual-align,True,True,stopped,2.5824863320003715,,unknown,unknown,False,False,,,"UR program, mode, or safety state is not ready",
+20261116T112648_614a2b80,bottle,visual-align,True,True,stopped,2.8659794949999196,,unknown,unknown,False,False,,,"UR program, mode, or safety state is not ready",
+20261116T112739_0faf1532,bottle,visual-align,True,True,stopped,12.961150623000322,,unknown,unknown,False,False,,,"Scene scan failed: {'Waiting for joints covering the image timestamp': 14, 'Need exactly one cap': 231, 'Cap contour does not support a 26 mm circle on the known-height plane': 67}; diagnostics: /home/hazem-nefzi/ros2_tp_ws/tp_data/vision/kitting/failed_scene_1794828472850275483.json",
+20261116T113810_d89f6b18,bottle,visual-align,True,True,completed_unverified_grasp,109.05959968699972,97.85680570800014,yes,yes,True,True,,1.0250239371287964,,
+20261116T114242_9cb64645,bottle,visual-align,True,True,stopped,2.5568849699993734,,unknown,unknown,False,False,,,"UR program, mode, or safety state is not ready",
+20261116T114320_cef9bd67,bottle,visual-align,True,True,completed_unverified_grasp,143.1226680639993,129.7484530970005,yes,yes,True,True,5.0,1.3158601426893686,,

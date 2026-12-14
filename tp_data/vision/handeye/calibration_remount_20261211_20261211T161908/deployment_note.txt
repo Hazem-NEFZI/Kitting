@@ -1,0 +1,10 @@
+Camera remount calibration selected 2026-12-11.
+15 independent training poses, each with 21/21 detections and stationary joints.
+Leave-one-pose-out RMS median 2.3081 px, maximum 4.6373 px.
+Independent validation_01 frozen-transform RMS 3.3658 px; 5 px screen passed.
+Pixel validation is not a physical positioning or grasp-clearance certification.
+Old candidate untouched; previous teaching and scene contract preserved in previous_state/.
+NEXUS and all vision processes must restart to load the selection.
+Install/review regenerated camera collision geometry before any motion.
+Fresh search and new supervised teaching required; old points are not replayable.
+No motion or gripper commands sent during this update.

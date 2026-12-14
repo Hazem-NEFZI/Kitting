@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "bag": "pose_11",
+  "topic_counts": {
+    "/tf_static": 2,
+    "/tf": 4221,
+    "/camera/camera/color/camera_info": 272,
+    "/camera/camera/color/image_raw": 272,
+    "/joint_states": 4044
+  },
+  "matched_frames": 241,
+  "excluded_frames": 31,
+  "max_joint_peak_to_peak_rad": 0.00019931793212890625,
+  "representative_joints_rad": {
+    "shoulder_lift_joint": -0.9574985665133973,
+    "elbow_joint": 0.8775361219989222,
+    "wrist_1_joint": -1.259510115986206,
+    "wrist_2_joint": -1.6361835638629358,
+    "wrist_3_joint": -0.3383596579181116,
+    "shoulder_pan_joint": 0.17256365716457367
+  },
+  "sampled_marker_checks": [
+    {
+      "stamp_ns": 1792505292944315674,
+      "ids": [
+        0
+      ],
+      "rms_px": [
+        [
+          0.6357567962964663,
+          9.596509745312867
+        ]
+      ]
+    },
+    {
+      "stamp_ns": 1792505294945707520,
+      "ids": [
+        0
+      ],
+      "rms_px": [
+        [
+          0.6303294006124939,
+          9.58101568851451
+        ]
+      ]
+    },
+    {
+      "stamp_ns": 1792505296947136230,
+      "ids": [
+        0
+      ],
+      "rms_px": [
+        [
+          0.6335902034872342,
+          9.57573203799664
+        ]
+      ]
+    },
+    {
+      "stamp_ns": 1792505298948512451,
+      "ids": [
+        0
+      ],
+      "rms_px": [
+        [
+          0.6263242285770818,
+          9.587501357071249
+        ]
+      ]
+    },
+    {
+      "stamp_ns": 1792505300949883545,
+      "ids": [
+        0
+      ],
+      "rms_px": [
+        [
+          0.6738780427846058,
+          9.552161330565479
+        ]
+      ]
+    }
+  ],
+  "handeye_solution_computed": false
+}

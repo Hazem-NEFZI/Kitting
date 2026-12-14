@@ -1,0 +1,4884 @@
+{
+  "schema": 1,
+  "robot_motion": false,
+  "grasp_authorized": false,
+  "motion_model": "horizontal",
+  "requested_wrist_mode": "adaptive",
+  "scene": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/search/automatic_lying_scene.json",
+  "scene_sha256": "3c56b70fdb5b46d268dd1247f442c81305ac8d679516a4d630f8463759710149",
+  "tcp_sha256": "59bba63af532aa10158247d50614d468edb52c3d4200faddf6b8193c83b842f6",
+  "limitations": [
+    "Cap grasp is hypothetical, not taught or physically validated.",
+    "Tool jaw axis x/y and finger-to-TCP geometry must be measured.",
+    "37 mm release opening presumed from prior recipe, not measured here.",
+    "Bottle-only geometry excludes robot, fingers, cables and obstacles.",
+    "Table support is an ideal contact hypothesis, not force or slip control.",
+    "Saved scene and joint seed are offline evidence, never live authorization.",
+    "Free-wrist results are diagnostic; do not override the requested wrist constraint."
+  ],
+  "alternatives": [
+    {
+      "jaw_axis_assumption": "y_reversed",
+      "required_opening_mm": 30.0,
+      "cap_diameter_mm": 26.0,
+      "cap_length_mm": 25.0,
+      "table_z_m": 0.004433809113004299,
+      "cap_surface_table_gap_mm": 7.000000000000004,
+      "stages": [
+        {
+          "name": "above_pick",
+          "grasp_position_m": [
+            0.1391244018611957,
+            0.23458762225348276,
+            0.13043380911300428
+          ],
+          "tool_rotation": [
+            [
+              -0.10451475420581595,
+              -0.9945233361532035,
+              0.0
+            ],
+            [
+              -0.9945233361532035,
+              0.10451475420581595,
+              0.0
+            ],
+            [
+              -0.0,
+              -0.0,
+              -1.0
+            ]
+          ]
+        },
+        {
+          "name": "pick",
+          "grasp_position_m": [
+            0.1391244018611957,
+            0.23458762225348276,
+            0.024433809113004305
+          ],
+          "tool_rotation": [
+            [
+              -0.10451475420581595,
+              -0.9945233361532035,
+              0.0
+            ],
+            [
+              -0.9945233361532035,
+              0.10451475420581595,
+              0.0
+            ],
+            [
+              -0.0,
+              -0.0,
+              -1.0
+            ]
+          ]
+        },
+        {
+          "name": "lift",
+          "grasp_position_m": [
+            0.1391244018611957,
+            0.23458762225348276,
+            0.13043380911300428
+          ],
+          "tool_rotation": [
+            [
+              -0.10451475420581595,
+              -0.9945233361532035,
+              0.0
+            ],
+            [
+              -0.9945233361532035,
+              0.10451475420581595,
+              0.0
+            ],
+            [
+              -0.0,
+              -0.0,
+              -1.0
+            ]
+          ]
+        },
+        {
+          "name": "above_place",
+          "grasp_position_m": [
+            -0.038572575422444605,
+            0.2422115364821707,
+            0.13043380911300428
+          ],
+          "tool_rotation": [
+            [
+              -0.10451475420581595,
+              -0.9945233361532035,
+              0.0
+            ],
+            [
+              -0.9945233361532035,
+              0.10451475420581595,
+              0.0
+            ],
+            [
+              -0.0,
+              -0.0,
+              -1.0
+            ]
+          ]
+        },
+        {
+          "name": "place",
+          "grasp_position_m": [
+            -0.038572575422444605,
+            0.2422115364821707,
+            0.07043380911300427
+          ],
+          "tool_rotation": [
+            [
+              -0.10451475420581595,
+              -0.9945233361532035,
+              0.0
+            ],
+            [
+              -0.9945233361532035,
+              0.10451475420581595,
+              0.0
+            ],
+            [
+              -0.0,
+              -0.0,
+              -1.0
+            ]
+          ]
+        },
+        {
+          "name": "retreat",
+          "grasp_position_m": [
+            -0.038572575422444605,
+            0.2422115364821707,
+            0.13043380911300428
+          ],
+          "tool_rotation": [
+            [
+              -0.10451475420581595,
+              -0.9945233361532035,
+              0.0
+            ],
+            [
+              -0.9945233361532035,
+              0.10451475420581595,
+              0.0
+            ],
+            [
+              -0.0,
+              -0.0,
+              -1.0
+            ]
+          ]
+        }
+      ],
+      "motion_model": "horizontal_cap_transfer_v1",
+      "placement_support_height_above_table_mm": 46.0,
+      "placement_axis_midpoint_base_m": [
+        -0.033190065580845085,
+        0.2934294882940607,
+        0.0704338091130043
+      ],
+      "final_object_axis_base": [
+        -0.10451475420581595,
+        -0.9945233361532035,
+        -4.1260545072597537e-16
+      ],
+      "orientation_preserved": true,
+      "support_validated": false,
+      "finger_clearance_validated": false,
+      "diagnostic_scene": false,
+      "adaptive_wrist_ik": {
+        "wrist_2_fixed_minus_90": false,
+        "all_sampled_targets_feasible": true,
+        "wrist_2_bounds_rad": [
+          -1.6580627893946132,
+          -1.4835298641951802
+        ],
+        "stages": [
+          {
+            "name": "above_pick",
+            "valid": true,
+            "tcp_error_mm": 3.037927827035954e-08,
+            "orientation_error_deg": 2.2705652766290558e-07,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5319488211730617,
+              "shoulder_lift_joint": -1.8173270345090162,
+              "elbow_joint": 1.8512868657427368,
+              "wrist_1_joint": -1.6067717597220947,
+              "wrist_2_joint": -1.522666557010745,
+              "wrist_3_joint": 0.6399527831752332
+            },
+            "tool_position_m": [
+              0.139124401548075,
+              0.23458762278647183,
+              0.2831538091264385
+            ],
+            "tool_within_configured_workspace": true
+          },
+          {
+            "name": "pick",
+            "valid": true,
+            "tcp_error_mm": 2.1048585924144136e-05,
+            "orientation_error_deg": 6.836831738077763e-06,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5236621718670009,
+              "shoulder_lift_joint": -1.652536392633384,
+              "elbow_joint": 2.2547022493782913,
+              "wrist_1_joint": -2.175469838530613,
+              "wrist_2_joint": -1.531663702738903,
+              "wrist_3_joint": 0.6565894986253702
+            },
+            "tool_position_m": [
+              0.13912441128707365,
+              0.23458762708560318,
+              0.17715382873162325
+            ],
+            "tool_within_configured_workspace": true
+          },
+          {
+            "name": "lift",
+            "valid": true,
+            "tcp_error_mm": 2.0319686606751967e-06,
+            "orientation_error_deg": 8.24575898529709e-07,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5319488116086242,
+              "shoulder_lift_joint": -1.8173270561960326,
+              "elbow_joint": 1.851286895831099,
+              "wrist_1_joint": -1.6067717816544929,
+              "wrist_2_joint": -1.522666548621159,
+              "wrist_3_joint": 0.6399527734825892
+            },
+            "tool_position_m": [
+              0.13912439991658757,
+              0.23458762015682388,
+              0.28315380719529026
+            ],
+            "tool_within_configured_workspace": true
+          },
+          {
+            "name": "above_place",
+            "valid": true,
+            "tcp_error_mm": 1.8216125522371567e-08,
+            "orientation_error_deg": 5.764805293957919e-08,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.163698312728805,
+              "shoulder_lift_joint": -1.9561785395664546,
+              "elbow_joint": 1.940731411735871,
+              "wrist_1_joint": -1.55730736139112,
+              "wrist_2_joint": -1.5224487322427769,
+              "wrist_3_joint": 1.2690199053302864
+            },
+            "tool_position_m": [
+              -0.03857257529278734,
+              0.2422115364143054,
+              0.2831538091175768
+            ],
+            "tool_within_configured_workspace": true
+          },
+          {
+            "name": "place",
+            "valid": true,
+            "tcp_error_mm": 2.201215250727463e-05,
+            "orientation_error_deg": 6.086379434711028e-06,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1584383737464825,
+              "shoulder_lift_joint": -1.912557466407835,
+              "elbow_joint": 2.2011243978538957,
+              "wrist_1_joint": -1.861655181729863,
+              "wrist_2_joint": -1.5247536447834622,
+              "wrist_3_joint": 1.2777606858347628
+            },
+            "tool_position_m": [
+              -0.03857256757352104,
+              0.24221153762829228,
+              0.22315382819601426
+            ],
+            "tool_within_configured_workspace": true
+          },
+          {
+            "name": "retreat",
+            "valid": true,
+            "tcp_error_mm": 2.6529710370738744e-05,
+            "orientation_error_deg": 1.4792582235380267e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1636982023866838,
+              "shoulder_lift_joint": -1.9561789461183876,
+              "elbow_joint": 1.9407318363505615,
+              "wrist_1_joint": -1.557307627352547,
+              "wrist_2_joint": -1.5224486605292284,
+              "wrist_3_joint": 1.269019808508476
+            },
+            "tool_position_m": [
+              -0.03857258269789433,
+              0.2422114801450555,
+              0.2831537890687092
+            ],
+            "tool_within_configured_workspace": true
+          }
+        ],
+        "note": "Target IK only; no joint interpolation, collision or live-start validation."
+      },
+      "intermediate_path": {
+        "all_samples_feasible": true,
+        "failure": null,
+        "samples": [
+          {
+            "stage": "above_pick",
+            "name": "above_pick",
+            "valid": true,
+            "tcp_error_mm": 3.037927827035954e-08,
+            "orientation_error_deg": 2.2705652766290558e-07,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5319488211730617,
+              "shoulder_lift_joint": -1.8173270345090162,
+              "elbow_joint": 1.8512868657427368,
+              "wrist_1_joint": -1.6067717597220947,
+              "wrist_2_joint": -1.522666557010745,
+              "wrist_3_joint": 0.6399527831752332
+            },
+            "tool_position_m": [
+              0.139124401548075,
+              0.23458762278647183,
+              0.2831538091264385
+            ],
+            "tool_within_configured_workspace": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.487767882471576e-05,
+            "orientation_error_deg": 2.4262511341460906e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5317376524351806,
+              "shoulder_lift_joint": -1.8165644513819972,
+              "elbow_joint": 1.8645597064477932,
+              "wrist_1_joint": -1.6208230015957898,
+              "wrist_2_joint": -1.5227108543771786,
+              "wrist_3_joint": 0.6403939956142661
+            },
+            "tool_position_m": [
+              0.13912443131783458,
+              0.23458768993579243,
+              0.2802093849666588
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.12748936466855984
+            ],
+            "max_joint_step_deg": 0.8050768562802246,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.5840105550930457e-05,
+            "orientation_error_deg": 2.4448366218989088e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.531525051195421,
+              "shoulder_lift_joint": -1.8156203950569128,
+              "elbow_joint": 1.8777164005758264,
+              "wrist_1_joint": -1.634939959409589,
+              "wrist_2_joint": -1.5227645742757627,
+              "wrist_3_joint": 0.6408366565592132
+            },
+            "tool_position_m": [
+              0.13912443151675108,
+              0.23458769010668967,
+              0.27726494172295435
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.1245449202241154
+            ],
+            "max_joint_step_deg": 0.8088421022949225,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.6838716623160623e-05,
+            "orientation_error_deg": 2.4629781821709184e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5313112623233973,
+              "shoulder_lift_joint": -1.814491897367285,
+              "elbow_joint": 1.890757033541724,
+              "wrist_1_joint": -1.6491253031063096,
+              "wrist_2_joint": -1.5228280387130007,
+              "wrist_3_joint": 0.641280961636204
+            },
+            "tool_position_m": [
+              0.1391244316891168,
+              0.2345876902356018,
+              0.2743204985035467
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.12160047577967095
+            ],
+            "max_joint_step_deg": 0.8127603247645917,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.7870303039053902e-05,
+            "orientation_error_deg": 2.480883131623304e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5310962755629481,
+              "shoulder_lift_joint": -1.8131764206513596,
+              "elbow_joint": 1.9036822102726434,
+              "wrist_1_joint": -1.6633821649154579,
+              "wrist_2_joint": -1.522901391151251,
+              "wrist_3_joint": 0.6417269064808453
+            },
+            "tool_position_m": [
+              0.13912443183320447,
+              0.23458769033146043,
+              0.2713760552998987
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.11865603133522651
+            ],
+            "max_joint_step_deg": 0.8168580107654457,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.8932205254695083e-05,
+            "orientation_error_deg": 2.4984901860232537e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.530880082306153,
+              "shoulder_lift_joint": -1.8116713247242189,
+              "elbow_joint": 1.9164924329187254,
+              "wrist_1_joint": -1.6777136764532985,
+              "wrist_2_joint": -1.5229847821357667,
+              "wrist_3_joint": 0.6421744837999154
+            },
+            "tool_position_m": [
+              0.1391244319489249,
+              0.23458769038617583,
+              0.2684316121128484
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.11571158689078206
+            ],
+            "max_joint_step_deg": 0.8211351251613118,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.0030365941838757e-05,
+            "orientation_error_deg": 2.515660947169946e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5306626757780856,
+              "shoulder_lift_joint": -1.809973867912366,
+              "elbow_joint": 1.9291881020555663,
+              "wrist_1_joint": -1.692122968839786,
+              "wrist_2_joint": -1.5230783692827,
+              "wrist_3_joint": 0.6426236831619743
+            },
+            "tool_position_m": [
+              0.1391244320365255,
+              0.23458769039462862,
+              0.2654871689499861
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.11276714244633762
+            ],
+            "max_joint_step_deg": 0.8255916395157283,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.3769758976865495e-11,
+            "orientation_error_deg": 1.908954046273725e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5304437877408832,
+              "shoulder_lift_joint": -1.8080817429108713,
+              "elbow_joint": 1.9417701998364323,
+              "wrist_1_joint": -1.7066137185398407,
+              "wrist_2_joint": -1.5231821287452971,
+              "wrist_3_joint": 0.6430742860303851
+            },
+            "tool_position_m": [
+              0.13912440186119132,
+              0.23458762225354587,
+              0.262542698001893
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.10982269800189318
+            ],
+            "max_joint_step_deg": 0.8302587997935919,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.3119699771934925e-11,
+            "orientation_error_deg": 1.885923497973848e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5302239424680566,
+              "shoulder_lift_joint": -1.8059909368846434,
+              "elbow_joint": 1.9542375700108319,
+              "wrist_1_joint": -1.721187976309282,
+              "wrist_2_joint": -1.5232966099186547,
+              "wrist_3_joint": 0.6435266845966541
+            },
+            "tool_position_m": [
+              0.1391244018611867,
+              0.23458762225354512,
+              0.2595982535574498
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.10687825355744873
+            ],
+            "max_joint_step_deg": 0.8350434597247434,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.1383271839603343e-11,
+            "orientation_error_deg": 1.8563724505919117e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5300028759852552,
+              "shoulder_lift_joint": -1.8036989481756325,
+              "elbow_joint": 1.9665909885077293,
+              "wrist_1_joint": -1.7358494023143598,
+              "wrist_2_joint": -1.523421802472276,
+              "wrist_3_joint": 0.6439806529705205
+            },
+            "tool_position_m": [
+              0.13912440186118866,
+              0.23458762225354232,
+              0.2566538091130073
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.10393380911300429
+            ],
+            "max_joint_step_deg": 0.8400378317343029,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.1220463931432218e-11,
+            "orientation_error_deg": 1.816669038901826e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5297805901086391,
+              "shoulder_lift_joint": -1.8012026427546148,
+              "elbow_joint": 1.9788304583174652,
+              "wrist_1_joint": -1.7506011205223397,
+              "wrist_2_joint": -1.5235578920297028,
+              "wrist_3_joint": 0.6444361657846576
+            },
+            "tool_position_m": [
+              0.13912440186118794,
+              0.23458762225354132,
+              0.25370936466855765
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.10098936466855984
+            ],
+            "max_joint_step_deg": 0.8452111938835403,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.0413113720540672e-11,
+            "orientation_error_deg": 1.789443280187806e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5295570891560057,
+              "shoulder_lift_joint": -1.7984987927642186,
+              "elbow_joint": 1.9909558842632862,
+              "wrist_1_joint": -1.7654462500338914,
+              "wrist_2_joint": -1.5237050710644544,
+              "wrist_3_joint": 0.6448931932449019
+            },
+            "tool_position_m": [
+              0.13912440186118713,
+              0.2345876222535382,
+              0.2507649202241212
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.0980449202241154
+            ],
+            "max_joint_step_deg": 0.8505632673370178,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 9.971361958575942e-12,
+            "orientation_error_deg": 1.7688707754706953e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5293323801091763,
+              "shoulder_lift_joint": -1.795584078657131,
+              "elbow_joint": 2.0029670731595863,
+              "wrist_1_joint": -1.780387903082649,
+              "wrist_2_joint": -1.5238635388046395,
+              "wrist_3_joint": 0.6453517008238724
+            },
+            "tool_position_m": [
+              0.1391244018611877,
+              0.23458762225353888,
+              0.2478204757796697
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.09510047577967096
+            ],
+            "max_joint_step_deg": 0.8560936586425902,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 8.70255702429498e-12,
+            "orientation_error_deg": 1.7664937045353014e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5291064727857544,
+              "shoulder_lift_joint": -1.79245509161109,
+              "elbow_joint": 2.0148637338198476,
+              "wrist_1_joint": -1.795429182608164,
+              "wrist_2_joint": -1.5240335011146797,
+              "wrist_3_joint": 0.6458116489381903
+            },
+            "tool_position_m": [
+              0.13912440186118807,
+              0.2345876222535355,
+              0.24487603133523209
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.09215603133522651
+            ],
+            "max_joint_step_deg": 0.8618018352885491,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 9.05078636818862e-12,
+            "orientation_error_deg": 1.756178244408958e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5288793800206715,
+              "shoulder_lift_joint": -1.7891083362551554,
+              "elbow_joint": 2.0266454769250566,
+              "wrist_1_joint": -1.81057317937873,
+              "wrist_2_joint": -1.5242151703509415,
+              "wrist_3_joint": 0.6462729926092877
+            },
+            "tool_position_m": [
+              0.1391244018611891,
+              0.23458762225353524,
+              0.24193158689078811
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.08921158689078207
+            ],
+            "max_joint_step_deg": 0.8676870999131798,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.3253483533163148e-11,
+            "orientation_error_deg": 1.741849943594851e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5286511178572931,
+              "shoulder_lift_joint": -1.7855402337452788,
+              "elbow_joint": 2.0383118147607,
+              "wrist_1_joint": -1.8258229686343053,
+              "wrist_2_joint": -1.52440876518791,
+              "wrist_3_joint": 0.6467356811075775
+            },
+            "tool_position_m": [
+              0.13912440186119182,
+              0.23458762225353433,
+              0.23898714244634967
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.08626714244633762
+            ],
+            "max_joint_step_deg": 0.8737485628084076,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.3594849803626987e-11,
+            "orientation_error_deg": 1.7357646310827543e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.528421705748388,
+              "shoulder_lift_joint": -1.7817471252275245,
+              "elbow_joint": 2.049862160832933,
+              "wrist_1_joint": -1.841181606222074,
+              "wrist_2_joint": -1.5246145104112478,
+              "wrist_3_joint": 0.6471996575799916
+            },
+            "tool_position_m": [
+              0.13912440186119146,
+              0.23458762225353236,
+              0.23604269800190592
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.08332269800189318
+            ],
+            "max_joint_step_deg": 0.8799851128501389,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.6830112296026216e-11,
+            "orientation_error_deg": 1.7451700209492697e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.528191166766696,
+              "shoulder_lift_joint": -1.7777252757304258,
+              "elbow_joint": 2.061295829372797,
+              "wrist_1_joint": -1.85665212419221,
+              "wrist_2_joint": -1.5248326366738785,
+              "wrist_3_joint": 0.6476648586610616
+            },
+            "tool_position_m": [
+              0.13912440186118943,
+              0.23458762225353313,
+              0.23309825355746322
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.08037825355744874
+            ],
+            "max_joint_step_deg": 0.8863953865700895,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.7277817953662736e-11,
+            "orientation_error_deg": 1.786855425278974e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5279595278250143,
+              "shoulder_lift_joint": -1.7734708785294808,
+              "elbow_joint": 2.072612034739311,
+              "wrist_1_joint": -1.8722375258219983,
+              "wrist_2_joint": -1.5250633802109994,
+              "wrist_3_joint": 0.6481312140676276
+            },
+            "tool_position_m": [
+              0.13912440186119254,
+              0.23458762225353197,
+              0.2301538091130199
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.07743380911300429
+            ],
+            "max_joint_step_deg": 0.8929777354031829,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.164401071134348e-11,
+            "orientation_error_deg": 1.8114704228741315e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5277268199057362,
+              "shoulder_lift_joint": -1.7689800600288264,
+              "elbow_joint": 2.0838098907313807,
+              "wrist_1_joint": -1.8879407800334913,
+              "wrist_2_joint": -1.5253069825096353,
+              "wrist_3_joint": 0.6485986461779086
+            },
+            "tool_position_m": [
+              0.13912440186119376,
+              0.23458762225353405,
+              0.22720936466857966
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.07448936466855985
+            ],
+            "max_joint_step_deg": 0.8997301909395837,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.4909419128096283e-11,
+            "orientation_error_deg": 1.850746049031414e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.527493078299132,
+              "shoulder_lift_joint": -1.7642488852072113,
+              "elbow_joint": 2.0948884098199807,
+              "wrist_1_joint": -1.9037648151693385,
+              "wrist_2_joint": -1.5255636899281722,
+              "wrist_3_joint": 0.6490670695951609
+            },
+            "tool_position_m": [
+              0.13912440186119476,
+              0.2345876222535314,
+              0.22426492022413824
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.0715449202241154
+            ],
+            "max_joint_step_deg": 0.9066504281507678,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.1427573433779365e-11,
+            "orientation_error_deg": 1.89610382368554e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5272583428503784,
+              "shoulder_lift_joint": -1.7592733636771232,
+              "elbow_joint": 2.105846502312074,
+              "wrist_1_joint": -1.919712512089873,
+              "wrist_2_joint": -1.5258337532610047,
+              "wrist_3_joint": 0.6495363906973427
+            },
+            "tool_position_m": [
+              0.13912440186119598,
+              0.23458762225353047,
+              0.22132047577970015
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.06860047577967096
+            ],
+            "max_joint_step_deg": 0.9137357265004095,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.357233930660822e-11,
+            "orientation_error_deg": 1.931298471019476e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5270226582142761,
+              "shoulder_lift_joint": -1.754049456407959,
+              "elbow_joint": 2.116682975459312,
+              "wrist_1_joint": -1.9357866965539046,
+              "wrist_2_joint": -1.5261174272432325,
+              "wrist_3_joint": 0.6500065071733132
+            },
+            "tool_position_m": [
+              0.1391244018611974,
+              0.23458762225353152,
+              0.2183760313352575
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.06565603133522652
+            ],
+            "max_joint_step_deg": 0.9209829289037638,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.633298142940484e-11,
+            "orientation_error_deg": 1.939554051414569e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5267860741171764,
+              "shoulder_lift_joint": -1.7485730831653767,
+              "elbow_joint": 2.1273965325245467,
+              "wrist_1_joint": -1.9519901308446148,
+              "wrist_2_joint": -1.5264149699901468,
+              "wrist_3_joint": 0.6504773075474286
+            },
+            "tool_position_m": [
+              0.1391244018611984,
+              0.23458762225353041,
+              0.21543158689081557
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.06271158689078207
+            ],
+            "max_joint_step_deg": 0.928388398475252,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 4.288452004482547e-11,
+            "orientation_error_deg": 1.9734245997774378e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5265486456250792,
+              "shoulder_lift_joint": -1.7428401307203385,
+              "elbow_joint": 2.137985771821131,
+              "wrist_1_joint": -1.9683255046024533,
+              "wrist_2_joint": -1.5267266423660233,
+              "wrist_3_joint": 0.6509486706942315
+            },
+            "tool_position_m": [
+              0.13912440186119907,
+              0.2345876222535287,
+              0.2124871424463772
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.05976714244633763
+            ],
+            "max_joint_step_deg": 0.9359479730929026,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 4.346094202662718e-11,
+            "orientation_error_deg": 2.0278382307865896e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5263104334166697,
+              "shoulder_lift_joint": -1.736846461882647,
+              "elbow_joint": 2.1484491857407524,
+              "wrist_1_joint": -1.9847954248265707,
+              "wrist_2_joint": -1.5270527072766158,
+              "wrist_3_joint": 0.6514204653451627
+            },
+            "tool_position_m": [
+              0.1391244018612027,
+              0.23458762225352797,
+              0.2095426980019336
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.056822698001893185
+            ],
+            "max_joint_step_deg": 0.943656917759087,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 4.759954981135441e-11,
+            "orientation_error_deg": 2.0501125504343946e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5260715040599866,
+              "shoulder_lift_joint": -1.7305879254142236,
+              "elbow_joint": 2.158785159786798,
+              "wrist_1_joint": -2.0014024050069796,
+              "wrist_2_joint": -1.5273934288795918,
+              "wrist_3_joint": 0.6518925495900862
+            },
+            "tool_position_m": [
+              0.13912440186120117,
+              0.2345876222535245,
+              0.2065982535574913
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.05387825355744874
+            ],
+            "max_joint_step_deg": 0.9515098747948398,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 5.538440641810147e-11,
+            "orientation_error_deg": 2.069743627060065e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5258319302910449,
+              "shoulder_lift_joint": -1.7240603668770869,
+              "elbow_joint": 2.1689919716319723,
+              "wrist_1_joint": -2.0181488533518386,
+              "wrist_2_joint": -1.5277490717071707,
+              "wrist_3_joint": 0.6523647703765026
+            },
+            "tool_position_m": [
+              0.13912440186119981,
+              0.2345876222535231,
+              0.2036538091130536
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.0509338091130043
+            ],
+            "max_joint_step_deg": 0.9595008119942605,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 5.828796604075195e-11,
+            "orientation_error_deg": 2.1081168591982053e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5255917912924505,
+              "shoulder_lift_joint": -1.7172596404714613,
+              "elbow_joint": 2.1790677902205657,
+              "wrist_1_joint": -2.0350370600754495,
+              "wrist_2_joint": -1.5281198996950722,
+              "wrist_3_joint": 0.6528369630098366
+            },
+            "tool_position_m": [
+              0.1391244018612027,
+              0.23458762225352092,
+              0.20070936466861222
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.04798936466855987
+            ],
+            "max_joint_step_deg": 0.9676229688073651,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 6.157132171834588e-11,
+            "orientation_error_deg": 2.1173492781996023e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5253511729699422,
+              "shoulder_lift_joint": -1.7101816219174075,
+              "elbow_joint": 2.1890106749368976,
+              "wrist_1_joint": -2.0520691837157266,
+              "wrist_2_joint": -1.528506175112144,
+              "wrist_3_joint": 0.653308950659293
+            },
+            "tool_position_m": [
+              0.13912440186120606,
+              0.23458762225351898,
+              0.1977649202241717
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.04504492022411542
+            ],
+            "max_joint_step_deg": 0.9758688007328717,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 6.488208357251633e-11,
+            "orientation_error_deg": 2.1447987066682582e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5251101682241037,
+              "shoulder_lift_joint": -1.7028222224317289,
+              "elbow_joint": 2.198818574864137,
+              "wrist_1_joint": -2.0692472364542076,
+              "wrist_2_joint": -1.5289081573850722,
+              "wrist_3_joint": 0.6537805438731186
+            },
+            "tool_position_m": [
+              0.13912440186120462,
+              0.2345876222535135,
+              0.19482047577972825
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.04210047577967098
+            ],
+            "max_joint_step_deg": 0.9842299221681104,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 7.031377003456218e-11,
+            "orientation_error_deg": 2.234367185059959e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5248688772145561,
+              "shoulder_lift_joint": -1.6951774038489833,
+              "elbow_joint": 2.208489328158829,
+              "wrist_1_joint": -2.0865730684158463,
+              "wrist_2_joint": -1.5293261018128907,
+              "wrist_3_joint": 0.6542515401092779
+            },
+            "tool_position_m": [
+              0.13912440186120698,
+              0.23458762225351304,
+              0.19187603133528922
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.03915603133522652
+            ],
+            "max_joint_step_deg": 0.9926970479547671,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 7.686702092555834e-11,
+            "orientation_error_deg": 2.3304473689496774e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5246274076132339,
+              "shoulder_lift_joint": -1.6872431949316042,
+              "elbow_joint": 2.218020661569514,
+              "wrist_1_joint": -2.1040483509326244,
+              "wrist_2_joint": -1.5297602581664131,
+              "wrist_3_joint": 0.6547217232868352
+            },
+            "tool_position_m": [
+              0.13912440186120875,
+              0.23458762225351318,
+              0.18893158689085127
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.03621158689078208
+            ],
+            "max_joint_step_deg": 1.0012599340101405,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 8.281279144962436e-11,
+            "orientation_error_deg": 2.4505536146607255e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5243858748432451,
+              "shoulder_lift_joint": -1.6790157089082074,
+              "elbow_joint": 2.227410190128608,
+              "wrist_1_joint": -2.121674558761708,
+              "wrist_2_joint": -1.5302108691682657,
+              "wrist_3_joint": 0.6551908633649682
+            },
+            "tool_position_m": [
+              0.13912440186120964,
+              0.23458762225351076,
+              0.1859871424464114
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.03326714244633763
+            ],
+            "max_joint_step_deg": 1.0099073174269417,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 8.895546371909743e-11,
+            "orientation_error_deg": 2.5952543531280762e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5241444022992421,
+              "shoulder_lift_joint": -1.670491162273214,
+              "elbow_joint": 2.2366554170501396,
+              "wrist_1_joint": -2.1394529512583698,
+              "wrist_2_joint": -1.5306781688498596,
+              "wrist_3_joint": 0.655658715956666
+            },
+            "tool_position_m": [
+              0.13912440186121103,
+              0.2345876222535091,
+              0.18304269800197182
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.03032269800189319
+            ],
+            "max_joint_step_deg": 1.0186268565857652,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 9.222433951109568e-11,
+            "orientation_error_deg": 2.6758411982596105e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.523903121544806,
+              "shoulder_lift_joint": -1.6616658948723455,
+              "elbow_joint": 2.2457537338676503,
+              "wrist_1_joint": -2.157384552514012,
+              "wrist_2_joint": -1.531162380782545,
+              "wrist_3_joint": 0.6561250219851605
+            },
+            "tool_position_m": [
+              0.13912440186121292,
+              0.2345876222535075,
+              0.18009825355753029
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.027378253557448745
+            ],
+            "max_joint_step_deg": 1.027405071859779,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.0009730785092963e-10,
+            "orientation_error_deg": 2.8080817618227786e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5236621724821285,
+              "shoulder_lift_joint": -1.6525363912885602,
+              "elbow_joint": 2.254702420848487,
+              "wrist_1_joint": -2.175470130481496,
+              "wrist_2_joint": -1.5316637161812665,
+              "wrist_3_joint": 0.6565895073918475
+            },
+            "tool_position_m": [
+              0.13912440186121694,
+              0.23458762225350924,
+              0.1771538091130949
+            ],
+            "stage": "pick",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.0244338091130043
+            ],
+            "max_joint_step_deg": 1.0362272875916356,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.6973444883984365e-05,
+            "orientation_error_deg": 1.652320195053641e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5239029797197563,
+              "shoulder_lift_joint": -1.6616662871028904,
+              "elbow_joint": 2.2457542457728077,
+              "wrist_1_joint": -2.1573849450389715,
+              "wrist_2_joint": -1.5311622894500387,
+              "wrist_3_joint": 0.6561248997110382
+            },
+            "tool_position_m": [
+              0.13912435628069914,
+              0.23458756883785414,
+              0.18009824717058007
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.02737825355744875
+            ],
+            "max_joint_step_deg": 1.0362047975680944,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.7160635032784618e-05,
+            "orientation_error_deg": 1.6694776230395942e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.524144258696712,
+              "shoulder_lift_joint": -1.6704915587344378,
+              "elbow_joint": 2.236655934537404,
+              "wrist_1_joint": -2.1394533478109685,
+              "wrist_2_joint": -1.5306780759851273,
+              "wrist_3_joint": 0.6556585916393156
+            },
+            "tool_position_m": [
+              0.13912435621271155,
+              0.2345875684621406,
+              0.18304269040009866
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.030322698001893193
+            ],
+            "max_joint_step_deg": 1.0274048410930563,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.7409792341230385e-05,
+            "orientation_error_deg": 1.6870485975914302e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5243857296410369,
+              "shoulder_lift_joint": -1.67901610953475,
+              "elbow_joint": 2.2274107134653924,
+              "wrist_1_joint": -2.121674959780806,
+              "wrist_2_joint": -1.53021077486898,
+              "wrist_3_joint": 0.6551907371902244
+            },
+            "tool_position_m": [
+              0.13912435610956864,
+              0.23458756810612635,
+              0.18598713359593674
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.03326714244633763
+            ],
+            "max_joint_step_deg": 1.0186266006742135,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.7716516746929403e-05,
+            "orientation_error_deg": 1.705075753101187e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5246272609532198,
+              "shoulder_lift_joint": -1.6872435996702595,
+              "elbow_joint": 2.2180211910106125,
+              "wrist_1_joint": -2.1040487568432433,
+              "wrist_2_joint": -1.529760162536417,
+              "wrist_3_joint": 0.6547215954175225
+            },
+            "tool_position_m": [
+              0.13912435598283215,
+              0.2345875677658629,
+              0.18893157676229702
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.03621158689078208
+            ],
+            "max_joint_step_deg": 1.0099070371634349,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.8086602128472626e-05,
+            "orientation_error_deg": 1.723440078612342e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5248687292729944,
+              "shoulder_lift_joint": -1.6951778125975823,
+              "elbow_joint": 2.2084898639647053,
+              "wrist_1_joint": -2.0865734796784756,
+              "wrist_2_joint": -1.5293260049627073,
+              "wrist_3_joint": 0.65425141071724
+            },
+            "tool_position_m": [
+              0.13912435583002836,
+              0.23458756744888676,
+              0.1918760198883093
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.03915603133522652
+            ],
+            "max_joint_step_deg": 1.0012596273625332,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.85163784908246e-05,
+            "orientation_error_deg": 1.7420111274556256e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5251100191801824,
+              "shoulder_lift_joint": -1.7028226351209836,
+              "elbow_joint": 2.1988191172234766,
+              "wrist_1_joint": -2.0692476534029933,
+              "wrist_2_joint": -1.528908059429101,
+              "wrist_3_joint": 0.6537804131411029
+            },
+            "tool_position_m": [
+              0.13912435565441508,
+              0.23458756715665874,
+              0.194820462989715
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.042100475779670965
+            ],
+            "max_joint_step_deg": 0.9926967221620018,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.90048139543957e-05,
+            "orientation_error_deg": 1.760740376619553e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.525351023013207,
+              "shoulder_lift_joint": -1.7101820384245179,
+              "elbow_joint": 2.189011224033633,
+              "wrist_1_joint": -2.0520696067286113,
+              "wrist_2_joint": -1.528506076176798,
+              "wrist_3_joint": 0.6533088187865682
+            },
+            "tool_position_m": [
+              0.13912435546188248,
+              0.23458756689446617,
+              0.1977649060585758
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.04504492022411541
+            ],
+            "max_joint_step_deg": 0.9842295747208312,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.955797815875148e-05,
+            "orientation_error_deg": 1.7795338543691234e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5255916406151006,
+              "shoulder_lift_joint": -1.7172600606949522,
+              "elbow_joint": 2.1790683462425116,
+              "wrist_1_joint": -2.0350374894954846,
+              "wrist_2_joint": -1.5281197999059588,
+              "wrist_3_joint": 0.6528368301857654
+            },
+            "tool_position_m": [
+              0.13912435524941016,
+              0.23458756666111566,
+              0.200709349095737
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.04798936466855985
+            ],
+            "max_joint_step_deg": 0.975868433630197,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.0164492807409742e-05,
+            "orientation_error_deg": 1.7983480050505404e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5258317791003446,
+              "shoulder_lift_joint": -1.7240607907025738,
+              "elbow_joint": 2.1689925346947034,
+              "wrist_1_joint": -2.0181492894550566,
+              "wrist_2_joint": -1.5277489711904224,
+              "wrist_3_joint": 0.6523646368138571
+            },
+            "tool_position_m": [
+              0.13912435502248546,
+              0.2345875664634902,
+              0.20365379211214574
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.0509338091130043
+            ],
+            "max_joint_step_deg": 0.9676225858891915,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.083638743373387e-05,
+            "orientation_error_deg": 1.8171435674177063e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5260713525340962,
+              "shoulder_lift_joint": -1.7305883527283275,
+              "elbow_joint": 2.158785730073658,
+              "wrist_1_joint": -2.001402848130208,
+              "wrist_2_joint": -1.5273933277672682,
+              "wrist_3_joint": 0.6518924154688341
+            },
+            "tool_position_m": [
+              0.13912435478319435,
+              0.23458756629449576,
+              0.20659823509466754
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.05387825355744874
+            ],
+            "max_joint_step_deg": 0.9595004097772952,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.998532508023386e-11,
+            "orientation_error_deg": 9.138217239176667e-12,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5263104334163996,
+              "shoulder_lift_joint": -1.7368464618831003,
+              "elbow_joint": 2.148449185741589,
+              "wrist_1_joint": -1.9847954248274042,
+              "wrist_2_joint": -1.5270527072763955,
+              "wrist_3_joint": 0.6514204653449427
+            },
+            "tool_position_m": [
+              0.1391244018611648,
+              0.2345876222534596,
+              0.20954269800187975
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.056822698001893185
+            ],
+            "max_joint_step_deg": 0.9515352638378684,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.9702783662579872e-11,
+            "orientation_error_deg": 9.597213647231596e-12,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5265486456247841,
+              "shoulder_lift_joint": -1.742840130720821,
+              "elbow_joint": 2.1379857718219606,
+              "wrist_1_joint": -1.96832550460324,
+              "wrist_2_joint": -1.526726642365789,
+              "wrist_3_joint": 0.6509486706939834
+            },
+            "tool_position_m": [
+              0.13912440186116354,
+              0.23458762225345597,
+              0.21248714244632694
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.05976714244633763
+            ],
+            "max_joint_step_deg": 0.9436569177617714,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.0119767693363933e-11,
+            "orientation_error_deg": 1.0164557683105002e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5267860741168764,
+              "shoulder_lift_joint": -1.748573083165882,
+              "elbow_joint": 2.127396532525361,
+              "wrist_1_joint": -1.9519901308453564,
+              "wrist_2_joint": -1.5264149699898966,
+              "wrist_3_joint": 0.6504773075471696
+            },
+            "tool_position_m": [
+              0.13912440186116193,
+              0.23458762225345725,
+              0.2154315868907699
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.06271158689078207
+            ],
+            "max_joint_step_deg": 0.9359479730954852,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.3921651310057114e-11,
+            "orientation_error_deg": 1.05842277261656e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5270226582139552,
+              "shoulder_lift_joint": -1.7540494564084828,
+              "elbow_joint": 2.1166829754601473,
+              "wrist_1_joint": -1.9357866965546449,
+              "wrist_2_joint": -1.5261174272429672,
+              "wrist_3_joint": 0.6500065071730319
+            },
+            "tool_position_m": [
+              0.1391244018611618,
+              0.23458762225345461,
+              0.2183760313352091
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.06565603133522652
+            ],
+            "max_joint_step_deg": 0.9283883984753283,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.2222234294515284e-11,
+            "orientation_error_deg": 1.1245327438379029e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5272583428500567,
+              "shoulder_lift_joint": -1.759273363677665,
+              "elbow_joint": 2.10584650231289,
+              "wrist_1_joint": -1.9197125120905703,
+              "wrist_2_joint": -1.525833753260726,
+              "wrist_3_joint": 0.6495363906970648
+            },
+            "tool_position_m": [
+              0.13912440186115946,
+              0.23458762225345386,
+              0.22132047577965686
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.06860047577967096
+            ],
+            "max_joint_step_deg": 0.9209829289062318,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.2296090344304516e-11,
+            "orientation_error_deg": 1.1869234251618842e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5274930782987803,
+              "shoulder_lift_joint": -1.7642488852077904,
+              "elbow_joint": 2.094888409820784,
+              "wrist_1_joint": -1.9037648151699775,
+              "wrist_2_joint": -1.5255636899278806,
+              "wrist_3_joint": 0.6490670695948542
+            },
+            "tool_position_m": [
+              0.13912440186116057,
+              0.23458762225344873,
+              0.2242649202241015
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.0715449202241154
+            ],
+            "max_joint_step_deg": 0.9137357265037427,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.4217674170829605e-11,
+            "orientation_error_deg": 1.2268196652803045e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5277268199053835,
+              "shoulder_lift_joint": -1.76898006002943,
+              "elbow_joint": 2.0838098907321783,
+              "wrist_1_joint": -1.8879407800340875,
+              "wrist_2_joint": -1.5253069825093315,
+              "wrist_3_joint": 0.6485986461775887
+            },
+            "tool_position_m": [
+              0.13912440186115593,
+              0.23458762225345006,
+              0.22720936466854594
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.07448936466855985
+            ],
+            "max_joint_step_deg": 0.9066504281532232,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.421218626873959e-11,
+            "orientation_error_deg": 1.2964260517824445e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5279595278246453,
+              "shoulder_lift_joint": -1.773470878530103,
+              "elbow_joint": 2.0726120347400965,
+              "wrist_1_joint": -1.8722375258225616,
+              "wrist_2_joint": -1.5250633802106879,
+              "wrist_3_joint": 0.648131214067299
+            },
+            "tool_position_m": [
+              0.13912440186115674,
+              0.23458762225344518,
+              0.23015380911299044
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.07743380911300429
+            ],
+            "max_joint_step_deg": 0.8997301909414667,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.8015936878205524e-11,
+            "orientation_error_deg": 1.3636296078539211e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.52819116676631,
+              "shoulder_lift_joint": -1.777725275731052,
+              "elbow_joint": 2.0612958293735995,
+              "wrist_1_joint": -1.856652124192777,
+              "wrist_2_joint": -1.5248326366735554,
+              "wrist_3_joint": 0.6476648586607189
+            },
+            "tool_position_m": [
+              0.13912440186115532,
+              0.23458762225344384,
+              0.2330982535574293
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.08037825355744874
+            ],
+            "max_joint_step_deg": 0.8929777354029794,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.1396292026612663e-11,
+            "orientation_error_deg": 1.4289920434651808e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.528421705748007,
+              "shoulder_lift_joint": -1.781747125228187,
+              "elbow_joint": 2.04986216083375,
+              "wrist_1_joint": -1.8411816062226167,
+              "wrist_2_joint": -1.5246145104109128,
+              "wrist_3_joint": 0.6471996575796519
+            },
+            "tool_position_m": [
+              0.13912440186114994,
+              0.23458762225344112,
+              0.23604269800187352
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.08332269800189318
+            ],
+            "max_joint_step_deg": 0.8863953865714762,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.96976617643369e-11,
+            "orientation_error_deg": 1.5087287297756157e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5286511178568882,
+              "shoulder_lift_joint": -1.78554023374597,
+              "elbow_joint": 2.038311814761529,
+              "wrist_1_joint": -1.8258229686348366,
+              "wrist_2_joint": -1.5244087651875642,
+              "wrist_3_joint": 0.6467356811072011
+            },
+            "tool_position_m": [
+              0.13912440186115133,
+              0.23458762225343818,
+              0.23898714244631897
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.08626714244633762
+            ],
+            "max_joint_step_deg": 0.8799851128507877,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.998757141319234e-11,
+            "orientation_error_deg": 1.5848700799736474e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.528879380020261,
+              "shoulder_lift_joint": -1.789108336255865,
+              "elbow_joint": 2.026645476925869,
+              "wrist_1_joint": -1.810573179379231,
+              "wrist_2_joint": -1.5242151703505842,
+              "wrist_3_joint": 0.6462729926089147
+            },
+            "tool_position_m": [
+              0.13912440186114833,
+              0.2345876222534383,
+              0.2419315868907634
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.08921158689078207
+            ],
+            "max_joint_step_deg": 0.8737485628101506,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.5634376003590394e-11,
+            "orientation_error_deg": 1.6536185970454602e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5291064727853112,
+              "shoulder_lift_joint": -1.7924550916118385,
+              "elbow_joint": 2.0148637338207034,
+              "wrist_1_joint": -1.7954291826086737,
+              "wrist_2_joint": -1.5240335011143091,
+              "wrist_3_joint": 0.6458116489377851
+            },
+            "tool_position_m": [
+              0.1391244018611469,
+              0.2345876222534307,
+              0.24487603133520397
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.09215603133522651
+            ],
+            "max_joint_step_deg": 0.8676870999126837,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.1784557695648225e-11,
+            "orientation_error_deg": 1.7400303163455668e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5293323801087063,
+              "shoulder_lift_joint": -1.7955840786579083,
+              "elbow_joint": 2.0029670731604186,
+              "wrist_1_joint": -1.780387903083111,
+              "wrist_2_joint": -1.5238635388042578,
+              "wrist_3_joint": 0.645351700823442
+            },
+            "tool_position_m": [
+              0.13912440186114955,
+              0.23458762225342925,
+              0.2478204757796506
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.09510047577967096
+            ],
+            "max_joint_step_deg": 0.8618018352912844,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.757570902816448e-11,
+            "orientation_error_deg": 1.8239538613598696e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5295570891555313,
+              "shoulder_lift_joint": -1.7984987927650276,
+              "elbow_joint": 1.9909558842641872,
+              "wrist_1_joint": -1.765446250034401,
+              "wrist_2_joint": -1.5237050710640614,
+              "wrist_3_joint": 0.6448931932444602
+            },
+            "tool_position_m": [
+              0.1391244018611425,
+              0.23458762225342497,
+              0.2507649202240931
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.0980449202241154
+            ],
+            "max_joint_step_deg": 0.8560936586398549,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.563978029048631e-11,
+            "orientation_error_deg": 1.9138798188535373e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5297805901081487,
+              "shoulder_lift_joint": -1.8012026427554793,
+              "elbow_joint": 1.9788304583183445,
+              "wrist_1_joint": -1.7506011205227874,
+              "wrist_2_joint": -1.5235578920292985,
+              "wrist_3_joint": 0.6444361657842039
+            },
+            "tool_position_m": [
+              0.13912440186113983,
+              0.2345876222534224,
+              0.25370936466854316
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.10098936466855984
+            ],
+            "max_joint_step_deg": 0.8505632673405673,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.804743781311926e-11,
+            "orientation_error_deg": 2.0084108511266358e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5300028759847485,
+              "shoulder_lift_joint": -1.8036989481765107,
+              "elbow_joint": 1.9665909885086785,
+              "wrist_1_joint": -1.7358494023148798,
+              "wrist_2_joint": -1.5234218024718578,
+              "wrist_3_joint": 0.6439806529700458
+            },
+            "tool_position_m": [
+              0.13912440186114025,
+              0.23458762225342047,
+              0.2566538091129811
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.10393380911300429
+            ],
+            "max_joint_step_deg": 0.8452111938793928,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 4.530058785031079e-11,
+            "orientation_error_deg": 2.0921391540807924e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5302239424675258,
+              "shoulder_lift_joint": -1.80599093688556,
+              "elbow_joint": 1.9542375700118386,
+              "wrist_1_joint": -1.7211879763098352,
+              "wrist_2_joint": -1.523296609918224,
+              "wrist_3_joint": 0.6435266845961635
+            },
+            "tool_position_m": [
+              0.13912440186113623,
+              0.23458762225341678,
+              0.2595982535574181
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.10687825355744872
+            ],
+            "max_joint_step_deg": 0.8400378317324073,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 4.551290915569947e-11,
+            "orientation_error_deg": 2.20573772489718e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5304437877403457,
+              "shoulder_lift_joint": -1.808081742911839,
+              "elbow_joint": 1.9417701998374695,
+              "wrist_1_joint": -1.706613718540392,
+              "wrist_2_joint": -1.523182128744855,
+              "wrist_3_joint": 0.6430742860298846
+            },
+            "tool_position_m": [
+              0.13912440186113395,
+              0.2345876222534128,
+              0.2625426980018638
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.10982269800189316
+            ],
+            "max_joint_step_deg": 0.8350434597248452,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 4.7371411452079906e-11,
+            "orientation_error_deg": 2.3110208142816354e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5306624123358442,
+              "shoulder_lift_joint": -1.809974404561073,
+              "elbow_joint": 1.9291887765111777,
+              "wrist_1_joint": -1.6921235017718965,
+              "wrist_2_joint": -1.5230781802536342,
+              "wrist_3_joint": 0.6426234785023239
+            },
+            "tool_position_m": [
+              0.1391244018611307,
+              0.23458762225341204,
+              0.2654871424463056
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.1127671424463376
+            ],
+            "max_joint_step_deg": 0.8302282650644858,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 4.834764741460504e-11,
+            "orientation_error_deg": 2.4251950009609078e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5308798189915935,
+              "shoulder_lift_joint": -1.8116718627315025,
+              "elbow_joint": 1.916493099588259,
+              "wrist_1_joint": -1.6777141967210731,
+              "wrist_2_joint": -1.522984592730156,
+              "wrist_3_joint": 0.6421742793831016
+            },
+            "tool_position_m": [
+              0.13912440186112832,
+              0.23458762225340885,
+              0.26843158689074964
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.11571158689078206
+            ],
+            "max_joint_step_deg": 0.8255923651287201,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 5.146585794489077e-11,
+            "orientation_error_deg": 2.5571640271237065e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5310960125153608,
+              "shoulder_lift_joint": -1.8131769594108693,
+              "elbow_joint": 1.903682868988548,
+              "wrist_1_joint": -1.6633826729149939,
+              "wrist_2_joint": -1.5229012014874144,
+              "wrist_3_joint": 0.6417267024401588
+            },
+            "tool_position_m": [
+              0.13912440186112368,
+              0.2345876222534023,
+              0.2713760313351944
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.11865603133522651
+            ],
+            "max_joint_step_deg": 0.8211358280796083,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 5.675657569161599e-11,
+            "orientation_error_deg": 2.6781813145000606e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5313109996590087,
+              "shoulder_lift_joint": -1.8144924363258277,
+              "elbow_joint": 1.8907576841414455,
+              "wrist_1_joint": -1.6491257992078003,
+              "wrist_2_joint": -1.5228278488973142,
+              "wrist_3_joint": 0.6412807580845498
+            },
+            "tool_position_m": [
+              0.13912440186112068,
+              0.2345876222533975,
+              0.27432047577963337
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.12160047577967095
+            ],
+            "max_joint_step_deg": 0.8168586924732211,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 5.3982275612032504e-11,
+            "orientation_error_deg": 2.820283856560242e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5315247890008981,
+              "shoulder_lift_joint": -1.8156209337165614,
+              "elbow_joint": 1.8777170429300543,
+              "wrist_1_joint": -1.6349404439712718,
+              "wrist_2_joint": -1.5227643844122432,
+              "wrist_3_joint": 0.6408364536010142
+            },
+            "tool_position_m": [
+              0.13912440186111832,
+              0.23458762225339402,
+              0.2772649202240826
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.1245449202241154
+            ],
+            "max_joint_step_deg": 0.8127609859468864,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 5.728193382364247e-11,
+            "orientation_error_deg": 2.960914754175468e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5317373908365297,
+              "shoulder_lift_joint": -1.816564989210182,
+              "elbow_joint": 1.864560340422791,
+              "wrist_1_joint": -1.620823474973892,
+              "wrist_2_joint": -1.5227106645787911,
+              "wrist_3_joint": 0.6403937933647397
+            },
+            "tool_position_m": [
+              0.1391244018611183,
+              0.23458762225338986,
+              0.28020936466852103
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.12748936466855984
+            ],
+            "max_joint_step_deg": 0.8088427430668981,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 6.340606189261245e-11,
+            "orientation_error_deg": 3.1037271144040875e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.531948817077257,
+              "shoulder_lift_joint": -1.81732703676814,
+              "elbow_joint": 1.8512868673789271,
+              "wrist_1_joint": -1.6067717589596624,
+              "wrist_2_joint": -1.5226665530456052,
+              "wrist_3_joint": 0.6399527790447386
+            },
+            "tool_position_m": [
+              0.13912440186111039,
+              0.2345876222533888,
+              0.2831538091129596
+            ],
+            "stage": "lift",
+            "grasp_position_m": [
+              0.1391244018611957,
+              0.23458762225348276,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.8051040225317413,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.432698856397635e-06,
+            "orientation_error_deg": 1.4833272129437531e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5388044290021758,
+              "shoulder_lift_joint": -1.8241253751426836,
+              "elbow_joint": 1.8561544333798718,
+              "wrist_1_joint": -1.6048387680060123,
+              "wrist_2_joint": -1.5226530367601092,
+              "wrist_3_joint": 0.6467002938737622
+            },
+            "tool_position_m": [
+              0.13616280580518778,
+              0.23471465183223028,
+              0.2831538108180165
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.13616278557313505,
+              0.23471468749062754,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.39279762927740497,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.5021854620706658e-06,
+            "orientation_error_deg": 1.590626325246956e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5457780820616923,
+              "shoulder_lift_joint": -1.8308200386820304,
+              "elbow_joint": 1.860898003468842,
+              "wrist_1_joint": -1.6028854300093907,
+              "wrist_2_joint": -1.5226401274079064,
+              "wrist_3_joint": 0.6535651243903173
+            },
+            "tool_position_m": [
+              0.13320119106912479,
+              0.23484171464149958,
+              0.2831538108811519
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.13320116928507436,
+              0.23484175272777236,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.3995608880987877,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.5538935664484675e-06,
+            "orientation_error_deg": 1.699508826155333e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5528711321940551,
+              "shoulder_lift_joint": -1.8374084256659655,
+              "elbow_joint": 1.8655181444905033,
+              "wrist_1_joint": -1.6009149168224603,
+              "wrist_2_joint": -1.5226275955493536,
+              "wrist_3_joint": 0.6605487869448666
+            },
+            "tool_position_m": [
+              0.1302395763855956,
+              0.23496877744455544,
+              0.28315381092710373
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.1302395529970137,
+              0.23496881796491714,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.4064018364591002,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.5899059710275495e-06,
+            "orientation_error_deg": 1.8115833608142525e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5600851550979912,
+              "shoulder_lift_joint": -1.8438877520771324,
+              "elbow_joint": 1.8700153360302627,
+              "wrist_1_joint": -1.5989304959280064,
+              "wrist_2_joint": -1.5226154510757426,
+              "wrist_3_joint": 0.6676530195844729
+            },
+            "tool_position_m": [
+              0.12727796177734446,
+              0.23509584020377008,
+              0.28315381095757397
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.12727793670895302,
+              0.23509588320206196,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.4133330657062443,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.609924483506992e-06,
+            "orientation_error_deg": 1.9268085551487236e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5674216912154574,
+              "shoulder_lift_joint": -1.8502551999126877,
+              "elbow_joint": 1.8743900671272449,
+              "wrist_1_joint": -1.5969354782946112,
+              "wrist_2_joint": -1.522603702996232,
+              "wrist_3_joint": 0.6748795272582669
+            },
+            "tool_position_m": [
+              0.12431634724829695,
+              0.23522290292482287,
+              0.2831538109752997
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.12431632042089234,
+              0.23522294843920674,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.4203525557761089,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.61089575232733e-06,
+            "orientation_error_deg": 2.0451133701463608e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5748822407880994,
+              "shoulder_lift_joint": -1.8565079211903923,
+              "elbow_joint": 1.8786428365569243,
+              "wrist_1_joint": -1.5949332146596953,
+              "wrist_2_joint": -1.522592359109697,
+              "wrist_3_joint": 0.6822299766771283
+            },
+            "tool_position_m": [
+              0.12135473279799713,
+              0.23534996561157254,
+              0.28315381097598447
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.12135470413283167,
+              0.23535001367635155,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.427458003360515,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.5933895560842847e-06,
+            "orientation_error_deg": 2.1664261677979142e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5824682590154682,
+              "shoulder_lift_joint": -1.8626430419273505,
+              "elbow_joint": 1.882774152736873,
+              "wrist_1_joint": -1.5929270914571922,
+              "wrist_2_joint": -1.5225814259615174,
+              "wrist_3_joint": 0.6897059912566732
+            },
+            "tool_position_m": [
+              0.1183931184250628,
+              0.23547702826757394,
+              0.28315381096001657
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.11839308784477101,
+              0.23547707891349634,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.4346468277375474,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.5584184571250473e-06,
+            "orientation_error_deg": 2.2906396908809395e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5901811510095528,
+              "shoulder_lift_joint": -1.8686576662981782,
+              "elbow_joint": 1.8867845335641351,
+              "wrist_1_joint": -1.5909205264860318,
+              "wrist_2_joint": -1.522570908819265,
+              "wrist_3_joint": 0.6973091458972798
+            },
+            "tool_position_m": [
+              0.11543150413626822,
+              0.23560409089738085,
+              0.28315381092926684
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.11543147155671032,
+              0.23560414415064115,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.4419161591012918,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.504137743496472e-06,
+            "orientation_error_deg": 2.4176435645555383e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.5980222666273587,
+              "shoulder_lift_joint": -1.874548881056693,
+              "elbow_joint": 1.8906745061833854,
+              "wrist_1_joint": -1.5889169642529508,
+              "wrist_2_joint": -1.5225608116434701,
+              "wrist_3_joint": 0.7050409615067288
+            },
+            "tool_position_m": [
+              0.11246988992816472,
+              0.23573115350813897,
+              0.28315381088284575
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.11246985526864967,
+              0.23573120938778594,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.4492628315743915,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.431805368953197e-06,
+            "orientation_error_deg": 2.5472990460809624e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.6059928950219812,
+              "shoulder_lift_joint": -1.8803137601106195,
+              "elbow_joint": 1.8944446065703355,
+              "wrist_1_joint": -1.5869198709726777,
+              "wrist_2_joint": -1.5225511370776181,
+              "wrist_3_joint": 0.7129028993783058
+            },
+            "tool_position_m": [
+              0.10950827580230957,
+              0.2358582161028263,
+              0.283153810819871
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.10950823898058899,
+              0.23585827462493075,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.456683367079003,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.339696423920216e-06,
+            "orientation_error_deg": 2.6794694988101622e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.6140942591415505,
+              "shoulder_lift_joint": -1.885949369262886,
+              "elbow_joint": 1.8980953789869484,
+              "wrist_1_joint": -1.5849327292774797,
+              "wrist_2_joint": -1.5225418864359768,
+              "wrist_3_joint": 0.7208963553470412
+            },
+            "tool_position_m": [
+              0.10654666175798738,
+              0.23598527869050312,
+              0.2831538107409
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.10654662269252832,
+              0.23598533986207554,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.4641739723500388,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.2299007781550186e-06,
+            "orientation_error_deg": 2.813963674824829e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.6223275099884555,
+              "shoulder_lift_joint": -1.891452771203807,
+              "elbow_joint": 1.9016273753734887,
+              "wrist_1_joint": -1.5829590326079856,
+              "wrist_2_joint": -1.522533059716154,
+              "wrist_3_joint": 0.7290226538335434
+            },
+            "tool_position_m": [
+              0.1035850477935981,
+              0.2361123412759278,
+              0.28315381064606454
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.10358500640446763,
+              0.23611240509922035,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.4717305252001713,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.1035881102393376e-06,
+            "orientation_error_deg": 2.9505794587430754e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.6306937207849012,
+              "shoulder_lift_joint": -1.8968210306003783,
+              "elbow_joint": 1.9050411545549109,
+              "wrist_1_joint": -1.5810022793185015,
+              "wrist_2_joint": -1.5225246556023968,
+              "wrist_3_joint": 0.7372830416692242
+            },
+            "tool_position_m": [
+              0.10062343391198766,
+              0.23623940386552625,
+              0.2831538105361252
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.10062339011640697,
+              0.23623947033636514,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.4793485691531169,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.959179518227139e-06,
+            "orientation_error_deg": 3.0891246800248715e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.6391938810608534,
+              "shoulder_lift_joint": -1.9020512194060781,
+              "elbow_joint": 1.9083372813865915,
+              "wrist_1_joint": -1.5790659665123032,
+              "wrist_2_joint": -1.52251667148262,
+              "wrist_3_joint": 0.7456786818599667
+            },
+            "tool_position_m": [
+              0.09766182010719197,
+              0.23636646647019302,
+              0.28315381040976995
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.0976617738283463,
+              0.23636653557350995,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.4870233089968205,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.8029129299033326e-06,
+            "orientation_error_deg": 3.229333692003822e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.6478288905334844,
+              "shoulder_lift_joint": -1.9071404223276933,
+              "elbow_joint": 1.9115163257411294,
+              "wrist_1_joint": -1.5771535835470094,
+              "wrist_2_joint": -1.522509103492813,
+              "wrist_3_joint": 0.7542106472129562
+            },
+            "tool_position_m": [
+              0.09470020637792202,
+              0.23649352909435273,
+              0.2831538102690459
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.09470015754028563,
+              0.23649360081065474,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.49474959883724084,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.637029838937314e-06,
+            "orientation_error_deg": 3.370943683564818e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.6565995530255113,
+              "shoulder_lift_joint": -1.912085742384391,
+              "elbow_joint": 1.9145788614142738,
+              "wrist_1_joint": -1.575268605374819,
+              "wrist_2_joint": -1.5225019465425198,
+              "wrist_3_joint": 0.7628799138433625
+            },
+            "tool_position_m": [
+              0.09173859272231955,
+              0.23662059174614342,
+              0.2831538101118968
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.09173854125222496,
+              0.23662066604779955,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.5025219443268378,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.4696088640058547e-06,
+            "orientation_error_deg": 3.5136869259683524e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.6655065702828344,
+              "shoulder_lift_joint": -1.9168843066520942,
+              "elbow_joint": 1.917525464881363,
+              "wrist_1_joint": -1.5734144855477572,
+              "wrist_2_joint": -1.5224951943646026,
+              "wrist_3_joint": 0.7716873546637569
+            },
+            "tool_position_m": [
+              0.08877697913641329,
+              0.2367476544337191,
+              0.2831538099409596
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.08877692496416428,
+              0.23674773128494433,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.5103344968948049,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.3076175274478442e-06,
+            "orientation_error_deg": 3.65723671852793e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.6745505357973404,
+              "shoulder_lift_joint": -1.9215332720632397,
+              "elbow_joint": 1.9203567139860325,
+              "wrist_1_joint": -1.5715946490938582,
+              "wrist_2_joint": -1.5224888395821667,
+              "wrist_3_joint": 0.7806337328845375
+            },
+            "tool_position_m": [
+              0.0858153656165801,
+              0.23687471717141934,
+              0.2831538097564038
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.08581530867610362,
+              0.23687479652208915,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.5181810540430516,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.1721650857164982e-06,
+            "orientation_error_deg": 3.8012407243066134e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.6837319285693924,
+              "shoulder_lift_joint": -1.9260298314256297,
+              "elbow_joint": 1.9230731865678097,
+              "wrist_1_joint": -1.5698124851154371,
+              "wrist_2_joint": -1.5224828737686802,
+              "wrist_3_joint": 0.789719695373459
+            },
+            "tool_position_m": [
+              0.08285375215675658,
+              0.2370017799642891,
+              0.28315380955693825
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.08285369238804294,
+              0.23700186175923393,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.5260550558904984,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.0883668197699564e-06,
+            "orientation_error_deg": 3.945368029878639e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.6930511069749341,
+              "shoulder_lift_joint": -1.9303712193842129,
+              "elbow_joint": 1.925675458900165,
+              "wrist_1_joint": -1.5680713392619827,
+              "wrist_2_joint": -1.5224772875149628,
+              "wrist_3_joint": 0.7989457661596063
+            },
+            "tool_position_m": [
+              0.07989213875564655,
+              0.23712884281876775,
+              0.2831538093444375
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.07989207609998228,
+              0.23712892699637875,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.5339495911669982,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.088378620738764e-06,
+            "orientation_error_deg": 4.0892198976007614e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.702508302776427,
+              "shoulder_lift_joint": -1.934554718485538,
+              "elbow_joint": 1.9281641041052913,
+              "wrist_1_joint": -1.5663745060653333,
+              "wrist_2_joint": -1.5224720705275723,
+              "wrist_3_joint": 0.8083123400605402
+            },
+            "tool_position_m": [
+              0.07693052540050753,
+              0.23725590575066752,
+              0.2831538091203065
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.07693045981192159,
+              0.23725599223352353,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.541857405454382,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.187665825695186e-06,
+            "orientation_error_deg": 4.232397504826525e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.7121036150210007,
+              "shoulder_lift_joint": -1.938577665370963,
+              "elbow_joint": 1.930539690544303,
+              "wrist_1_joint": -1.5647252211273557,
+              "wrist_2_joint": -1.5224672117076046,
+              "wrist_3_joint": 0.8178196762047384
+            },
+            "tool_position_m": [
+              0.07396891208808667,
+              0.23738296876472467,
+              0.2831538088827168
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.07396884352386093,
+              0.23738305747066835,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.5497708947242779,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.3747187319647087e-06,
+            "orientation_error_deg": 4.374467861305644e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.7218370043341515,
+              "shoulder_lift_joint": -1.9424374568459075,
+              "elbow_joint": 1.9328027799970806,
+              "wrist_1_joint": -1.5631266532253334,
+              "wrist_2_joint": -1.5224626992546326,
+              "wrist_3_joint": 0.8274678919265057
+            },
+            "tool_position_m": [
+              0.07100729881371164,
+              0.23751003187433423,
+              0.28315380863682804
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.07100722723580026,
+              0.23751012270781313,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.5576821280012811,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.6356674172407083e-06,
+            "orientation_error_deg": 4.514978903997291e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.7317082872624244,
+              "shoulder_lift_joint": -1.946131556105748,
+              "elbow_joint": 1.9349539260075204,
+              "wrist_1_joint": -1.561581896416015,
+              "wrist_2_joint": -1.5224585207679477,
+              "wrist_3_joint": 0.8372569567282387
+            },
+            "tool_position_m": [
+              0.06804568556448339,
+              0.23763709508640038,
+              0.2831538083771989
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.06804561094773957,
+              0.23763718794495794,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.5655828501695768,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.94655275117375e-06,
+            "orientation_error_deg": 4.653476337038553e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.7417171308714752,
+              "shoulder_lift_joint": -1.9496574987669912,
+              "elbow_joint": 1.9369936719035827,
+              "wrist_1_joint": -1.560093962015659,
+              "wrist_2_joint": -1.5224546633534486,
+              "wrist_3_joint": 0.8471866864784239
+            },
+            "tool_position_m": [
+              0.06508407233637345,
+              0.2377641584140392,
+              0.28315380810959767
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.0650839946596789,
+              0.23776425318210273,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.5734644966050946,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.2987625446447682e-06,
+            "orientation_error_deg": 4.789440500617543e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.7518630476594707,
+              "shoulder_lift_joint": -1.953012899007625,
+              "elbow_joint": 1.9389225490664377,
+              "wrist_1_joint": -1.5586657707221907,
+              "wrist_2_joint": -1.5224511137493715,
+              "wrist_3_joint": 0.8572567379275731
+            },
+            "tool_position_m": [
+              0.06212245911401392,
+              0.23789122186723052,
+              0.28315380783284555
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.06212237837161824,
+              0.23789131841924754,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.5813182112430694,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.678921396281709e-06,
+            "orientation_error_deg": 4.922425615302341e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.7621453906701751,
+              "shoulder_lift_joint": -1.9561954555471524,
+              "elbow_joint": 1.940741074997499,
+              "wrist_1_joint": -1.5573001446938366,
+              "wrist_2_joint": -1.5224478584205723,
+              "wrist_3_joint": 0.8674666034686329
+            },
+            "tool_position_m": [
+              0.05916084589034086,
+              0.23801828545075895,
+              0.28315380754875435
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.05916076208355757,
+              0.23801838365639233,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.5891348580192028,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.0834110059202293e-06,
+            "orientation_error_deg": 5.051859667299709e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.7725633491541735,
+              "shoulder_lift_joint": -1.9592029574641505,
+              "elbow_joint": 1.942449751411181,
+              "wrist_1_joint": -1.5559997998082589,
+              "wrist_2_joint": -1.5224448837145388,
+              "wrist_3_joint": 0.8778156063805292
+            },
+            "tool_position_m": [
+              0.0561992326530232,
+              0.23814534917927505,
+              0.283153807257047
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.056199145795496896,
+              0.23814544889353714,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.5969050522756179,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.5061418056625993e-06,
+            "orientation_error_deg": 5.17725567686992e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.7831159444237928,
+              "shoulder_lift_joint": -1.9620332900450768,
+              "elbow_joint": 1.944049062382815,
+              "wrist_1_joint": -1.554767337963878,
+              "wrist_2_joint": -1.5224421759483053,
+              "wrist_3_joint": 0.8883028963417499
+            },
+            "tool_position_m": [
+              0.053237619390748635,
+              0.23827241306017755,
+              0.2831538069607978
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.053237529507436224,
+              0.23827251413068193,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.6046191718589076,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.94116698734118e-06,
+            "orientation_error_deg": 5.298106691584237e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.7938020262631509,
+              "shoulder_lift_joint": -1.964684440358673,
+              "elbow_joint": 1.9455394724956236,
+              "wrist_1_joint": -1.5536052396266364,
+              "wrist_2_joint": -1.5224397215499765,
+              "wrist_3_joint": 0.8989274454730534
+            },
+            "tool_position_m": [
+              0.05027600609322978,
+              0.23839947709642434,
+              0.2831538066591476
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.05027591321937555,
+              0.23839957936782674,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.6122673889266116,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 4.393295242110748e-06,
+            "orientation_error_deg": 5.4137852344883096e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.8046202699148749,
+              "shoulder_lift_joint": -1.9671545025690274,
+              "elbow_joint": 1.9469214249336704,
+              "wrist_1_joint": -1.5525158566196624,
+              "wrist_2_joint": -1.5224375072010514,
+              "wrist_3_joint": 0.9096880449392599
+            },
+            "tool_position_m": [
+              0.047314392742986856,
+              0.23852654130852688,
+              0.2831538063522947
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.04731429693131489,
+              0.23852664460497153,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.6198397029879816,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 4.850793309994719e-06,
+            "orientation_error_deg": 5.5238520936251725e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.8155691732569982,
+              "shoulder_lift_joint": -1.9694416833401007,
+              "elbow_joint": 1.948195339786158,
+              "wrist_1_joint": -1.5515014050054514,
+              "wrist_2_joint": -1.5224355199040787,
+              "wrist_3_joint": 0.9205833018125446
+            },
+            "tool_position_m": [
+              0.04435277933267883,
+              0.23865360569366853,
+              0.28315380604499757
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.044352680643254205,
+              0.2386537098421163,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.6273259518003458,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 5.316177495145097e-06,
+            "orientation_error_deg": 5.6277654276185744e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.826647054971974,
+              "shoulder_lift_joint": -1.9715443066169156,
+              "elbow_joint": 1.9493616122676394,
+              "wrist_1_joint": -1.5505639585192286,
+              "wrist_2_joint": -1.5224337471534546,
+              "wrist_3_joint": 0.9316116369631378
+            },
+            "tool_position_m": [
+              0.041391165846706345,
+              0.2387806702627045,
+              0.2831538057354358
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.04139106435519353,
+              0.23878077507926113,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.6347158682132604,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 5.787348202973808e-06,
+            "orientation_error_deg": 5.724971687972415e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.8378520530025652,
+              "shoulder_lift_joint": -1.973460818422118,
+              "elbow_joint": 1.9504206110695577,
+              "wrist_1_joint": -1.549705442112973,
+              "wrist_2_joint": -1.5224321770349534,
+              "wrist_3_joint": 0.9427712831048418
+            },
+            "tool_position_m": [
+              0.038429552268322315,
+              0.23890773502016127,
+              0.2831538054245344
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.03842944806713286,
+              0.2389078403164059,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.6419990966052729,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 6.2591551992659446e-06,
+            "orientation_error_deg": 5.8149378611184784e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.8491821237265924,
+              "shoulder_lift_joint": -1.975189791227654,
+              "elbow_joint": 1.9513726767762447,
+              "wrist_1_joint": -1.5489276260016136,
+              "wrist_2_joint": -1.5224307983316654,
+              "wrist_3_joint": 0.954060283771537
+            },
+            "tool_position_m": [
+              0.03546793858667808,
+              0.23903479997128688,
+              0.2831538051146876
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.03546783177907219,
+              0.23903490555355072,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.6491652340714944,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 6.730429648900834e-06,
+            "orientation_error_deg": 5.8972365492806644e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.8606350418124752,
+              "shoulder_lift_joint": -1.9767299280652968,
+              "elbow_joint": 1.9522181204045548,
+              "wrist_1_joint": -1.5482321200784532,
+              "wrist_2_joint": -1.5224296006135338,
+              "wrist_3_joint": 0.9654764928633649
+            },
+            "tool_position_m": [
+              0.03250632478773577,
+              0.23916186512072107,
+              0.2831538048079519
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.03250621549101153,
+              0.2391619707906955,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.6562038694301325,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 7.200525618904838e-06,
+            "orientation_error_deg": 5.971357971751124e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.8722084007308858,
+              "shoulder_lift_joint": -1.9780800662866256,
+              "elbow_joint": 1.952957222063142,
+              "wrist_1_joint": -1.5476203688098848,
+              "wrist_2_joint": -1.522428574368108,
+              "wrist_3_joint": 0.9770175749254341
+            },
+            "tool_position_m": [
+              0.029544710856283466,
+              0.23928893046987795,
+              0.2831538045013125
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.02954459920295084,
+              0.23928903602784032,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.6631046208150189,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 7.665658931732973e-06,
+            "orientation_error_deg": 6.036832808497462e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.883899613974616,
+              "shoulder_lift_joint": -1.9792391809293963,
+              "elbow_joint": 1.9535902296222538,
+              "wrist_1_joint": -1.5470936465375553,
+              "wrist_2_joint": -1.522427711069056,
+              "wrist_3_joint": 0.9886810061471303
+            },
+            "tool_position_m": [
+              0.026583096776997456,
+              0.2394159960239584,
+              0.28315380420177755
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.026582982914890183,
+              0.2394161012649851,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.6698571762531956,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 8.12511037342232e-06,
+            "orientation_error_deg": 6.093247192117529e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.8957059169271011,
+              "shoulder_lift_joint": -1.9802063877869411,
+              "elbow_joint": 1.95411735773124,
+              "wrist_1_joint": -1.5466530534180685,
+              "wrist_2_joint": -1.5224270032539582,
+              "wrist_3_joint": 1.0004640760214103
+            },
+            "tool_position_m": [
+              0.023621482539264556,
+              0.2395430617817269,
+              0.28315380390417344
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.023621366626829496,
+              0.23954316650212992,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.6764513308302381,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 8.574771573605449e-06,
+            "orientation_error_deg": 6.140232521992051e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.9076243695651328,
+              "shoulder_lift_joint": -1.9809809460058747,
+              "elbow_joint": 1.9545387867271355,
+              "wrist_1_joint": -1.5462995117316896,
+              "wrist_2_joint": -1.5224264445970634,
+              "wrist_3_joint": 1.012363889877049
+            },
+            "tool_position_m": [
+              0.02065986812714341,
+              0.23967012774114754,
+              0.2831538036139739
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.020659750338768837,
+              0.2396702317392747,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.6828770344857791,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 9.014104350237587e-06,
+            "orientation_error_deg": 6.177435900062702e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.919651859808321,
+              "shoulder_lift_joint": -1.981562260262654,
+              "elbow_joint": 1.9548546618624936,
+              "wrist_1_joint": -1.5460337629308532,
+              "wrist_2_joint": -1.5224260299747334,
+              "wrist_3_joint": 1.024377372073741
+            },
+            "tool_position_m": [
+              0.01769825352856283,
+              0.23979719390441173,
+              0.2831538033326676
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.017698134050708164,
+              0.23979729697641952,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.689124429069458,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 9.439304317835138e-06,
+            "orientation_error_deg": 6.204546754090254e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.9317851075642288,
+              "shoulder_lift_joint": -1.9819498826319706,
+              "elbow_joint": 1.9550650926922122,
+              "wrist_1_joint": -1.5458563651517947,
+              "wrist_2_joint": -1.5224257555094278,
+              "wrist_3_joint": 1.036501269976401
+            },
+            "tool_position_m": [
+              0.014736638734504117,
+              0.23992426026211974,
+              0.28315380305574
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.014736517762647491,
+              0.2399243622135643,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.695183888200097,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 9.85163132997716e-06,
+            "orientation_error_deg": 6.22127445907265e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.9440206696562669,
+              "shoulder_lift_joint": -1.9821435138056795,
+              "elbow_joint": 1.9551701524184562,
+              "wrist_1_joint": -1.5457676913411498,
+              "wrist_2_joint": -1.5224256186110465,
+              "wrist_3_joint": 1.0487321587375344
+            },
+            "tool_position_m": [
+              0.011775023727871503,
+              0.24005132681808225,
+              0.28315380279001334
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.011774901474586819,
+              0.24005142745070912,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.7010460678440388,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.0247819968659407e-05,
+            "orientation_error_deg": 6.227423443736272e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.9563549451772947,
+              "shoulder_lift_joint": -1.9821430041411345,
+              "elbow_joint": 1.955169877729421,
+              "wrist_1_joint": -1.5457679280542003,
+              "wrist_2_joint": -1.522425617989333,
+              "wrist_3_joint": 1.0610664466200312
+            },
+            "tool_position_m": [
+              0.008813408500570477,
+              0.24017839356212564,
+              0.2831538025333579
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.00881328518652616,
+              0.2401784926878539,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.7067026389664195,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.0624958246205504e-05,
+            "orientation_error_deg": 6.222849736521337e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.9687841817665112,
+              "shoulder_lift_joint": -1.9819483540171077,
+              "elbow_joint": 1.9550642685124477,
+              "wrist_1_joint": -1.5458570747942444,
+              "wrist_2_joint": -1.5224257536729278,
+              "wrist_3_joint": 1.0735003812322892
+            },
+            "tool_position_m": [
+              0.0058517930453012065,
+              0.24030546048718612,
+              0.2831538022870319
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.005851668898465473,
+              0.24030555792499872,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.7124119760240141,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.098493541704179e-05,
+            "orientation_error_deg": 6.207384773123823e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.981304482484687,
+              "shoulder_lift_joint": -1.9815597138308196,
+              "elbow_joint": 1.9548532878765958,
+              "wrist_1_joint": -1.5460349440452905,
+              "wrist_2_joint": -1.5224260270231311,
+              "wrist_3_joint": 1.0860300564288232
+            },
+            "tool_position_m": [
+              0.0028901773499441165,
+              0.2404325275896689,
+              0.2831538020513491
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              0.002890052610404814,
+              0.2404326231621435,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.7178975074311501,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.132117096344225e-05,
+            "orientation_error_deg": 6.181017984091863e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 0.9939118131727085,
+              "shoulder_lift_joint": -1.980977383637257,
+              "elbow_joint": 1.954536862369851,
+              "wrist_1_joint": -1.5463011618633515,
+              "wrist_2_joint": -1.5224264406902175,
+              "wrist_3_joint": 1.0986514196702781
+            },
+            "tool_position_m": [
+              -7.143858857246553e-05,
+              0.24055959485410666,
+              0.28315380182775096
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              -7.156367765587257e-05,
+              0.24055968839928832,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.7231508454369224,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.1634869028307458e-05,
+            "orientation_error_deg": 6.143678929653654e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.0066020106569424,
+              "shoulder_lift_joint": -1.9802018121139937,
+              "elbow_joint": 1.9541148822394792,
+              "wrist_1_joint": -1.5466551691485528,
+              "wrist_2_joint": -1.522426998624788,
+              "wrist_3_joint": 1.111360280282443
+            },
+            "tool_position_m": [
+              -0.0030330547815450954,
+              0.24068666227431337,
+              0.2831538016185585
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              -0.0030331799657165592,
+              0.2406867536364331,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.7281640754970913,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.1925074113413876e-05,
+            "orientation_error_deg": 6.095497101353101e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.0193707912086434,
+              "shoulder_lift_joint": -1.979233595317351,
+              "elbow_joint": 1.9535872020326372,
+              "wrist_1_joint": -1.5470962235127312,
+              "wrist_2_joint": -1.522427705996515,
+              "wrist_3_joint": 1.1241523180383504
+            },
+            "tool_position_m": [
+              -0.005994671228512914,
+              0.2408137298374691,
+              0.2831538014208488
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              -0.005994796253777218,
+              0.24081381887357792,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.7329297747854963,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.2189948673642302e-05,
+            "orientation_error_deg": 6.0365072722811363e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.0322137597729169,
+              "shoulder_lift_joint": -1.978073474838922,
+              "elbow_joint": 1.952953641180068,
+              "wrist_1_joint": -1.547623401701347,
+              "wrist_2_joint": -1.5224285691961645,
+              "wrist_3_joint": 1.1370230924963987
+            },
+            "tool_position_m": [
+              -0.008956287935872614,
+              0.24094079753176706,
+              0.2831538012370626
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              -0.008956412541837905,
+              0.2409408841107227,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.7374410555109467,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.2431008055088223e-05,
+            "orientation_error_deg": 5.96692998264762e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.0451264194512795,
+              "shoulder_lift_joint": -1.97672233560846,
+              "elbow_joint": 1.9522139848656774,
+              "wrist_1_joint": -1.5482356026636008,
+              "wrist_2_joint": -1.5224295957262484,
+              "wrist_3_joint": 1.1499680525860976
+            },
+            "tool_position_m": [
+              -0.01191790490466136,
+              0.24106786534644895,
+              0.28315380106692034
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              -0.011918028829898564,
+              0.24106794934786752,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.7416915791050397,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.2645815396200392e-05,
+            "orientation_error_deg": 5.8869673040206075e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.0581041814853254,
+              "shoulder_lift_joint": -1.975181203282826,
+              "elbow_joint": 1.9513679849761825,
+              "wrist_1_joint": -1.5489315511118684,
+              "wrist_2_joint": -1.522430794165421,
+              "wrist_3_joint": 1.162982546814821
+            },
+            "tool_position_m": [
+              -0.014879522136605865,
+              0.24119493326715147,
+              0.2831538009134122
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              -0.014879645117959223,
+              0.2411950145850123,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.7456755918032161,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.2831660611391864e-05,
+            "orientation_error_deg": 5.796879822060291e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.0711423755082135,
+              "shoulder_lift_joint": -1.973451241239428,
+              "elbow_joint": 1.9504153612737984,
+              "wrist_1_joint": -1.5497098017184796,
+              "wrist_2_joint": -1.5224321740752902,
+              "wrist_3_joint": 1.17606183371985
+            },
+            "tool_position_m": [
+              -0.01784113962614847,
+              0.24132200127552944,
+              0.28315380077291585
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              -0.01784126140601991,
+              0.24132207982215712,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.749387938698894,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.2991436572846755e-05,
+            "orientation_error_deg": 5.696997200003663e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.0842362602078053,
+              "shoulder_lift_joint": -1.9715337470978205,
+              "elbow_joint": 1.9493558025298257,
+              "wrist_1_joint": -1.550568743721124,
+              "wrist_2_joint": -1.5224337459079669,
+              "wrist_3_joint": 1.1892010926900867
+            },
+            "tool_position_m": [
+              -0.020802757374395558,
+              0.2414490693626194,
+              0.2831538006486521
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              -0.020802877694080568,
+              0.2414491450593019,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.7528240849239654,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.3123269355262009e-05,
+            "orientation_error_deg": 5.5877054647064354e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.0973810340015093,
+              "shoulder_lift_joint": -1.9694301490683546,
+              "elbow_joint": 1.9481889680153572,
+              "wrist_1_joint": -1.5515066060737805,
+              "wrist_2_joint": -1.5224355209105347,
+              "wrist_3_joint": 1.2023954349661168
+            },
+            "tool_position_m": [
+              -0.023764375372361812,
+              0.24157613750997795,
+              0.28315380053685596
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              -0.023764493982141227,
+              0.24157621029644671,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.7559801258675621,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.322750736799582e-05,
+            "orientation_error_deg": 5.469412644815618e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1105718461012752,
+              "shoulder_lift_joint": -1.9671420017691048,
+              "elbow_joint": 1.9469144888559884,
+              "wrist_1_joint": -1.5525214629949242,
+              "wrist_2_joint": -1.5224375110266266,
+              "wrist_3_joint": 1.2156399149160213
+            },
+            "tool_position_m": [
+              -0.026725993619152795,
+              0.24170320570474543,
+              0.28315380044266014
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              -0.026726110270201914,
+              0.2417032755335915,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.758852802975169,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.3304185370255414e-05,
+            "orientation_error_deg": 5.3425601600367414e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1238038074581753,
+              "shoulder_lift_joint": -1.9646709818744414,
+              "elbow_joint": 1.9455319697197584,
+              "wrist_1_joint": -1.5536112400052846,
+              "wrist_2_joint": -1.522439728782651,
+              "wrist_3_joint": 1.2289295413018615
+            },
+            "tool_position_m": [
+              -0.02968761210540493,
+              0.2418302739294452,
+              0.283153800361858
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              -0.029687726558262573,
+              0.2418303407707363,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.7614395032143407,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.335150983344371e-05,
+            "orientation_error_deg": 5.207699410573566e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.137072001887386,
+              "shoulder_lift_joint": -1.9620188833689203,
+              "elbow_joint": 1.944040990365109,
+              "wrist_1_joint": -1.5547737202416207,
+              "wrist_2_joint": -1.5224421871596976,
+              "wrist_3_joint": 1.2422592886945782
+            },
+            "tool_position_m": [
+              -0.03264923082146491,
+              0.24195734217159084,
+              0.2831538003001464
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              -0.03264934284632326,
+              0.2419574060078811,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.763738267578183,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.3370864352061007e-05,
+            "orientation_error_deg": 5.06530487086097e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1503714971084205,
+              "shoulder_lift_joint": -1.9591876126198895,
+              "elbow_joint": 1.94244110748151,
+              "wrist_1_joint": -1.5560065512167978,
+              "wrist_2_joint": -1.522444899505169,
+              "wrist_3_joint": 1.255624108841869
+            },
+            "tool_position_m": [
+              -0.03561084975860625,
+              0.2420844104134075,
+              0.2831538002527965
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              -0.03561095913438392,
+              0.2420844712450259,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.7657477883911672,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.3366311279904507e-05,
+            "orientation_error_deg": 4.915993269263156e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1636973556899177,
+              "shoulder_lift_joint": -1.9561791831252693,
+              "elbow_joint": 1.9407318563939153,
+              "wrist_1_joint": -1.557307251797426,
+              "wrist_2_joint": -1.5224478793733298,
+              "wrist_3_joint": 1.269018941962769
+            },
+            "tool_position_m": [
+              -0.03857246890486973,
+              0.2422114786445275,
+              0.28315380021804193
+            ],
+            "stage": "above_place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.7674674051096287,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.5412514318590216e-05,
+            "orientation_error_deg": 2.0957205390532174e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.163468053729917,
+              "shoulder_lift_joint": -1.9560619971159117,
+              "elbow_joint": 1.9540475055649127,
+              "wrist_1_joint": -1.5707553789070858,
+              "wrist_2_joint": -1.5224593857137227,
+              "wrist_3_joint": 1.269413713888971
+            },
+            "tool_position_m": [
+              -0.038572589391666065,
+              0.24221161134450875,
+              0.28029668107189787
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.12757666625586142
+            ],
+            "max_joint_step_deg": 0.7705209257389737,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.589601063750944e-05,
+            "orientation_error_deg": 2.1218767156740154e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.163235690478185,
+              "shoulder_lift_joint": -1.955773478916702,
+              "elbow_joint": 1.9672705435936424,
+              "wrist_1_joint": -1.5842826992086603,
+              "wrist_2_joint": -1.5224784966230012,
+              "wrist_3_joint": 1.2698094118135643
+            },
+            "tool_position_m": [
+              -0.03857258942965703,
+              0.24221161188183712,
+              0.2774395392218843
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.12471952339871857
+            ],
+            "max_joint_step_deg": 0.7750583614018515,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.6520582838743407e-05,
+            "orientation_error_deg": 2.1567607434135372e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1630014839504157,
+              "shoulder_lift_joint": -1.9553093526146792,
+              "elbow_joint": 1.9804006851657356,
+              "wrist_1_joint": -1.5978928016514422,
+              "wrist_2_joint": -1.5225064164174442,
+              "wrist_3_joint": 1.2702072753903928
+            },
+            "tool_position_m": [
+              -0.038572589522722855,
+              0.24221161274826042,
+              0.27458239741957624
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.12186238054157571
+            ],
+            "max_joint_step_deg": 0.7798014287120969,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.717041022114965e-05,
+            "orientation_error_deg": 2.192271266494998e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1627653998009129,
+              "shoulder_lift_joint": -1.9546664240784366,
+              "elbow_joint": 1.9934385225805835,
+              "wrist_1_joint": -1.6115894664136463,
+              "wrist_2_joint": -1.5225433102815287,
+              "wrist_3_joint": 1.270607330485534
+            },
+            "tool_position_m": [
+              -0.038572589620259674,
+              0.24221161359325544,
+              0.2717252556506258
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.11900523768443286
+            ],
+            "max_joint_step_deg": 0.7847610842798504,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.7860323437487843e-05,
+            "orientation_error_deg": 2.2283860425538164e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1625274057390138,
+              "shoulder_lift_joint": -1.953841354498644,
+              "elbow_joint": 2.0063845626345502,
+              "wrist_1_joint": -1.6253765312574608,
+              "wrist_2_joint": -1.522589353543409,
+              "wrist_3_joint": 1.2710096030513427
+            },
+            "tool_position_m": [
+              -0.038572589719630936,
+              0.24221161442357195,
+              0.2688681139254774
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.11614809482729
+            ],
+            "max_joint_step_deg": 0.7899406274237663,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.858004069354127e-05,
+            "orientation_error_deg": 2.2650642899792676e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1622874703706347,
+              "shoulder_lift_joint": -1.9528306607112509,
+              "elbow_joint": 2.019239229102856,
+              "wrist_1_joint": -1.6392578948672727,
+              "wrist_2_joint": -1.522644731172571,
+              "wrist_3_joint": 1.2714141177242804
+            },
+            "tool_position_m": [
+              -0.03857258982093885,
+              0.2422116152237392,
+              0.26601097223837494
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.11329095197014714
+            ],
+            "max_joint_step_deg": 0.7953435487287042,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.9354528084811174e-05,
+            "orientation_error_deg": 2.3022422178431063e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1620455633994806,
+              "shoulder_lift_joint": -1.951630712528352,
+              "elbow_joint": 2.032002862487424,
+              "wrist_1_joint": -1.6532375192426219,
+              "wrist_2_joint": -1.5227096380442835,
+              "wrist_3_joint": 1.2718208977266974
+            },
+            "tool_position_m": [
+              -0.038572589923776164,
+              0.24221161600438854,
+              0.26315383060743425
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.11043380911300428
+            ],
+            "max_joint_step_deg": 0.8009734758857169,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.0162559844548016e-05,
+            "orientation_error_deg": 2.3399277971728982e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1618016556567492,
+              "shoulder_lift_joint": -1.9502377305527883,
+              "elbow_joint": 2.0446757203215813,
+              "wrist_1_joint": -1.6673194321379692,
+              "wrist_2_joint": -1.5227842792013424,
+              "wrist_3_joint": 1.272229964562909
+            },
+            "tool_position_m": [
+              -0.038572590029614516,
+              0.24221161674480388,
+              0.26029668901583114
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.10757666625586143
+            ],
+            "max_joint_step_deg": 0.8068341763742511,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.1034360709117626e-05,
+            "orientation_error_deg": 2.3780195315020348e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1615557193408195,
+              "shoulder_lift_joint": -1.9486477834365001,
+              "elbow_joint": 2.0572579763558747,
+              "wrist_1_joint": -1.6815077289937168,
+              "wrist_2_joint": -1.522868870118842,
+              "wrist_3_joint": 1.272641337876393
+            },
+            "tool_position_m": [
+              -0.03857259013696895,
+              0.24221161745323855,
+              0.2574395474889758
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.10471952339871857
+            ],
+            "max_joint_step_deg": 0.8129295283130753,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.1965781034609156e-05,
+            "orientation_error_deg": 2.4164701824015066e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1613077280946384,
+              "shoulder_lift_joint": -1.9468567856005463,
+              "elbow_joint": 2.0697497205035544,
+              "wrist_1_joint": -1.695806575095167,
+              "wrist_2_joint": -1.5229636369779245,
+              "wrist_3_joint": 1.2730550351321637
+            },
+            "tool_position_m": [
+              -0.03857259024224879,
+              0.24221161812419942,
+              0.2545824060193127
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.1018623805415757
+            ],
+            "max_joint_step_deg": 0.819263533520185,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.2961404710570095e-05,
+            "orientation_error_deg": 2.455219413701114e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1610576572249698,
+              "shoulder_lift_joint": -1.9448604948159811,
+              "elbow_joint": 2.0821509579305655,
+              "wrist_1_joint": -1.7102202070562003,
+              "wrist_2_joint": -1.5230688169389048,
+              "wrist_3_joint": 1.273471071424307
+            },
+            "tool_position_m": [
+              -0.03857259034769169,
+              0.2422116187419153,
+              0.25172526461548805
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.09900523768443285
+            ],
+            "max_joint_step_deg": 0.8258402788220798,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.4021285051216455e-05,
+            "orientation_error_deg": 2.494209980331813e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1608054839157917,
+              "shoulder_lift_joint": -1.942654509656481,
+              "elbow_joint": 2.0944616082515566,
+              "wrist_1_joint": -1.7247529345314043,
+              "wrist_2_joint": -1.523184658421982,
+              "wrist_3_joint": 1.2738894591512242
+            },
+            "tool_position_m": [
+              -0.038572590453722855,
+              0.2422116193117419,
+              0.24886812326589206
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.09614809482729
+            ],
+            "max_joint_step_deg": 0.8326639491430057,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.516521489449702e-05,
+            "orientation_error_deg": 2.5333422846936867e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1605511873632892,
+              "shoulder_lift_joint": -1.9402342674758424,
+              "elbow_joint": 2.106681504352799,
+              "wrist_1_joint": -1.7394091410230403,
+              "wrist_2_joint": -1.5233114213755348,
+              "wrist_3_joint": 1.2743102076942194
+            },
+            "tool_position_m": [
+              -0.038572590556883286,
+              0.24221161982391518,
+              0.24601098199344287
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.09329095197014714
+            ],
+            "max_joint_step_deg": 0.8397387756429829,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.639007607194333e-05,
+            "orientation_error_deg": 2.5725084095354234e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1602947490436237,
+              "shoulder_lift_joint": -1.9375950421485175,
+              "elbow_joint": 2.1188103913773033,
+              "wrist_1_joint": -1.754193285081893,
+              "wrist_2_joint": -1.5234493775445352,
+              "wrist_3_joint": 1.2747333230845677
+            },
+            "tool_position_m": [
+              -0.03857259065499513,
+              0.2422116202670309,
+              0.2431538407924408
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.09043380911300428
+            ],
+            "max_joint_step_deg": 0.8470690582856735,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.7705031291593386e-05,
+            "orientation_error_deg": 2.6116636894969996e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1600361530147913,
+              "shoulder_lift_joint": -1.93473194201382,
+              "elbow_joint": 2.1308479250804955,
+              "wrist_1_joint": -1.7691099006673585,
+              "wrist_2_joint": -1.5235988107403378,
+              "wrist_3_joint": 1.2751588076879268
+            },
+            "tool_position_m": [
+              -0.038572590749862926,
+              0.24221162064723337,
+              0.24029669966247463
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.08757666625586143
+            ],
+            "max_joint_step_deg": 0.8546591176662341,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.912624175941397e-05,
+            "orientation_error_deg": 2.650652041022027e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1597753860486186,
+              "shoulder_lift_joint": -1.9316399084401743,
+              "elbow_joint": 2.1427936703278707,
+              "wrist_1_joint": -1.7841635970652512,
+              "wrist_2_joint": -1.523760017084554,
+              "wrist_3_joint": 1.2755866597213485
+            },
+            "tool_position_m": [
+              -0.03857259083753074,
+              0.24221162093903353,
+              0.2374395586260801
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.08471952339871856
+            ],
+            "max_joint_step_deg": 0.8625132696705399,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 4.064929441873208e-05,
+            "orientation_error_deg": 2.689405559737431e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1595124380919586,
+              "shoulder_lift_joint": -1.9283137138582154,
+              "elbow_joint": 2.154647099315185,
+              "wrist_1_joint": -1.7993590590004493,
+              "wrist_2_joint": -1.523933305249605,
+              "wrist_3_joint": 1.2760168728928487
+            },
+            "tool_position_m": [
+              -0.03857259091867313,
+              0.2422116211546107,
+              0.23458241766478855
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.0818623805415757
+            ],
+            "max_joint_step_deg": 0.8706358366385492,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 4.2293321190513906e-05,
+            "orientation_error_deg": 2.7277057755801193e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1592473024265444,
+              "shoulder_lift_joint": -1.9247479610921217,
+              "elbow_joint": 2.166407589506404,
+              "wrist_1_joint": -1.8147010452364398,
+              "wrist_2_joint": -1.5241189966746418,
+              "wrist_3_joint": 1.2764494358985
+            },
+            "tool_position_m": [
+              -0.038572590991904535,
+              0.24221162127203127,
+              0.23172527680012184
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.07900523768443285
+            ],
+            "max_joint_step_deg": 0.8790310606700543,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 4.406392407551565e-05,
+            "orientation_error_deg": 2.765497749542723e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1589799761014343,
+              "shoulder_lift_joint": -1.920937082198108,
+              "elbow_joint": 2.178074421519305,
+              "wrist_1_joint": -1.8301943875196436,
+              "wrist_2_joint": -1.5243174257627934,
+              "wrist_3_joint": 1.2768843319587784
+            },
+            "tool_position_m": [
+              -0.03857259105504172,
+              0.2422116212834395,
+              0.22886813603339856
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.07614809482728999
+            ],
+            "max_joint_step_deg": 0.887703123379158,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 4.596582116409392e-05,
+            "orientation_error_deg": 2.8026410460491173e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1587104602793514,
+              "shoulder_lift_joint": -1.9168753382147308,
+              "elbow_joint": 2.1896467767634222,
+              "wrist_1_joint": -1.845843988473148,
+              "wrist_2_joint": -1.5245289400497322,
+              "wrist_3_joint": 1.2773215382338399
+            },
+            "tool_position_m": [
+              -0.038572591105497545,
+              0.24221162118099857,
+              0.226010995364692
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.07329095197014714
+            ],
+            "max_joint_step_deg": 0.8966560856997062,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 4.800912109080404e-05,
+            "orientation_error_deg": 2.8389211343816338e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1584387606307076,
+              "shoulder_lift_joint": -1.9125568193104843,
+              "elbow_joint": 2.20112373485453,
+              "wrist_1_joint": -1.8616548188052076,
+              "wrist_2_joint": -1.5247539003234267,
+              "wrist_3_joint": 1.27776102529856
+            },
+            "tool_position_m": [
+              -0.03857259113962687,
+              0.24221162095838347,
+              0.22315385479959993
+            ],
+            "stage": "place",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.07043380911300427
+            ],
+            "max_joint_step_deg": 0.9058938486244442,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.1944501627020945e-05,
+            "orientation_error_deg": 1.564922406239798e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.158709968556394,
+              "shoulder_lift_joint": -1.9168763638943997,
+              "elbow_joint": 2.189648033185405,
+              "wrist_1_joint": -1.8458449153837049,
+              "wrist_2_joint": -1.5245286351084157,
+              "wrist_3_joint": 1.2773211117464702
+            },
+            "tool_position_m": [
+              -0.038572575856273016,
+              0.24221148225178862,
+              0.22601092267647155
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.07329095197014714
+            ],
+            "max_joint_step_deg": 0.9058407405615434,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.293276050679853e-05,
+            "orientation_error_deg": 1.56923780319042e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1589794872198802,
+              "shoulder_lift_joint": -1.9209381108083916,
+              "elbow_joint": 2.1780756670899084,
+              "wrist_1_joint": -1.830195294372572,
+              "wrist_2_joint": -1.5243171212607085,
+              "wrist_3_joint": 1.2768839075325122
+            },
+            "tool_position_m": [
+              -0.03857257601009517,
+              0.24221148277836835,
+              0.22886806421085878
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.07614809482728999
+            ],
+            "max_joint_step_deg": 0.896657234917176,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 3.393763024859132e-05,
+            "orientation_error_deg": 1.5730795489091394e-05,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1592468169716306,
+              "shoulder_lift_joint": -1.9247489909525093,
+              "elbow_joint": 2.166408824059623,
+              "wrist_1_joint": -1.8147019334804426,
+              "wrist_2_joint": -1.52411869306041,
+              "wrist_3_joint": 1.276449014137339
+            },
+            "tool_position_m": [
+              -0.03857257619047445,
+              0.2422114833249218,
+              0.23172520576198544
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.07900523768443285
+            ],
+            "max_joint_step_deg": 0.8877041895920511,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.3881180512226044e-11,
+            "orientation_error_deg": 7.931991021513247e-12,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1595121001231246,
+              "shoulder_lift_joint": -1.9283143697912792,
+              "elbow_joint": 2.1546478352823684,
+              "wrist_1_joint": -1.799359555151608,
+              "wrist_2_joint": -1.5239330897595884,
+              "wrist_3_joint": 1.27601658698932
+            },
+            "tool_position_m": [
+              -0.03857257542245051,
+              0.24221153648214103,
+              0.23458238054156536
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.0818623805415757
+            ],
+            "max_joint_step_deg": 0.8790535259352038,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.2504397017218856e-11,
+            "orientation_error_deg": 8.22308189369327e-12,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1597750497654915,
+              "shoulder_lift_joint": -1.9316405650275734,
+              "elbow_joint": 2.142794391781233,
+              "wrist_1_joint": -1.7841640706188762,
+              "wrist_2_joint": -1.523759801910702,
+              "wrist_3_joint": 1.2755863750486771
+            },
+            "tool_position_m": [
+              -0.03857257542245015,
+              0.24221153648214228,
+              0.23743952339870833
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.08471952339871856
+            ],
+            "max_joint_step_deg": 0.8706371313818531,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.4060137422074392e-11,
+            "orientation_error_deg": 8.686214837812888e-12,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1600358186550492,
+              "shoulder_lift_joint": -1.9347325981257446,
+              "elbow_joint": 2.1308486320328845,
+              "wrist_1_joint": -1.7691103528023024,
+              "wrist_2_joint": -1.5235985961127076,
+              "wrist_3_joint": 1.275158524514424
+            },
+            "tool_position_m": [
+              -0.03857257542245089,
+              0.24221153648213814,
+              0.24029666625585167
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.08757666625586141
+            ],
+            "max_joint_step_deg": 0.8625144968705669,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.46167318331756e-11,
+            "orientation_error_deg": 9.06967691878524e-12,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1602944168590494,
+              "shoulder_lift_joint": -1.937595696631839,
+              "elbow_joint": 2.1188110839031387,
+              "wrist_1_joint": -1.7541937170700193,
+              "wrist_2_joint": -1.5234491636694287,
+              "wrist_3_joint": 1.2747330416575888
+            },
+            "tool_position_m": [
+              -0.0385725754224501,
+              0.24221153648213992,
+              0.24315380911299161
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.09043380911300428
+            ],
+            "max_joint_step_deg": 0.854660271993863,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.746780783948839e-11,
+            "orientation_error_deg": 9.399046770253753e-12,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1605508575340497,
+              "shoulder_lift_joint": -1.9402349194124555,
+              "elbow_joint": 2.106682182547096,
+              "wrist_1_joint": -1.7394095539429884,
+              "wrist_2_joint": -1.523311208436615,
+              "wrist_3_joint": 1.2743099282175112
+            },
+            "tool_position_m": [
+              -0.03857257542244981,
+              0.24221153648213506,
+              0.24601095197013362
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.09329095197014714
+            ],
+            "max_joint_step_deg": 0.8470701508118043,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.1396799165038567e-11,
+            "orientation_error_deg": 9.548230985980904e-12,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1608051566345408,
+              "shoulder_lift_joint": -1.942655158146082,
+              "elbow_joint": 2.0944622722071937,
+              "wrist_1_joint": -1.7247533294456021,
+              "wrist_2_joint": -1.5231844465847526,
+              "wrist_3_joint": 1.2738891818304516
+            },
+            "tool_position_m": [
+              -0.03857257542245018,
+              0.2422115364821324,
+              0.24886809482727323
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.09614809482728999
+            ],
+            "max_joint_step_deg": 0.8397398072964777,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.5086388913260305e-11,
+            "orientation_error_deg": 1.0091307765796188e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1610573326443092,
+              "shoulder_lift_joint": -1.944861139075451,
+              "elbow_joint": 2.082151607825127,
+              "wrist_1_joint": -1.7102205850078849,
+              "wrist_2_joint": -1.523068606347384,
+              "wrist_3_joint": 1.2734707964261773
+            },
+            "tool_position_m": [
+              -0.03857257542244989,
+              0.24221153648213387,
+              0.2517252376844219
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.09900523768443284
+            ],
+            "max_joint_step_deg": 0.8326649210234204,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.9804920915618533e-11,
+            "orientation_error_deg": 1.0333467964761642e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1613074063293407,
+              "shoulder_lift_joint": -1.9468574249720827,
+              "elbow_joint": 2.069750356468319,
+              "wrist_1_joint": -1.6958069369686422,
+              "wrist_2_joint": -1.5229634277588266,
+              "wrist_3_joint": 1.273054762594592
+            },
+            "tool_position_m": [
+              -0.038572575422449164,
+              0.24221153648213098,
+              0.25458238054156035
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.1018623805415757
+            ],
+            "max_joint_step_deg": 0.8258412000356223,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.8345453932859937e-11,
+            "orientation_error_deg": 1.0811188013902389e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.161555400510899,
+              "shoulder_lift_joint": -1.9486484172699958,
+              "elbow_joint": 2.0572585985706433,
+              "wrist_1_joint": -1.681508075722335,
+              "wrist_2_joint": -1.5228686623846386,
+              "wrist_3_joint": 1.2726410679241236
+            },
+            "tool_position_m": [
+              -0.03857257542244959,
+              0.24221153648212884,
+              0.25743952339870607
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.10471952339871857
+            ],
+            "max_joint_step_deg": 0.8192644012565681,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 1.958229255182748e-11,
+            "orientation_error_deg": 1.1106852609495991e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1618013398573643,
+              "shoulder_lift_joint": -1.9502383583298917,
+              "elbow_joint": 2.0446763289887744,
+              "wrist_1_joint": -1.6673197645495614,
+              "wrist_2_joint": -1.5227840730478406,
+              "wrist_3_joint": 1.27222969731377
+            },
+            "tool_position_m": [
+              -0.03857257542244919,
+              0.24221153648212648,
+              0.2602966662558487
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.10757666625586143
+            ],
+            "max_joint_step_deg": 0.8129303486182409,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.2179770323986135e-11,
+            "orientation_error_deg": 1.1613116149774548e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1620452506938206,
+              "shoulder_lift_joint": -1.951631333798826,
+              "elbow_joint": 2.0320034578728943,
+              "wrist_1_joint": -1.6532378381649766,
+              "wrist_2_joint": -1.522709433553451,
+              "wrist_3_joint": 1.2718206332604436
+            },
+            "tool_position_m": [
+              -0.038572575422449594,
+              0.24221153648212487,
+              0.26315380911298814
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.11043380911300428
+            ],
+            "max_joint_step_deg": 0.8068349492506289,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.1756370430104828e-11,
+            "orientation_error_deg": 1.2048640695233823e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.162287160828041,
+              "shoulder_lift_joint": -1.9528312750342063,
+              "elbow_joint": 2.019239811351966,
+              "wrist_1_joint": -1.6392582010139052,
+              "wrist_2_joint": -1.5226445284136132,
+              "wrist_3_joint": 1.2714138561233468
+            },
+            "tool_position_m": [
+              -0.03857257542245023,
+              0.24221153648212407,
+              0.26601095197013136
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.11329095197014713
+            ],
+            "max_joint_step_deg": 0.8009742078806825,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.472712691322422e-11,
+            "orientation_error_deg": 1.2491170850920015e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1625270993918806,
+              "shoulder_lift_joint": -1.9538419615640907,
+              "elbow_joint": 2.006385132032588,
+              "wrist_1_joint": -1.6253768253447851,
+              "wrist_2_joint": -1.522589152575267,
+              "wrist_3_joint": 1.2710093443668657
+            },
+            "tool_position_m": [
+              -0.03857257542244958,
+              0.24221153648212054,
+              0.2688680948272722
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.11614809482729
+            ],
+            "max_joint_step_deg": 0.795344239676169,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.2984525439597413e-11,
+            "orientation_error_deg": 1.2838892948895856e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1627650966970573,
+              "shoulder_lift_joint": -1.9546670235585486,
+              "elbow_joint": 1.993439079309649,
+              "wrist_1_joint": -1.6115897490808573,
+              "wrist_2_joint": -1.522543111152079,
+              "wrist_3_joint": 1.2706070747835363
+            },
+            "tool_position_m": [
+              -0.038572575422450774,
+              0.24221153648211982,
+              0.27172523768441753
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.11900523768443286
+            ],
+            "max_joint_step_deg": 0.7899412817480599,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.5889708709339823e-11,
+            "orientation_error_deg": 1.330884036155823e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1630011841041439,
+              "shoulder_lift_joint": -1.955309944289728,
+              "elbow_joint": 1.9804012294874955,
+              "wrist_1_joint": -1.5978930735122405,
+              "wrist_2_joint": -1.5225062191620855,
+              "wrist_3_joint": 1.270207022698362
+            },
+            "tool_position_m": [
+              -0.03857257542244979,
+              0.24221153648211752,
+              0.27458238054155715
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.12186238054157571
+            ],
+            "max_joint_step_deg": 0.7847617034416872,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.9002358643522487e-11,
+            "orientation_error_deg": 1.3909250018628626e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1632353939041824,
+              "shoulder_lift_joint": -1.955774062559901,
+              "elbow_joint": 1.9672710757082552,
+              "wrist_1_joint": -1.5842829608257696,
+              "wrist_2_joint": -1.5224783012723486,
+              "wrist_3_joint": 1.269809162156018
+            },
+            "tool_position_m": [
+              -0.03857257542244847,
+              0.24221153648211288,
+              0.2774395233986985
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.12471952339871856
+            ],
+            "max_joint_step_deg": 0.7798020156322437,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.8522470044451523e-11,
+            "orientation_error_deg": 1.4505623958724717e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.1634677592117793,
+              "shoulder_lift_joint": -1.9560625750793341,
+              "elbow_joint": 1.9540480276848253,
+              "wrist_1_joint": -1.5707556314883273,
+              "wrist_2_joint": -1.5224591915517154,
+              "wrist_3_joint": 1.2694134660919247
+            },
+            "tool_position_m": [
+              -0.03857257542245009,
+              0.24221153648211438,
+              0.2802966662558393
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.12757666625586142
+            ],
+            "max_joint_step_deg": 0.7750588791189424,
+            "workspace_valid": true
+          },
+          {
+            "valid": true,
+            "tcp_error_mm": 2.380305708575352e-11,
+            "orientation_error_deg": 1.5028832661856886e-11,
+            "joints_rad": {
+              "shoulder_pan_joint": 1.163698313868902,
+              "shoulder_lift_joint": -1.95617853877742,
+              "elbow_joint": 1.9407314112341234,
+              "wrist_1_joint": -1.557307361495878,
+              "wrist_2_joint": -1.5224487332326333,
+              "wrist_3_joint": 1.2690199064885175
+            },
+            "tool_position_m": [
+              -0.03857257542244929,
+              0.2422115364821132,
+              0.2831538091129883
+            ],
+            "stage": "retreat",
+            "grasp_position_m": [
+              -0.038572575422444605,
+              0.2422115364821707,
+              0.13043380911300428
+            ],
+            "max_joint_step_deg": 0.7705291123197828,
+            "workspace_valid": true
+          }
+        ],
+        "max_cartesian_step_m": 0.003,
+        "live_start_checked": false,
+        "collisions_checked": false,
+        "carried_bottle_checked": false,
+        "executable": false
+      }
+    }
+  ]
+}

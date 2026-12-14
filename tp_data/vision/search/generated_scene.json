@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "kind": "measured_workspace_collision_model_v1",
+  "environment_verified": false,
+  "robot_motion": false,
+  "applied_to_moveit": false,
+  "workspace_policy": "cleared_table_and_recovery_swept_volume_only",
+  "reported_dimensions_m": {
+    "table_width": 0.7,
+    "table_depth": 0.7,
+    "table_thickness": 0.05,
+    "base_to_edges": [
+      0.09,
+      0.35
+    ],
+    "gripper_width": 0.09,
+    "gripper_depth": 0.06,
+    "gripper_height": 0.15,
+    "finger_length": 0.045,
+    "finger_opening": 0.037
+  },
+  "world": [
+    {
+      "id": "table_search_envelope",
+      "frame": "base_link",
+      "primitive": "cylinder",
+      "dimensions_m": [
+        0.05,
+        0.72
+      ],
+      "T_frame_shape": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.025
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "attached": [
+    {
+      "id": "tool_search_assembly",
+      "link_name": "tool0",
+      "touch_links": [
+        "tool0",
+        "flange",
+        "wrist_3_link"
+      ],
+      "components": [
+        {
+          "name": "gripper_all_yaw_envelope",
+          "primitive": "cylinder",
+          "dimensions_m": [
+            0.16272,
+            0.06408326913195983
+          ],
+          "T_tool0_shape": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.08136
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name": "d435_with_local_connector_reserve",
+          "primitive": "box",
+          "dimensions_m": [
+            0.07505,
+            0.14,
+            0.07500000000000001
+          ],
+          "T_tool0_shape": [
+            [
+              -0.01319117566064146,
+              -0.01444214411421657,
+              -0.9998086903793516,
+              -0.06389416399609972
+            ],
+            [
+              0.002268324314092223,
+              0.9998926836049641,
+              -0.014473284978514911,
+              0.0006072399322708429
+            ],
+            [
+              0.9999104197824404,
+              -0.0024588100063663004,
+              -0.013157000564581372,
+              0.02022221437460614
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        },
+        {
+          "name": "mount_bridge_proxy",
+          "primitive": "box",
+          "dimensions_m": [
+            0.1422068885861309,
+            0.11040899517297766,
+            0.025
+          ],
+          "T_tool0_shape": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              -0.016103444293065445
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0006072399322708394
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0125
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "camera_reference": {
+    "source": "https://raw.githubusercontent.com/IntelRealSense/realsense-ros/ros2-development/realsense2_description/urdf/_d435.urdf.xacro",
+    "nominal_body_dimensions_m": [
+      0.02505,
+      0.09,
+      0.025
+    ],
+    "T_tool0_camera_link": [
+      [
+        -0.01319117566064146,
+        -0.01444214411421657,
+        -0.9998086903793516,
+        -0.06425539893790728
+      ],
+      [
+        0.002268324314092223,
+        0.9998926836049641,
+        -0.014473284978514911,
+        0.018124018862841124
+      ],
+      [
+        0.9999104197824404,
+        -0.0024588100063663004,
+        -0.013157000564581372,
+        0.028403448402205305
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "T_tool0_body": [
+      [
+        -0.01319117566064146,
+        -0.01444214411421657,
+        -0.9998086903793516,
+        -0.06389416399609972
+      ],
+      [
+        0.002268324314092223,
+        0.9998926836049641,
+        -0.014473284978514911,
+        0.0006072399322708429
+      ],
+      [
+        0.9999104197824404,
+        -0.0024588100063663004,
+        -0.013157000564581372,
+        0.02022221437460614
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "margins_m": {
+    "gripper_and_table": 0.01,
+    "local_camera_connectors": 0.025
+  },
+  "assumptions": [
+    "Robot is mounted directly on the tabletop; tabletop Z in base_link must match the mount reference.",
+    "Reported gripper height starts at the flange/adapter reference and includes fingers; proxy begins at tool0 Z=0.",
+    "Finger outer footprint fits inside the reported body footprint, including at the 37 mm opening.",
+    "D435 nominal manufacturer optical-to-body transform approximates this unit; hand-eye calibration is unchanged.",
+    "Mount bridge and connector reserves cover local hardware only after visual review.",
+    "Loose cables must be secured outside all swept volumes; no deformable cable or dynamic obstacle model."
+  ],
+  "limitations": [
+    "Conservative table cylinder includes extra space beyond the rectangular tabletop.",
+    "No fixtures, table legs, nearby robots or objects are inferred from photos.",
+    "Clearing only the destination is insufficient; the complete recovery and search routes must be clear.",
+    "This model is not a grasp model and does not include a carried bottle."
+  ],
+  "input_sha256": {
+    "measurements": "8cb1796af48e2f21956b38b4e42b039713cf0acebd702a61b475f77d227d25fa",
+    "candidate": "11d200ec4ed4437d43b6f06927dafcfd5b682e1766f75f699e414ade9d0645aa",
+    "tcp": "92a73bbe771ed6dc57725ef4a40d1fdff02ec3136efe5a32bfaef25669638f9a",
+    "camera_reference": "a8fe2d3cf943208a32b412b5d3359f5a057da07a9cf2d5db4256bfede3010ba2"
+  },
+  "input_files_sha256": {
+    "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/search/workspace_measurements_20261126.json": "3a96024bfff7b4bb1c76212cba3d8f1567870c70a9639da033b50e0f471a8b8c",
+    "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/handeye/calibration_remount_20261211_20261211T161908/candidate.json": "13979a5c5bb9375718459c9659d2b142f79785d8ba500508ad431216842006d9",
+    "/home/hazem-nefzi/ros2_tp_ws/src/ur_vision_tp/config/grasp_tcp.json": "59bba63af532aa10158247d50614d468edb52c3d4200faddf6b8193c83b842f6",
+    "/home/hazem-nefzi/ros2_tp_ws/src/ur_vision_tp/config/d435_collision_reference.json": "ed452a63d6d3c5d8d802cf6786d0fd2eb8779a1a6ed1be540bd2a882eb35310c"
+  }
+}

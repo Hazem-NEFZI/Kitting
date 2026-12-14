@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "clearance_m": 0.06,
+  "candidate_sha256": "e44abda926bb90e7fb4f998b007b7a0942c43edbf98a5288b54bdd6593fa048c",
+  "tcp_sha256": "59bba63af532aa10158247d50614d468edb52c3d4200faddf6b8193c83b842f6",
+  "model_sha256": "4f36289a0d701acf6b28e57cfc061a5d90a48eb4c4e2995ce83c39c09bd5d414",
+  "geometry_method": "marker_plane_cap_ray_128mm_bottle_6mm_support_v1",
+  "T_base_tool_orientation": [
+    [
+      -0.10573512468846688,
+      -0.9915907937650698,
+      0.07461756581042762,
+      0.0
+    ],
+    [
+      -0.9922668664435825,
+      0.11011732164119983,
+      0.05727688218471739,
+      0.0
+    ],
+    [
+      -0.06501191556436259,
+      -0.06798435992879308,
+      -0.9955659584576628,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "pick_offset_m": [
+    -0.011786686780920014,
+    -0.00913119258338474,
+    0.14768705305403337
+  ],
+  "pick_reference_scan": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/kitting/teaching_scene_06.json",
+  "place_offset_m": [
+    -0.010957791510743331,
+    -0.00982453712571929,
+    0.27985533438815013
+  ],
+  "place_reference_scan": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/kitting/teaching_scene_06.json"
+}

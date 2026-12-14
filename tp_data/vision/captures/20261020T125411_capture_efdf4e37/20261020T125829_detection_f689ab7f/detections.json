@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "robot_motion": false,
+  "depth_used": false,
+  "capture_directory": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/captures/20261020T125411_capture_efdf4e37",
+  "image_sha256": "c02e0dc8a8ef828f9fc7008ba844da33463a588ab9294dac9db841593c4787c7",
+  "camera_frame": "camera_color_optical_frame",
+  "dictionary": "DICT_4X4_50",
+  "marker_black_square_side_m": 0.1,
+  "markers": [
+    {
+      "id": 0,
+      "detector_profile": "frame_shadow",
+      "corners_px": [
+        [
+          425.3171081542969,
+          326.8165283203125
+        ],
+        [
+          241.67660522460938,
+          332.89501953125
+        ],
+        [
+          234.54306030273438,
+          150.26512145996094
+        ],
+        [
+          420.501953125,
+          144.5243377685547
+        ]
+      ],
+      "pose_candidates": [
+        {
+          "translation_m": [
+            0.0007659810823516449,
+            -0.001400572205290022,
+            0.3265892044586043
+          ],
+          "rvec_rad": [
+            -0.05088140936803148,
+            -3.1255537166946574,
+            -0.259894286411275
+          ],
+          "T_camera_marker": [
+            [
+              -0.999462047928362,
+              0.03272704565344619,
+              -0.0021342993327721827,
+              0.0007659810823516449
+            ],
+            [
+              0.03192509021674187,
+              0.9857440839180773,
+              0.16519500487352448,
+              -0.001400572205290022
+            ],
+            [
+              0.00751021740680758,
+              0.16503800017968026,
+              -0.9862586147310423,
+              0.3265892044586043
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "reprojection_point_rms_px": 1.7728445663596573
+        },
+        {
+          "translation_m": [
+            0.0007590955645434924,
+            -0.0037901115960286575,
+            0.32644152013423805
+          ],
+          "rvec_rad": [
+            -0.05032694490960561,
+            -3.1315908496614204,
+            0.23791398120379767
+          ],
+          "T_camera_marker": [
+            [
+              -0.9994863946785931,
+              0.031905310523291,
+              -0.0029996687817175367,
+              0.0007590955645434924
+            ],
+            [
+              0.03199229064873546,
+              0.9880121880673789,
+              -0.1510245330049297,
+              -0.0037901115960286575
+            ],
+            [
+              -0.0018547753056551413,
+              -0.15104293227663004,
+              -0.988525463717472,
+              0.32644152013423805
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "reprojection_point_rms_px": 2.7190249071061507
+        }
+      ],
+      "pose_status": "positive_depth_candidates"
+    }
+  ],
+  "pose_convention": "T_camera_marker maps marker coordinates into RGB optical coordinates",
+  "pose_warning": "Planar pose candidates are ambiguous; reprojection alone is not validation. No hand-eye transform or robot target is computed."
+}

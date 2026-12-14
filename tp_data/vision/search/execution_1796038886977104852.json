@@ -1,0 +1,91 @@
+{
+  "outcome": "returned_to_search",
+  "failure": null,
+  "events": [
+    {
+      "phase": "recovery",
+      "time_unix_s": 1796038886.8595314,
+      "joints": {
+        "shoulder_pan_joint": 1.570848822593689,
+        "shoulder_lift_joint": -2.0948955021300257,
+        "elbow_joint": 0.6978395620929163,
+        "wrist_1_joint": -0.5239277643016358,
+        "wrist_2_joint": -1.5708678404437464,
+        "wrist_3_joint": 1.5711015462875366
+      }
+    }
+  ],
+  "detection_progress": {},
+  "total_visits": 1,
+  "dropped_oldest_events": 0,
+  "gripper_io_sent": false,
+  "search_only": true,
+  "scene_validation": {
+    "scene_hash": "26ca54142ea64022430a14ce72491cb63ba0b90b86900ca21636719e2179dfd5",
+    "scene_contract_schema": 1,
+    "table_object_ids": [
+      "table_search_envelope"
+    ],
+    "tool_attachment_ids": [
+      "tool_search_assembly"
+    ],
+    "scene_contract_sha256": "eeeedbdbf71792f06f1045d2de6bdd000d434787a3aa522f5155ea30fc65aae0"
+  },
+  "raster": {
+    "schema": 1,
+    "kind": "base_only_search_v1",
+    "centre_joints_rad": {
+      "shoulder_pan_joint": 1.5707963267948966,
+      "shoulder_lift_joint": -2.0943951023931953,
+      "elbow_joint": 0.6983062337229312,
+      "wrist_1_joint": -0.5235987755982988,
+      "wrist_2_joint": -1.5707963267948966,
+      "wrist_3_joint": 1.5707963267948966
+    },
+    "axes_rad": {
+      "shoulder_pan_joint": [
+        0.0,
+        0.26179938779914935,
+        0.5235987755982989,
+        0.7853981633974483,
+        1.0471975511965979,
+        1.3089969389957472,
+        1.5707963267948966,
+        1.832595714594046,
+        2.0943951023931953,
+        2.356194490192345,
+        2.617993877991494,
+        2.879793265790644,
+        3.141592653589793
+      ],
+      "wrist_2_joint": [
+        -1.5707963267948966
+      ],
+      "wrist_3_joint": [
+        1.5707963267948966
+      ]
+    },
+    "order_slow_to_fast": [
+      "shoulder_pan_joint",
+      "wrist_2_joint",
+      "wrist_3_joint"
+    ],
+    "half_ranges_deg": {
+      "shoulder_pan_joint": 90.0,
+      "wrist_2_joint": 0.0,
+      "wrist_3_joint": 0.0
+    },
+    "step_deg": 15.0,
+    "target_count": 13,
+    "robot_motion": false,
+    "validated_motion_path": false,
+    "limitations": [
+      "This compact specification is not a trajectory or an executable plan.",
+      "Recovery, centre-to-first-view and every transition require collision-checked planning.",
+      "Wrist3 revolution count is preserved without angle wrapping.",
+      "Observed objects can end the search early; complete raster coverage is not guaranteed."
+    ]
+  },
+  "configured_scene_collision_checks": true,
+  "execution_backend": "moveit"
+}

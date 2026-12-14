@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "name": "home",
+  "frame": "base_link",
+  "tool": "tool0",
+  "captured": 1791285127.072354,
+  "source_driver_geometry_hash": "9c24e8987f5100ae305ed42a0d0a170e331df53bf7be67cc4de455537a1cf921",
+  "joint_stamp": {
+    "sec": 1791285127,
+    "nanosec": 45522258
+  },
+  "measured_joints_rad": {
+    "shoulder_lift_joint": -1.5708004436888636,
+    "elbow_joint": -2.86102294921875e-06,
+    "wrist_1_joint": -1.570810457269186,
+    "wrist_2_joint": 4.1961669921875e-05,
+    "wrist_3_joint": -3.8448964254200746e-05,
+    "shoulder_pan_joint": 1.949644138221629e-05
+  },
+  "translation_m": [
+    0.009892880473500322,
+    0.22345427180935393,
+    0.6943751235405105
+  ],
+  "quaternion_xyzw": [
+    -0.7083212792395854,
+    0.015676935233131344,
+    -0.015790166091366475,
+    0.7055394175614149
+  ]
+}

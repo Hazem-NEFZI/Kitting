@@ -1,0 +1,14 @@
+{
+  "robot_motion": false,
+  "valid_updates": 90,
+  "max_valid_update_gap_ms": 1437.2312109999257,
+  "stale_feedback_checks": 288,
+  "diagnostics": {
+    "updates": 91,
+    "waiting_for_joint_coverage": 0,
+    "rejected_pose": 0,
+    "estimator_wait": 86
+  },
+  "last_reason": "",
+  "feedback_check_passed": false
+}

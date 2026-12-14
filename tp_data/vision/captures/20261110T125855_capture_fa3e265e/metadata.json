@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "robot_motion": false,
+  "depth_used": false,
+  "camera_info_origin": "driver_published_not_independently_validated",
+  "image_topic": "/camera/camera/color/image_raw",
+  "info_topic": "/camera/camera/color/camera_info",
+  "calibration": {
+    "width": 640,
+    "height": 480,
+    "frame_id": "camera_color_optical_frame",
+    "distortion_model": "plumb_bob",
+    "k": [
+      603.71875,
+      0.0,
+      329.0629577636719,
+      0.0,
+      603.6610107421875,
+      243.52255249023438,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "d": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "stream": {
+    "matched_frames": 1,
+    "observed_fps": null,
+    "effective_fps": null,
+    "max_interframe_gap_s": null,
+    "stamp_first_ns": 1794315535931490967,
+    "stamp_last_ns": 1794315535931490967
+  },
+  "captured_utc": "2026-11-10T12:58:56.058758+00:00",
+  "image_file": "image.png",
+  "stored_encoding": "bgr8",
+  "sensor_encoding": "rgb8",
+  "image_stamp_ns": 1794315535931490967,
+  "info_stamp_ns": 1794315535931490967,
+  "image_sha256": "4eb1928e4d05160160fad9a9d7f68079ad7b67a388641dce39a63098e65f9508",
+  "robot_camera_extrinsics": null
+}

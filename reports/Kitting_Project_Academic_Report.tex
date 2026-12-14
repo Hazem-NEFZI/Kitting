@@ -1,0 +1,215 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=22mm,headheight=15pt]{geometry}
+\usepackage{mathptmx,graphicx,xcolor,fancyhdr,tabularx,booktabs,hyperref,tikz}
+\definecolor{navy}{HTML}{1B3653}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=navy,pdftitle={Vision-Guided Robotic Kitting},pdfauthor={Hazem, Jasser, Chahd and Farah}}
+\setlength{\parskip}{5pt}
+\setlength{\parindent}{1em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Vision-Guided Robotic Kitting}
+\fancyhead[R]{\small Hazem / Jasser / Chahd / Farah}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\begin{titlepage}
+\thispagestyle{empty}
+\noindent SIGMA Clermont INP\hfill Innovative Mechanisms and Robotics
+\par\noindent{\color{navy}\rule{\textwidth}{0.6pt}}
+\begin{center}
+\vspace{12mm}
+\includegraphics[width=38mm]{assets/sigma-000.png}
+\vspace{8mm}
+
+{\large\bfseries IMR Program}\par
+\medskip Innovative Mechanisms and Robotics\par
+\vspace{16mm}
+\begin{tikzpicture}
+\node[draw=navy,rounded corners=10pt,inner sep=15pt,text width=.88\textwidth,align=center]{
+\large VISION-GUIDED ROBOTIC MANIPULATION\\[10pt]
+{\Huge\bfseries\color{navy}Autonomous Search\\[4pt]and Robotic Kitting}\\[12pt]
+\normalsize UR3e, eye-in-hand perception and NEXUS supervision};
+\end{tikzpicture}
+\vspace{10mm}
+
+Project Development and Experimental Follow-up\par
+\vspace{17mm}
+\begin{tabular}{ll}
+Prepared by & \textbf{Hazem, Jasser, Chahd and Farah}\\[8pt]
+Program & IMR, third year\\[8pt]
+Institution & SIGMA Clermont INP
+\end{tabular}
+\vfill
+Academic Year 2026/2027\par\medskip
+30 November 2026
+\end{center}
+\noindent{\color{navy}\rule{\textwidth}{0.6pt}}
+\end{titlepage}
+\pagenumbering{roman}
+\tableofcontents
+\bigskip
+\subsection*{Reading guide}
+Sections 1--3 describe the first experiments and manipulation pipeline. Sections 4--5 explain autonomous search and integration. Section 6 distinguishes demonstrated results from the current blocker and proposed validation. The appendix records operating assumptions and the next experimental protocol.
+\clearpage
+\pagenumbering{arabic}
+\section{Introduction and experimental platform}
+\subsection{Project objective and development scope}
+Our goal is a supervised vision-guided kitting system: find a bottle and an ArUco destination, pick the bottle, place it at the destination and return to an observation pose. We use a UR3e, an OnRobot 2FG gripper and an eye-in-hand RealSense camera, with ROS 2 Humble, OpenCV, MoveIt and Python. The upright bottle is our first item; additional items remain to be selected. The intended application is adaptable kitting: the bottle and marker may be placed at different locations, and the robot should not depend on both targets being visible at startup. We developed this progressively, beginning with read-only sensing and isolated movements before integrating the complete sequence.
+
+\subsection{System organization}
+The application separates observation, geometric reasoning, motion and operator supervision. The ur\_vision\_tp package handles image processing, scene reconstruction, search and the web interface. ur\_velocity\_tp provides measured-feedback Cartesian motion, while ur\_cartesian\_tp supports robot-model and MoveIt integration. Persistent recipes and calibration data are stored in the workspace; run logs preserve failure evidence.
+
+\subsection{Calibration and coordinate handling}
+Image observations are synchronized with robot joint feedback. The calibrated robot kinematics and camera-to-tool transformation express detections in base\_link. The grasp TCP is configured with a 152.72 mm translation along tool Z and zero relative rotation. Camera intrinsics must match the calibration used by the pipeline. These checks reduce frame inconsistency, but do not constitute an independent proof of absolute calibration accuracy.
+
+\subsection{Experimental method}
+We use previews and read-only captures to inspect estimates, then supervised physical trials to verify contact and motion. Software completion and physical success are distinguished because there is no dedicated grasp-success sensor. Measurements reported here are individual recorded results, not statistical accuracy claims. The development sequence below describes both successful demonstrations and the failures that motivated changes.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}lX@{}}\toprule
+\textbf{Element} & \textbf{Configuration / function}\\\midrule
+Robot and gripper & UR3e; OnRobot 2FG; 37 mm maximum opening\\
+Sensing & Eye-in-hand RealSense RGB; ArUco ID 0\\
+Object/reference & 128 mm bottle; 26 mm cap; 79 mm marker\\
+Workspace & 700 x 700 x 50 mm table; reviewed static scene\\
+Software & ROS 2 Humble; MoveIt/RViz; OpenCV; Python\\
+\bottomrule
+\end{tabularx}
+\caption{Experimental platform and working geometry.}
+\end{table}
+\clearpage
+\section{First manipulation experiments and contact teaching}
+\subsection{First obstacle: detection was not yet reliable positioning}
+Early read-only scans detected the scene but rejected cap estimates with approximately 7-14 mm peak-to-peak variation. Marker estimates were more stable. We retained the 6 mm stability gate rather than treating any visible white cap as a usable grasp target. This separated appearance detection from metric localization.
+
+\subsection{Second obstacle: the commanded tool pose was not the grasp point}
+A Cartesian movement reached its commanded position with approximately 1.16 mm measured error, but the fingers remained above the cap. The movement controller was tracking its target; the target-to-contact relationship needed correction. We adjusted the robot in small Cartesian increments while observing the cap between the fingers.
+
+\subsection{Resolution: physically teach both contacts}
+After finding satisfactory pickup contact, we saved the measured pose relative to the observed scene. We closed the gripper through digital output 1, lifted about 60 mm and transferred toward the destination. Placement also required small downward corrections before teaching the successful contact pose. Teaching saved data without itself moving the robot or actuating the gripper.
+
+\subsection{Placement refinement and persistent recipes}
+The initial placement remained slightly above the support. We descended in small increments until the bottle was appropriately supported, then recorded the place contact. Opening the gripper and retreating completed the sequence. The first recipe was saved as recipe.json; a separate recipe\_horizontal.json was later created for horizontal-plane operation. A taught pose is linked to the scene and tool assumptions, so changing support heights, fingers or calibration requires review and potentially reteaching.
+
+\subsection{Orientation requirement and operational interruptions}
+Wrist 2 was constrained to -90 degrees for grasp and release, with a measured +/-0.5 degree tolerance before gripper actuation. Planned contacts require no more than 0.5 mm TCP error and an approach within 5 degrees of vertically downward. Yaw is free where the task permits. These requirements can make a generally reachable position difficult for the local solver. During development, External Control readiness, robot mode, safety state and controller selection also caused stops. Network/port inspection and driver configuration helped restore communication. A gripper-related hardware issue was resolved physically. These were diagnosed separately from localization rather than bypassing readiness checks.
+
+\subsection{What this stage established}
+Successful upright pick-and-place runs demonstrated the basic physical sequence: approach, descend, grip, lift, transfer, release and retreat. They also showed why controller accuracy alone cannot establish grasp accuracy. The recipes preserve physically demonstrated contacts for later scene-relative operation.
+
+\clearpage
+\section{Perception, geometric reconstruction and visual correction}
+\subsection{Known dimensions and a horizontal reference}
+We introduced a horizontal-table reconstruction mode. The working geometry includes a 26 mm cap, 79 mm ArUco marker, 6 mm marker support and 128 mm bottle height. The marker is fitted as flat and face-up; cap outlines are projected onto a known-height plane and checked against the expected circle. RGB supplies the observations; this is not a validated depth-based reconstruction pipeline.
+
+\subsection{Contact teaching for the revised model}
+A separate horizontal recipe was created. In approach-only experiments the robot stopped above pickup without descending or gripping. We corrected the observed lateral alignment, including a +15 mm Y adjustment in that teaching sequence, then lowered incrementally to a satisfactory grip and taught it. Placement was similarly refined, including a final correction of approximately 2 mm.
+
+\subsection{Stop-observe-correct alignment}
+We added visual correction at the pickup hover: stop, take a synchronized observation, calculate a horizontal correction and repeat if necessary. The limits are three corrections, at most 5 mm each, targeting 2 mm XY alignment. This is bounded feedback at stationary observations, not continuous visual servoing throughout the transfer.
+
+\subsection{Recent failures and targeted corrections}
+Distant cap contours were sometimes discarded before reconstruction. We lowered the proposal-area floor from 250 to 80 pixels while keeping metric size, outline, uniqueness and temporal checks. We also corrected marker-memory handling: a decoded marker with a failed pose fit no longer immediately counts as absent, but it cannot refresh the stored position. Processing backlog was bounded and camera timeout checks now inspect incoming timestamps. Relevant regression batches passed 24-26 tests; physical robustness still needs repeated trials.
+
+\subsection{Why an image can show the bottle while the pipeline rejects it}
+The detector recognizes a white circular or elliptical cap proposal, not a semantic bottle model. Reconstruction requires a sufficiently complete outline, an acceptable viewing direction and agreement with the cap plane. Occlusion, clipping at the frame edge, glare, shoulder/cap merging and insufficient pixel resolution can prevent reliable reconstruction. Enlarging the displayed image does not increase optical field of view or recover missing contour evidence.
+
+\subsection{Evidence retained and remaining perception uncertainty}
+The pipeline checks contour shape, expected metric diameter, circle-fit consensus, competing candidates and temporal spread. Rejection messages were expanded to identify which geometric condition failed. Saved camera evidence exposed a partly clipped bottle in one failed run. We did not remove position checks to force a grasp; additional physical trials at different distances and lighting conditions remain necessary.
+
+\clearpage
+\section{Autonomous observation and separate-view search}
+\subsection{Why the search strategy changed}
+Initially the workflow expected bottle and marker to be visible together. We extended it to recover to an observation pose and search. A proposed three-joint raster used Base +/-90 degrees, Wrist 2 +/-22.5 degrees and Wrist 3 +/-90 degrees. Its fine grid contained 15,059 possible views and was too slow for practical operation.
+
+\subsection{A simpler base-only sweep}
+The revised centre is [90, -120, 40.01, -30, -90, 90] degrees for Base, Shoulder, Elbow, Wrist 1, Wrist 2 and Wrist 3. Only the base rotates during search, over 0-180 degrees; the other joints stay fixed. The coarse search has 13 grid views and 40 visits per reversible cycle. There is no overall search timer, but cancellation, faults and invalid sensing still stop execution.
+
+\subsection{Modelling the route before moving}
+MoveIt recovery and search use a reviewed static collision scene. We modelled a 700 x 700 x 50 mm table, the measured base location and conservative gripper/camera geometry. Gripper dimensions include about 150 mm overall length, 90 mm width, 60 mm depth, 45 mm fingers and a 37 mm opening. Operator scene review and workspace clearance are explicit prerequisites. Unmodelled objects and unsecured cables remain limitations.
+
+\subsection{Remember one target, then find the other}
+Bottle and marker observations are stored in the robot base frame with image timestamps, robot joints and calibration evidence. Confirmation requires 20 distinct consistent samples with no more than 6 mm peak-to-peak spread. Marker memory expires after 120 seconds and bottle memory after 30 seconds. Evidence of movement or expected-view absence can invalidate memory. The bottle is re-observed before pickup; the destination must remain fixed during the task.
+
+\subsection{Synchronization and speed improvements}
+Stale-image errors led to continuous camera and robot feedback processing during planning. We retained timestamp and stationary-observation checks, introduced bounded collision-validation pipelining and reduced unnecessary search stops. Once both targets are observed, the sweep holds for confirmation. The latest recorded detection run confirmed both targets separately and entered pickup planning, demonstrating this handoff.
+
+\subsection{Scope of recovery and scene review}
+A taught joint target defines a desired configuration, but it does not validate every route to that target. Recovery is planned from measured joints against the reviewed scene and can be rejected. The table model is conservative where exact geometry or orientation is uncertain. The operator must clear the selected workspace and secure cables. The system does not detect all dynamic obstacles or guarantee recovery from every arbitrary joint configuration.
+
+\clearpage
+\section{Integration, performance and operator interface}
+\subsection{From terminal commands to NEXUS}
+We built a local web dashboard for live camera viewing, measured joints, search preview, workflow start/stop and connection checks. Copyable diagnostics, downloadable reports, persistent logs and stage timings make failures reproducible. The redesigned NEXUS interface adds an interactive joint-chain view and a JARVIS-style console. JARVIS uses bounded commands, not a general language model; voice depends on browser support and motion requires explicit authorization.
+
+\subsection{Cycle-time work and return behaviour}
+We added careful, balanced and efficient search profiles. The transfer-to-placement stage was moderately increased from 0.08 to 0.095 rad/s joint speed and from 0.010 to 0.0125 m/s linear speed, retaining checked bounds. Return-to-search logic was added after successful kitting using a fresh MoveIt plan; it is skipped after a failed task. Complete cycle-time improvement and return reliability still require physical evaluation.
+
+\subsection{Diagnostics made usable for experiments}
+The first interface made errors difficult to copy. We added a report containing the run identifier, exact failure, stage events, elapsed time, selected profile, controller feedback and sensor ages. Logs are saved and diagnostics can be copied or downloaded. This allowed us to distinguish controller mismatch, missing camera frames, rejected cap geometry and constrained-IK failure without relying only on screenshots.
+
+\subsection{Trial recording and interpretation}
+The trial workflow saves records and CSV summaries, separating controller completion from human-reported physical success. Early records included scene-scan failures before manipulation. A systematic evaluation should count all attempts, classify their failure stage and report the number of physical results actually assessed. No overall success percentage or industrial throughput claim is justified from the current evidence.
+
+\subsection{Verification work}
+Relevant regression batches included 24-26 checks for recent perception/memory changes and 28 checks for the NEXUS command/display work. These tested bounded command parsing, explicit start authorization, geometry and memory behavior. Collision-validation and motion-profile checks were also exercised offline during development. These counts refer to different targeted batches, not a single cumulative certification or proof of physical safety.
+
+\subsection{Browser and interface limitations}
+The robot visualization uses measured joint geometry and display smoothing; visual auto-orbit moves only the displayed camera. It is not the MoveIt collision model. JARVIS accepts a defined vocabulary and cannot execute arbitrary motion or shell instructions. Browser voice support is optional. Rendered browser automation was unavailable in the development sandbox, so interface appearance still benefits from operator review.
+
+\clearpage
+\section{Current results, unresolved issues and next work}
+\subsection{Exploration kept separate from validated functionality}
+A lying-bottle prototype reconstructed an axis from manually selected image endpoints. With a measured 128 mm length, later reconstruction estimated about 130.94 mm. Because the approximately 40 mm body exceeds the 37 mm gripper opening, a cap/neck grasp and table-supported uprighting were considered. No autonomous uprighting trajectory was validated; this branch was postponed.
+
+\subsection{Latest integrated search result}
+A recorded run recovered to the observation pose, swept the base, confirmed the marker, accumulated 20 consistent bottle samples and stopped searching. It saved the marker near [0.0894, 0.2977, 0.0060] m and the cap near [-0.0531, 0.4648, 0.1279] m in base\_link, then entered the live pickup stage. This demonstrates the separate-view handoff for that scene; it is not yet a full-task success for that run.
+
+\subsection{The current blocker}
+The latest integrated run completed search and target confirmation, but the constrained pickup hover failed. A reported candidate missed by 26.15 mm TCP and 16.75 degrees tilt. This is not proof that the bottle is physically unreachable: local joint bounds, posture, hover height and camera coverage must be distinguished. A separate later run exposed the velocity controller remaining active instead of the trajectory controller; that operational mismatch was diagnosed independently.
+
+\subsection{How we will investigate the pickup failure}
+The reported failure concerns an approach configuration under Wrist 2, finger tilt, local joint-change and camera-framing constraints. The solver explored additional hover heights up to 120 mm and yaw seed alternatives within +/-60 degrees. A physically successful grasp configuration should be measured and compared with those bounds. Increasing error tolerance by tens of millimetres would conceal a meaningful mismatch and is not the proposed remedy.
+
+\subsection{Next experiments and evaluation}
+First compare a measured successful grasp configuration with the IK restrictions. Then verify controller transitions, release/retreat and return with the placed bottle present. Run repeated trials across object positions, lighting and starting configurations. Record detection rate, physical pick/place success, localization consistency and per-stage cycle times. Trial and CSV logging already exist, but a comprehensive statistical evaluation is unfinished.
+
+\subsection{Practical scope}
+Successful upright manipulation and separate-view search have been demonstrated in recorded runs. Search/recovery is collision checked against a static model; the existing velocity-based kitting transfer has no full MoveIt collision avoidance or dedicated grasp-success sensor. Software Stop is cancellation, not an emergency stop. Arbitrary-pose recovery and industrial reliability have not been established.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}lX@{}}\toprule
+\textbf{Capability} & \textbf{Evidence / present status}\\\midrule
+Upright pick and place & Successful supervised physical runs\\
+Separate-view search & Both targets confirmed; pickup handoff demonstrated\\
+Constrained pickup across workspace & Unresolved for the latest reported target\\
+Return-to-search & Implemented; broader physical evaluation pending\\
+Lying-bottle uprighting & Read-only exploration; postponed\\
+Multi-item / industrial reliability & Planned / not established\\
+\bottomrule
+\end{tabularx}
+\caption{Status of the principal capabilities.}
+\end{table}
+\clearpage
+\appendix
+\section{Experimental configuration and evaluation notes}
+\subsection{Working parameters and saved artifacts}
+The current search centre is Base 90 degrees, Shoulder -120 degrees, Elbow 40.01 degrees, Wrist 1 -30 degrees, Wrist 2 -90 degrees and Wrist 3 90 degrees. The base-only search covers 0-180 degrees. Recipes and search evidence are stored under tp\_data/vision; dashboard logs are stored under tp\_data/dashboard. The recipe\_horizontal.json file records the horizontal-mode contacts.
+
+\subsection{Readiness and controller sequence}
+The system requires live camera and joint streams, a running External Control program and acceptable robot/safety states. MoveIt search expects the selected trajectory controller, whereas Cartesian kitting uses the velocity controller. A later run stopped because forward\_velocity\_controller was active while scaled\_joint\_trajectory\_controller was inactive. Restoring the correct controller was treated as an operational correction, not a perception change.
+
+\subsection{Gripper operation and supervision}
+The pendant program maps standard digital output 1 to gripper action: state 1 requests grip and state 0 requests release. Service success confirms the request, not physical grasp success. The workflow starts with an empty gripper and a cleared route. Software Stop requests cancellation; the pendant remains the emergency-stop mechanism.
+
+\subsection{Evaluation protocol for the next session}
+Record the bottle/marker layout and starting joints, run the fixed workflow, retain the diagnostic report and assess the physical outcome. Repeat across positions and distances without silently excluding failed trials. Report detection and task success separately, provide stage-time distributions, and document conditions such as lighting, clipping, support heights and any manual intervention.
+
+\subsection{Evidence and reporting boundaries}
+This report summarizes development messages, saved recipes, trial output and diagnostic logs available through 30 November 2026. There was no independently verified cumulative success-rate dataset. Camera age in a dashboard report is a later snapshot and does not by itself disprove a prior stream interruption. Software tests, physical demonstrations and planned features are deliberately reported as separate evidence classes.
+
+\subsection*{Final assessment}
+The project has moved from isolated scans and manually corrected contacts to a supervised search-and-kitting system with persistent evidence and a usable operator interface. The priority is now to resolve constrained pickup planning and establish repeatability through complete physical trials, before broadening object types or claiming industrial performance.
+\end{document}

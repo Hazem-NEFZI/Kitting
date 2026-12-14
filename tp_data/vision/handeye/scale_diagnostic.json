@@ -1,0 +1,164 @@
+{
+  "False": {
+    "estimated_marker_side_mm": 100.0,
+    "residuals": [
+      {
+        "pose": "pose_01",
+        "translation_mm": 4.646405696634638,
+        "rotation_deg": 5.104136975133912
+      },
+      {
+        "pose": "pose_02",
+        "translation_mm": 13.486143099111468,
+        "rotation_deg": 0.9243661150227207
+      },
+      {
+        "pose": "pose_03_retry",
+        "translation_mm": 14.500348910041936,
+        "rotation_deg": 2.929477023223089
+      },
+      {
+        "pose": "pose_04",
+        "translation_mm": 21.297135300394732,
+        "rotation_deg": 6.168596170532982
+      },
+      {
+        "pose": "pose_05",
+        "translation_mm": 10.371087088287702,
+        "rotation_deg": 1.9241431249286818
+      },
+      {
+        "pose": "pose_06",
+        "translation_mm": 8.469263057871741,
+        "rotation_deg": 3.2857398213270077
+      },
+      {
+        "pose": "pose_07_retry",
+        "translation_mm": 8.288605734353409,
+        "rotation_deg": 4.409036865085089
+      },
+      {
+        "pose": "pose_08",
+        "translation_mm": 7.0649775493264455,
+        "rotation_deg": 4.402035817271198
+      },
+      {
+        "pose": "pose_09",
+        "translation_mm": 15.808778606704141,
+        "rotation_deg": 3.3371104234943854
+      },
+      {
+        "pose": "pose_10",
+        "translation_mm": 6.4564955579552255,
+        "rotation_deg": 3.3029895330795678
+      },
+      {
+        "pose": "pose_11",
+        "translation_mm": 10.342994229173742,
+        "rotation_deg": 1.990963928404052
+      },
+      {
+        "pose": "pose_12",
+        "translation_mm": 20.76692039650094,
+        "rotation_deg": 2.4083372606835627
+      },
+      {
+        "pose": "pose_13",
+        "translation_mm": 17.38043760783206,
+        "rotation_deg": 1.5832076262708186
+      },
+      {
+        "pose": "pose_14",
+        "translation_mm": 3.673774398907776,
+        "rotation_deg": 0.7747083687352413
+      },
+      {
+        "pose": "pose_15",
+        "translation_mm": 64.69635609461805,
+        "rotation_deg": 11.160768884292855
+      }
+    ],
+    "diagnostic_only": true
+  },
+  "True": {
+    "estimated_marker_side_mm": 78.7921353575885,
+    "residuals": [
+      {
+        "pose": "pose_01",
+        "translation_mm": 0.8031308967730232,
+        "rotation_deg": 4.738020932259779
+      },
+      {
+        "pose": "pose_02",
+        "translation_mm": 2.275541099812264,
+        "rotation_deg": 1.2165611405408125
+      },
+      {
+        "pose": "pose_03_retry",
+        "translation_mm": 1.5977893586831275,
+        "rotation_deg": 3.93687093563449
+      },
+      {
+        "pose": "pose_04",
+        "translation_mm": 1.8548636720955025,
+        "rotation_deg": 6.418112954757284
+      },
+      {
+        "pose": "pose_05",
+        "translation_mm": 1.670476887077821,
+        "rotation_deg": 2.380243751283126
+      },
+      {
+        "pose": "pose_06",
+        "translation_mm": 2.709504533156231,
+        "rotation_deg": 2.6608949740979106
+      },
+      {
+        "pose": "pose_07_retry",
+        "translation_mm": 0.9999921449558968,
+        "rotation_deg": 3.4448724996610727
+      },
+      {
+        "pose": "pose_08",
+        "translation_mm": 2.323758670500965,
+        "rotation_deg": 3.974941066372345
+      },
+      {
+        "pose": "pose_09",
+        "translation_mm": 2.3113820613323304,
+        "rotation_deg": 3.0111466906174207
+      },
+      {
+        "pose": "pose_10",
+        "translation_mm": 1.3399762833984197,
+        "rotation_deg": 3.002167954057757
+      },
+      {
+        "pose": "pose_11",
+        "translation_mm": 1.0250311872975122,
+        "rotation_deg": 1.7506730299500532
+      },
+      {
+        "pose": "pose_12",
+        "translation_mm": 0.9851347567415988,
+        "rotation_deg": 2.2860988906342667
+      },
+      {
+        "pose": "pose_13",
+        "translation_mm": 1.847480254078001,
+        "rotation_deg": 1.6387934680856142
+      },
+      {
+        "pose": "pose_14",
+        "translation_mm": 0.8348149807954371,
+        "rotation_deg": 0.9230405636885252
+      },
+      {
+        "pose": "pose_15",
+        "translation_mm": 3.1265668471338577,
+        "rotation_deg": 10.99090058666777
+      }
+    ],
+    "diagnostic_only": true
+  }
+}

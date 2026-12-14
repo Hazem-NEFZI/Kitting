@@ -1,0 +1,72 @@
+{
+  "robot_motion": false,
+  "handeye_refitted": false,
+  "board_refitted_for_consistency_only": true,
+  "candidate": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/handeye/calibration_20261020T142658/candidate.json",
+  "pose_count": 2,
+  "measured_tool_translation_difference_mm": 80.8573075373783,
+  "measured_tool_rotation_difference_deg": 19.538427773643548,
+  "joint_board_fit_rms_px": [
+    1.3752946103277903,
+    1.2250150666284974
+  ],
+  "single_pose_cross_predictions": [
+    {
+      "fit_pose": 1,
+      "held_out_pose": 2,
+      "held_out_rms_px": 2.53861422653658
+    },
+    {
+      "fit_pose": 2,
+      "held_out_pose": 1,
+      "held_out_rms_px": 2.3153719180760026
+    }
+  ],
+  "branch_pairs": [
+    {
+      "branches": [
+        0,
+        0
+      ],
+      "position_difference_mm": 8.589214971945209,
+      "orientation_difference_deg": 5.90041894600096
+    },
+    {
+      "branches": [
+        0,
+        1
+      ],
+      "position_difference_mm": 8.380402708409829,
+      "orientation_difference_deg": 24.00916458895512
+    },
+    {
+      "branches": [
+        1,
+        0
+      ],
+      "position_difference_mm": 9.083505070674597,
+      "orientation_difference_deg": 34.68207883818643
+    },
+    {
+      "branches": [
+        1,
+        1
+      ],
+      "position_difference_mm": 8.657374220636951,
+      "orientation_difference_deg": 18.756313354578793
+    }
+  ],
+  "observations": [
+    {
+      "name": "check_20261106_pose01",
+      "detected_samples": 21,
+      "max_joint_delta_ms": 0.958059
+    },
+    {
+      "name": "check_20261106_pose02",
+      "detected_samples": 21,
+      "max_joint_delta_ms": 0.961499
+    }
+  ],
+  "limitation": "Two nearby poses cannot validate full hand-eye accuracy or uniquely identify mounting changes; board pose alone is fitted and X is frozen. Cross-predictions from one planar view remain ambiguous."
+}

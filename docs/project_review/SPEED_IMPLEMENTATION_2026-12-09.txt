@@ -1,0 +1,138 @@
+UR3e search and lying-bottle teaching: performance implementation
+2026-12-09
+
+Implemented
+-----------
+1. Geometric collision sampling: maximum joint travel per sampling interval
+   0.005 rad, including quintic overshoot. Slow execution no longer creates
+   thousands of redundant time-based collision queries.
+2. Conservative continuous enclosures for interpolated position, velocity and
+   acceleration, independent of collision sample density. Search joint bounds
+   use continuous position enclosures too.
+3. Bounds use exact rational conversion to Bernstein coefficients, followed by
+   outward-rounded interval subdivision. They do not classify approximate
+   polynomial roots. Work/depth limits return wider conservative enclosures.
+   Position comparisons allow 1e-9 rad for numerical roundoff; existing dynamics
+   comparison tolerance remains 1e-6. Invalid/nonfinite interpolation rejects.
+4. Bounded LRU cache for pure segment geometry/bounds only. This cache depends
+   on all segment positions, derivatives and duration. It does NOT cache or
+   authorize collision-service results.
+5. Shared collision-query pipeline, at most eight requests outstanding, for
+   Cartesian teaching and search. Every result must pass. Failures/interruption
+   cancel remaining local futures and prevent dispatch. The persistent service
+   client is destroyed with its Robot node.
+6. Measured non-arm joints are retained explicitly in collision requests rather
+   than silently discarded when arm sample positions are installed.
+7. Phase diagnostics for model discovery, measurement/stationary checks,
+   readiness/calibration, planner and other RPCs, scene snapshot/hash, dynamics,
+   collision sampling/querying, display and execution. Search events include
+   plan/execution timings and time spent between transitions. Nested phase times
+   overlap: use operation wall time, not the sum of all phase times.
+8. NEXUS Copy diagnostics includes recent timing reports. Malformed, absent or
+   oversized diagnostic files do not prevent dashboard reporting.
+
+Intentionally retained
+----------------------
+Both complete collision passes remain. The live MoveIt service cannot prove an
+immutable scene revision across its sequence of per-state calls. Reusing an
+earlier collision result based only on equal hashes could miss transient changes
+or inherited state. No collision-validation reuse switch has been added.
+
+Live model rediscovery, scene checks, stationary/start checks, readiness checks,
+motion locks, operator confirmations and consumed-before-dispatch execution are
+retained. Speed caps, search raster, gripper behavior, saved teaching points and
+task geometry have not been changed. RViz and safety-related waits remain.
+
+Discrete collision sampling is not a continuous collision-clearance proof. The
+new grid has fewer samples than the old time-based grid on slow trajectories.
+The 0.005-rad criterion is a per-joint geometric bound, not a universal Cartesian
+clearance bound. Collision-scene completeness and supervised hardware testing
+are still necessary.
+
+Verification evidence
+---------------------
+Saved plans, read without changing them:
+- tp_data/plan.json: 1,278 old samples -> 117 geometric samples per pass.
+- tp_data/search_moveit/plan.json: 1,919 -> 462 samples per pass.
+
+New regressions cover the endpoint/midpoint position-overshoot counterexample,
+continuous search bounds, derivative peaks between old time samples, degenerate
+polynomials, random quintics, uniform time dilation, finite budgets, malformed
+derivatives, non-arm request state, timing failures and NEXUS diagnostics.
+Execution tests assert both collision passes remain and that a rejected second
+pass cannot create an execution action client.
+
+The existing duration-dependent budget test was replaced with a geometric
+budget test: long duration alone should no longer exhaust the budget.
+
+Offline MoveIt integration passed in ROS_DOMAIN_ID=98, ROS_LOCALHOST_ONLY=1:
+- 13 sampled search-grid states valid.
+- Deliberate table collision rejected.
+- Recovery path validated: 340 samples, approximately 0.22 seconds querying.
+- Constrained sweep validated: 75 samples, approximately 0.05 seconds querying.
+- No robot driver started; no arm/gripper motion requests sent.
+Final integration artifact: /tmp/ur-kitting-scene-offline-deuf_jsr/report.json
+
+Both changed packages were built with colcon --symlink-install. The complete
+Cartesian, velocity and vision suites passed: 496 tests. A final focused run
+covering the changed planner, dashboard, search and pipeline passed 107 tests.
+The only warning was an existing upstream xacro deprecation. Hardware cycle-time gains
+have not been measured; offline query times are not a production-cycle promise.
+
+Where to find tomorrow's timings
+-------------------------------
+tp_data/lying_teach_moveit/plan_timing.json
+tp_data/lying_teach_moveit/execute_timing.json
+tp_data/search_moveit/plan_timing.json
+tp_data/search_moveit/execute_timing.json
+tp_data/vision/search/execution_*.json (timings on recovery/sweep events)
+NEXUS -> Copy diagnostics -> motion_timings
+
+Timing sidecars are outside plan.json so they cannot invalidate its digest.
+They describe the latest operation and can predate the current mission; the
+dashboard includes their file-update timestamps. completed means the function
+returned without an exception, not independent confirmation of physical success.
+
+Tomorrow: restart NEXUS after normal driver/camera/MoveIt startup
+---------------------------------------------------------------
+In the terminal running the old NEXUS process, use Ctrl+C only when no workflow
+is active. Then start the updated website:
+
+cd ~/ros2_tp_ws
+source /opt/ros/humble/setup.bash
+source ~/ros2_tp_ws/install/setup.bash
+export ROS_DOMAIN_ID=30 ROS_LOCALHOST_ONLY=0 PYTHONNOUSERSITE=1
+ros2 run ur_vision_tp kitting-web
+
+Open http://127.0.0.1:8080 and refresh with Ctrl+Shift+R.
+
+Continue teaching through NEXUS. Reobserve the bottle and destination after any
+physical scene changes. Saved points are retained, but they are not evidence
+that yesterday's object locations are still correct. Confirm empty fingers only
+when they are visibly empty and the bottle is supported. If closing succeeded
+but lifting is blocked by the carried-bottle envelope, use the existing supported
+bottle calibration only while the bottle is still resting at its taught grasp.
+Do not open a suspended bottle to resolve a model or planning error.
+
+Expected stop conditions
+------------------------
+- Scene/model/review changed: inspect and replan through the existing review
+  flow. This update does not approve scene geometry automatically.
+- No accepted IK or incomplete Cartesian path: change the target/approach;
+  partial paths remain rejected.
+- Interpolated limit/path bound exceeded: a between-waypoint excursion is now
+  detected continuously. Replan; do not disable bounds.
+- Validation sample budget exceeded: shorten the motion; duration alone is no
+  longer a cause.
+- Collision service unavailable/timed out: verify MoveIt is running and copy
+  NEXUS diagnostics. Failed validation cannot authorize execution.
+- Empty-finger/gripper confirmation missing: make the appropriate visual
+  confirmation in NEXUS. Confirmation is not inferred automatically.
+- Plan expired/start changed: obtain a fresh plan from the measured stationary
+  state. Never automatically retry a consumed execution.
+
+Remaining work
+--------------
+Supervised hardware verification of the full lying-bottle teaching sequence and
+real end-to-end timings. Collision-result reuse requires an immutable validation
+scene or a reliable revision mechanism before it can be considered for enabling.

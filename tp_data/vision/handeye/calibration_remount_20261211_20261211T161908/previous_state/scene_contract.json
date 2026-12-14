@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "environment_verified": true,
+  "measurement_notes": "Operator explicitly confirmed the generated table/tool/camera model matches the physical setup, including tabletop frame and secured cables, and confirmed the complete recovery/search swept volume is cleared.",
+  "table_object_ids": [
+    "table_search_envelope"
+  ],
+  "fixture_object_ids": [],
+  "tool_attachment_ids": [
+    "tool_search_assembly"
+  ],
+  "world_geometry_sha256": {
+    "table_search_envelope": "9196965eab5e240a7c20b6bfef5cb95d34a13c469e69a6d5ab87b3b214af40e4"
+  },
+  "attached_geometry_sha256": {
+    "tool_search_assembly": "873f102dc2cb3b2919c969952ad08403b140e699b2a0ca9dfe918e16b1016dd6"
+  },
+  "instruction": "Inspect measured table/fixture and complete mounted gripper/camera collision geometry in MoveIt. Only then set environment_verified true and document verification in measurement_notes.",
+  "generated_model_sha256": "be389246612199d4ee6d0f3cd33ed075d47005a019e31b461f7cef5c4e90ac42",
+  "generated_model_path": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/search/generated_scene.json",
+  "input_files_sha256": {
+    "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/search/workspace_measurements_20261126.json": "3a96024bfff7b4bb1c76212cba3d8f1567870c70a9639da033b50e0f471a8b8c",
+    "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/handeye/calibration_20261020T142658/candidate.json": "e44abda926bb90e7fb4f998b007b7a0942c43edbf98a5288b54bdd6593fa048c",
+    "/home/hazem-nefzi/ros2_tp_ws/src/ur_vision_tp/config/grasp_tcp.json": "59bba63af532aa10158247d50614d468edb52c3d4200faddf6b8193c83b842f6",
+    "/home/hazem-nefzi/ros2_tp_ws/src/ur_vision_tp/config/d435_collision_reference.json": "ed452a63d6d3c5d8d802cf6786d0fd2eb8779a1a6ed1be540bd2a882eb35310c",
+    "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/search/generated_scene.json": "da9345da42e2135c04afcc1d094c7a6ad8cba992ea516b48982a167884ee67a8"
+  },
+  "workspace_policy": "cleared_table_and_recovery_swept_volume_only",
+  "workspace_cleared": true,
+  "generation_assumptions": [
+    "Robot is mounted directly on the tabletop; tabletop Z in base_link must match the mount reference.",
+    "Reported gripper height starts at the flange/adapter reference and includes fingers; proxy begins at tool0 Z=0.",
+    "Finger outer footprint fits inside the reported body footprint, including at the 37 mm opening.",
+    "D435 nominal manufacturer optical-to-body transform approximates this unit; hand-eye calibration is unchanged.",
+    "Mount bridge and connector reserves cover local hardware only after visual review.",
+    "Loose cables must be secured outside all swept volumes; no deformable cable or dynamic obstacle model."
+  ],
+  "generation_margins_m": {
+    "gripper_and_table": 0.01,
+    "local_camera_connectors": 0.025
+  }
+}

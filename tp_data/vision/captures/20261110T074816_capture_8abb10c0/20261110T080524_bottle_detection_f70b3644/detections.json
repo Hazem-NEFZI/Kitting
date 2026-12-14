@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "robot_motion": false,
+  "depth_used": false,
+  "method": "OpenCV white-region segmentation + circular/elliptic geometry",
+  "source_capture": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/captures/20261110T074816_capture_8abb10c0",
+  "image_sha256": "5d4204977120a534811e9115a543d0e0d9118fcd4cdb36ea2df7ed1e371f1142",
+  "calibration": {
+    "width": 640,
+    "height": 480,
+    "frame_id": "camera_color_optical_frame",
+    "distortion_model": "plumb_bob",
+    "k": [
+      603.71875,
+      0.0,
+      329.0629577636719,
+      0.0,
+      603.6610107421875,
+      243.52255249023438,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "d": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "candidates": [],
+  "pose_available": false,
+  "grasp_authorized": false,
+  "limitation": "A white circular cap is not unique bottle identification. No 6D pose, metric location, yaw or grasp inferred; rotational symmetry and dimensions require separate treatment."
+}

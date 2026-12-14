@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "robot_motion": false,
+  "depth_used": false,
+  "dependencies": {
+    "numpy": "1.26.4",
+    "cv2": "4.5.4",
+    "rclpy": "available",
+    "cv_bridge": "available"
+  },
+  "realsense2_camera": "/opt/ros/humble/share/realsense2_camera",
+  "aruco_available": true,
+  "aruco_api": "legacy",
+  "live_camera_verified": false
+}

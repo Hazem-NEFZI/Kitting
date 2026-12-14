@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "dictionary": "DICT_4X4_50",
+  "marker_id": 0,
+  "black_square_side_m": 0.079,
+  "size_confirmation": "User remeasured and confirmed 79 mm outer black-square side, excluding white margin and frame; supersedes initial 100 mm assumption.",
+  "confirmed_date": "2026-10-20",
+  "reference_capture": "20261020T125411_capture_efdf4e37",
+  "purpose": "RGB marker measurements and planned eye-in-hand calibration",
+  "robot_camera_extrinsics": null
+}

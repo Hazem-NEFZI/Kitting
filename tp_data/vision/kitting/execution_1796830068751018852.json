@@ -1,0 +1,28 @@
+{
+  "outcome": "stopped",
+  "events": [
+    {
+      "action": "release",
+      "time": 1796830030.7755811,
+      "verified": false
+    },
+    {
+      "action": "initial_vertical_clearance",
+      "measured_tool_m": [
+        -0.06601240148458068,
+        0.11194778634017978,
+        0.5148312468816489
+      ],
+      "time": 1796830034.0759418
+    },
+    {
+      "action": "above_pick",
+      "measured_tool_m": [
+        -0.04361678200548314,
+        0.2804182017458548,
+        0.3881951681662749
+      ],
+      "time": 1796830058.3511312
+    }
+  ]
+}

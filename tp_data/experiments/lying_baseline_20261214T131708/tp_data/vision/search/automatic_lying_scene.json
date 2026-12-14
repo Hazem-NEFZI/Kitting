@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "workflow": "lying_bottle_to_upright_geometry_v1",
+  "robot_motion": false,
+  "grasp_authorized": false,
+  "frame": "base_link",
+  "detection": "automatic_known_bottle_silhouette",
+  "cap_face_centre_base_m": [
+    0.230315244662044,
+    0.231625594009437,
+    0.024835030525562685
+  ],
+  "bottom_face_centre_base_m": [
+    0.22949732339270235,
+    0.3622150524963489,
+    0.024835030525562685
+  ],
+  "axis_midpoint_base_m": [
+    0.22990628402737318,
+    0.29692032325289297,
+    0.024835030525562685
+  ],
+  "bottom_to_cap_axis_base": [
+    0.006263179556690454,
+    -0.9999803860985679,
+    0.0
+  ],
+  "reconstructed_length_mm": 130.59201990591814,
+  "measured_body_diameter_mm": 40.0,
+  "measured_length_mm": 128.0,
+  "marker_support_mm": 6.0,
+  "upright_object_rotation_axis_base": [
+    -0.9999803860985679,
+    -0.006263179556690454,
+    0.0
+  ],
+  "upright_object_rotation_angle_deg": 90.0,
+  "final_object_axis_base": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "limitations": [
+    "Assumes level cylindrical body on unchanged horizontal table.",
+    "Manual endpoint selection; no automatic lying-bottle detector.",
+    "Roll around bottle axis is unobserved; this is not a full 6D pose.",
+    "Object rotation is not a wrist command or collision-checked path.",
+    "No grasp point, gripper clearance, IK or upright placement validated."
+  ],
+  "body_width_check": {
+    "observed_px": 44.92004851871188,
+    "expected_px": 39.63695884264763
+  },
+  "evidence": {
+    "joints": {
+      "shoulder_pan_joint": 0.7852598428726196,
+      "shoulder_lift_joint": -2.093921800652975,
+      "elbow_joint": 0.6983869711505335,
+      "wrist_1_joint": -0.5231438440135499,
+      "wrist_2_joint": -1.5706914106952112,
+      "wrist_3_joint": 1.5705844163894653
+    },
+    "T_base_tool0": [
+      [
+        -0.6923205896020334,
+        -0.6740362411700824,
+        0.2576186072518824,
+        -0.06585565373500998
+      ],
+      [
+        -0.6368343366027481,
+        0.738616601034209,
+        0.22110527899715576,
+        0.11209042196048082
+      ],
+      [
+        -0.33931435120965725,
+        -0.01098463772634341,
+        -0.9406089032096123,
+        0.5147312779452057
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "T_base_camera": [
+      [
+        0.6645987475116216,
+        -0.6985541724559114,
+        0.26519911943749125,
+        -0.036238288000556736
+      ],
+      [
+        -0.7471909327569122,
+        -0.6231132132301691,
+        0.23116148793393262,
+        0.18388518390060415
+      ],
+      [
+        0.003770253551141052,
+        -0.35178401277262505,
+        -0.9360736047692773,
+        0.5095618809139494
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "posture": "lying",
+    "image_stamp_ns": 1797243314266340820,
+    "calibration": {
+      "width": 640,
+      "height": 480,
+      "frame_id": "camera_color_optical_frame",
+      "distortion_model": "plumb_bob",
+      "k": [
+        603.71875,
+        0.0,
+        329.0629577636719,
+        0.0,
+        603.6610107421875,
+        243.52255249023438,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "d": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "candidate_sha256": "13979a5c5bb9375718459c9659d2b142f79785d8ba500508ad431216842006d9",
+    "marker_base_m": [
+      -0.031052879624098917,
+      0.2953315494809997,
+      0.010835030525562658
+    ],
+    "marker_reprojection_rms_px": 0.7164704284197325,
+    "diagnostic_marker_fit": false
+  },
+  "selected_endpoints_px": [
+    [
+      486.51618175657256,
+      192.30602251084838
+    ],
+    [
+      373.40854151668725,
+      108.75768124462898
+    ]
+  ],
+  "automatic_stability": {
+    "distinct_frames": 20,
+    "max_bottom_spread_mm": 1.833000984131361
+  }
+}

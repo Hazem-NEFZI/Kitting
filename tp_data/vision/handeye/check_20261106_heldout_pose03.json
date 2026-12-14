@@ -1,0 +1,48 @@
+{
+  "robot_motion": false,
+  "handeye_refitted": false,
+  "marker_pose_fit_bags": [
+    "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/handeye/check_20261106_pose01",
+    "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/handeye/check_20261106_pose02"
+  ],
+  "held_out_bag": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/handeye/check_20261106_pose03",
+  "held_out_used_in_fit": false,
+  "T_base_marker_from_first_two": [
+    [
+      -0.9898183059717891,
+      0.04093432149921931,
+      -0.13632352139867976,
+      0.26472223285418756
+    ],
+    [
+      -0.023751064705651866,
+      -0.9918260780545378,
+      -0.12536713212122955,
+      0.17743451202231883
+    ],
+    [
+      -0.14034104206712195,
+      -0.12085285356313454,
+      0.9826998421171961,
+      0.006838303585267024
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "first_two_rms_px": [
+    1.3752946103277903,
+    1.2250150666284974
+  ],
+  "held_out_rms_px": 1.2246741855743584,
+  "screen_threshold_px": 5.0,
+  "pixel_screen_passed": true,
+  "detected_samples": 21,
+  "sampled_frames": 21,
+  "max_joint_delta_ms": 0.957356,
+  "max_joint_peak_to_peak_rad": 0.00021627545356750488,
+  "limitation": "Pixel consistency screen on three poses, not independent millimetre accuracy or full workspace validation."
+}

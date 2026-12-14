@@ -1,0 +1,183 @@
+{
+  "outcome": "targets_remembered",
+  "failure": null,
+  "events": [
+    {
+      "phase": "recovery",
+      "time_unix_s": 1796735888.3153925,
+      "joints": {
+        "shoulder_pan_joint": 1.5708688497543335,
+        "shoulder_lift_joint": -2.0945755443968714,
+        "elbow_joint": 0.6978805700885218,
+        "wrist_1_joint": -0.5233841699412842,
+        "wrist_2_joint": -1.5713117758380335,
+        "wrist_3_joint": 1.5705227851867676
+      }
+    },
+    {
+      "phase": "sweep",
+      "view_index": 1,
+      "time_unix_s": 1796735897.271428,
+      "joints": {
+        "shoulder_pan_joint": 1.3092527389526367,
+        "shoulder_lift_joint": -2.0946623287596644,
+        "elbow_joint": 0.6982052961932581,
+        "wrist_1_joint": -0.5239005845836182,
+        "wrist_2_joint": -1.5706747213946741,
+        "wrist_3_joint": 1.5713121891021729
+      }
+    },
+    {
+      "phase": "sweep",
+      "view_index": 2,
+      "time_unix_s": 1796735908.4719956,
+      "joints": {
+        "shoulder_pan_joint": 1.0476799011230469,
+        "shoulder_lift_joint": -2.0944515667357386,
+        "elbow_joint": 0.6983984152423304,
+        "wrist_1_joint": -0.523402289753296,
+        "wrist_2_joint": -1.5707481543170374,
+        "wrist_3_joint": 1.5710580348968506
+      }
+    },
+    {
+      "phase": "sweep",
+      "view_index": 3,
+      "time_unix_s": 1796735920.0722432,
+      "joints": {
+        "shoulder_pan_joint": 0.7856922745704651,
+        "shoulder_lift_joint": -2.0940214596190394,
+        "elbow_joint": 0.6984651724444788,
+        "wrist_1_joint": -0.5236529868892212,
+        "wrist_2_joint": -1.5704634825335901,
+        "wrist_3_joint": 1.57100248336792
+      }
+    },
+    {
+      "phase": "sweep",
+      "view_index": 4,
+      "time_unix_s": 1796735949.9451134,
+      "joints": {
+        "shoulder_pan_joint": 0.5240718126296997,
+        "shoulder_lift_joint": -2.0944673023619593,
+        "elbow_joint": 0.6981762091266077,
+        "wrist_1_joint": -0.5240571063807984,
+        "wrist_2_joint": -1.5710075537311,
+        "wrist_3_joint": 1.571221113204956
+      }
+    }
+  ],
+  "detection_progress": {
+    "confirmation": "READY",
+    "confirmed_roles": [
+      "marker",
+      "bottle"
+    ],
+    "sample_counts": {
+      "marker": 20,
+      "bottle": 20
+    },
+    "marker_seen": false,
+    "bottle_seen": true,
+    "rejection_counts": {
+      "Marker 0 not decoded; visible IDs: []": 72,
+      "No unambiguous upright/lying bottle candidate": 14,
+      "Marker 0 not decoded; visible IDs: [37]": 1,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 1.91', 'Horizontal marker reprojection error exceeds 1.5 px: 1.91']": 23,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 1.93', 'Horizontal marker reprojection error exceeds 1.5 px: 1.93']": 9,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 1.55', 'Horizontal marker reprojection error exceeds 1.5 px: 1.55']": 3,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 1.92', 'Horizontal marker reprojection error exceeds 1.5 px: 1.92']": 9,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 1.90', 'Horizontal marker reprojection error exceeds 1.5 px: 1.90']": 2,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 1.94', 'Horizontal marker reprojection error exceeds 1.5 px: 1.94']": 2,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 1.53', 'Horizontal marker reprojection error exceeds 1.5 px: 1.53']": 1,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 1.54', 'Horizontal marker reprojection error exceeds 1.5 px: 1.54']": 1,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.44', 'Horizontal marker reprojection error exceeds 1.5 px: 2.44']": 2,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.42', 'Horizontal marker reprojection error exceeds 1.5 px: 2.42']": 2,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.38', 'Horizontal marker reprojection error exceeds 1.5 px: 2.38']": 3,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.62', 'Horizontal marker reprojection error exceeds 1.5 px: 2.62']": 4,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.39', 'Horizontal marker reprojection error exceeds 1.5 px: 2.39']": 1,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.43', 'Horizontal marker reprojection error exceeds 1.5 px: 2.43']": 4,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.47', 'Horizontal marker reprojection error exceeds 1.5 px: 2.47']": 2,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.41', 'Horizontal marker reprojection error exceeds 1.5 px: 2.41']": 1,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.40', 'Horizontal marker reprojection error exceeds 1.5 px: 2.40']": 1,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.61', 'Horizontal marker reprojection error exceeds 1.5 px: 2.61']": 1,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.65', 'Horizontal marker reprojection error exceeds 1.5 px: 2.65']": 1,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.46', 'Horizontal marker reprojection error exceeds 1.5 px: 2.46']": 1,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.36', 'Horizontal marker reprojection error exceeds 1.5 px: 2.36']": 1,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.63', 'Horizontal marker reprojection error exceeds 1.5 px: 2.63']": 1,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.45', 'Horizontal marker reprojection error exceeds 1.5 px: 2.45']": 1
+    }
+  },
+  "total_visits": 5,
+  "dropped_oldest_events": 0,
+  "gripper_io_sent": false,
+  "search_only": true,
+  "scene_validation": {
+    "scene_hash": "24cb16f68cc8d83a3ea1c316d2f831de7035326e3e10bb4bfe5be1e611c47ebe",
+    "scene_contract_schema": 1,
+    "table_object_ids": [
+      "table_search_envelope"
+    ],
+    "tool_attachment_ids": [
+      "tool_search_assembly"
+    ],
+    "scene_contract_sha256": "69e93d41c40d99631d81983a3fbf35699effa3a8de84ba239f00610bda6ffc8b"
+  },
+  "raster": {
+    "schema": 1,
+    "kind": "base_only_search_v1",
+    "centre_joints_rad": {
+      "shoulder_pan_joint": 1.5707963267948966,
+      "shoulder_lift_joint": -2.0943951023931953,
+      "elbow_joint": 0.6983062337229312,
+      "wrist_1_joint": -0.5235987755982988,
+      "wrist_2_joint": -1.5707963267948966,
+      "wrist_3_joint": 1.5707963267948966
+    },
+    "axes_rad": {
+      "shoulder_pan_joint": [
+        0.0,
+        0.26179938779914935,
+        0.5235987755982989,
+        0.7853981633974483,
+        1.0471975511965979,
+        1.3089969389957472,
+        1.5707963267948966,
+        1.832595714594046,
+        2.0943951023931953,
+        2.356194490192345,
+        2.617993877991494,
+        2.879793265790644,
+        3.141592653589793
+      ],
+      "wrist_2_joint": [
+        -1.5707963267948966
+      ],
+      "wrist_3_joint": [
+        1.5707963267948966
+      ]
+    },
+    "order_slow_to_fast": [
+      "shoulder_pan_joint",
+      "wrist_2_joint",
+      "wrist_3_joint"
+    ],
+    "half_ranges_deg": {
+      "shoulder_pan_joint": 90.0,
+      "wrist_2_joint": 0.0,
+      "wrist_3_joint": 0.0
+    },
+    "step_deg": 15.0,
+    "target_count": 13,
+    "robot_motion": false,
+    "validated_motion_path": false,
+    "limitations": [
+      "This compact specification is not a trajectory or an executable plan.",
+      "Recovery, centre-to-first-view and every transition require collision-checked planning.",
+      "Wrist3 revolution count is preserved without angle wrapping.",
+      "Observed objects can end the search early; complete raster coverage is not guaranteed."
+    ]
+  },
+  "configured_scene_collision_checks": true,
+  "execution_backend": "moveit"
+}

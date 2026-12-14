@@ -1,0 +1,356 @@
+{
+  "schema": 1,
+  "robot_motion": false,
+  "approved_for_robot_motion": false,
+  "status": "offline_candidate_requires_independent_validation",
+  "marker_side_m": 0.079,
+  "convention": "T_base_marker = T_base_tool0 @ T_tool0_camera @ T_camera_marker",
+  "parent_frame": "tool0",
+  "child_frame": "camera_color_optical_frame",
+  "T_tool0_camera": [
+    [
+      0.011616730559514232,
+      0.9999324527367077,
+      -0.0003762114555278997,
+      -0.06373218787874659
+    ],
+    [
+      -0.9999263506014586,
+      0.011615336012114674,
+      -0.0035181447063022332,
+      0.03517458489242183
+    ],
+    [
+      -0.0035135372427878933,
+      0.0004170530869029702,
+      0.9999937405417927,
+      0.02828964607326815
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_base_marker": [
+    [
+      -0.9997110386184778,
+      0.02330933036375243,
+      0.005874894242210148,
+      0.2650084188090463
+    ],
+    [
+      -0.023297333474717064,
+      -0.9997263698595467,
+      0.0021022988417327007,
+      0.17868919600874478
+    ],
+    [
+      0.005922289872298788,
+      0.0019648219882655565,
+      0.9999805327891249,
+      0.007715181320486183
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "method": "pose-level RANSAC and robust image-space refinement; fixed K, D, marker size",
+  "ransac": {
+    "seed": 20261020,
+    "trials": 32,
+    "threshold_px": 5.0
+  },
+  "training": [
+    {
+      "pose": "pose_01",
+      "point_rms_px": 1.8728146042540137,
+      "used_in_final_fit": true
+    },
+    {
+      "pose": "pose_02",
+      "point_rms_px": 2.104118854365742,
+      "used_in_final_fit": true
+    },
+    {
+      "pose": "pose_03_retry",
+      "point_rms_px": 2.233471649703269,
+      "used_in_final_fit": true
+    },
+    {
+      "pose": "pose_04",
+      "point_rms_px": 3.2173569337870833,
+      "used_in_final_fit": true
+    },
+    {
+      "pose": "pose_05",
+      "point_rms_px": 1.756306026559508,
+      "used_in_final_fit": true
+    },
+    {
+      "pose": "pose_06",
+      "point_rms_px": 2.65211645382453,
+      "used_in_final_fit": true
+    },
+    {
+      "pose": "pose_07_retry",
+      "point_rms_px": 0.9169996283765581,
+      "used_in_final_fit": true
+    },
+    {
+      "pose": "pose_08",
+      "point_rms_px": 1.1286013024825357,
+      "used_in_final_fit": true
+    },
+    {
+      "pose": "pose_09",
+      "point_rms_px": 1.0847212037743403,
+      "used_in_final_fit": true
+    },
+    {
+      "pose": "pose_10",
+      "point_rms_px": 1.2278480517353507,
+      "used_in_final_fit": true
+    },
+    {
+      "pose": "pose_11",
+      "point_rms_px": 3.374304572473533,
+      "used_in_final_fit": true
+    },
+    {
+      "pose": "pose_12",
+      "point_rms_px": 1.475370090300808,
+      "used_in_final_fit": true
+    },
+    {
+      "pose": "pose_13",
+      "point_rms_px": 1.7842760668820394,
+      "used_in_final_fit": true
+    },
+    {
+      "pose": "pose_14",
+      "point_rms_px": 2.435106621691385,
+      "used_in_final_fit": true
+    },
+    {
+      "pose": "pose_15",
+      "point_rms_px": 2.0989398467612115,
+      "used_in_final_fit": true
+    }
+  ],
+  "leave_one_pose_out": [
+    {
+      "pose": "pose_01",
+      "point_rms_px": 2.167923682649412,
+      "extrinsic_translation_change_mm": 0.15944450579896327,
+      "extrinsic_rotation_change_deg": 0.02400687477831513
+    },
+    {
+      "pose": "pose_02",
+      "point_rms_px": 2.491176255602789,
+      "extrinsic_translation_change_mm": 0.1540272412692837,
+      "extrinsic_rotation_change_deg": 0.090606087728146
+    },
+    {
+      "pose": "pose_03_retry",
+      "point_rms_px": 2.83394380743778,
+      "extrinsic_translation_change_mm": 0.0389875520518114,
+      "extrinsic_rotation_change_deg": 0.07110352076431947
+    },
+    {
+      "pose": "pose_04",
+      "point_rms_px": 3.7223408266467803,
+      "extrinsic_translation_change_mm": 0.624417491091554,
+      "extrinsic_rotation_change_deg": 0.15042974776868617
+    },
+    {
+      "pose": "pose_05",
+      "point_rms_px": 3.4122410995507853,
+      "extrinsic_translation_change_mm": 1.4039984843121982,
+      "extrinsic_rotation_change_deg": 0.14187054208866795
+    },
+    {
+      "pose": "pose_06",
+      "point_rms_px": 3.3097918924418237,
+      "extrinsic_translation_change_mm": 0.41661664852047514,
+      "extrinsic_rotation_change_deg": 0.07195936237892465
+    },
+    {
+      "pose": "pose_07_retry",
+      "point_rms_px": 1.3156410751869188,
+      "extrinsic_translation_change_mm": 0.1334481472067589,
+      "extrinsic_rotation_change_deg": 0.07531833545210707
+    },
+    {
+      "pose": "pose_08",
+      "point_rms_px": 1.2725950989830581,
+      "extrinsic_translation_change_mm": 0.09761157360934555,
+      "extrinsic_rotation_change_deg": 0.019568855891109672
+    },
+    {
+      "pose": "pose_09",
+      "point_rms_px": 1.3627568278396986,
+      "extrinsic_translation_change_mm": 0.3614350785964148,
+      "extrinsic_rotation_change_deg": 0.0836478225913281
+    },
+    {
+      "pose": "pose_10",
+      "point_rms_px": 1.4799247836884286,
+      "extrinsic_translation_change_mm": 0.25681567672258643,
+      "extrinsic_rotation_change_deg": 0.0715833646715947
+    },
+    {
+      "pose": "pose_11",
+      "point_rms_px": 4.0743187665172345,
+      "extrinsic_translation_change_mm": 0.6264448320333468,
+      "extrinsic_rotation_change_deg": 0.05127424461280027
+    },
+    {
+      "pose": "pose_12",
+      "point_rms_px": 1.6992036818629452,
+      "extrinsic_translation_change_mm": 0.2572920206493806,
+      "extrinsic_rotation_change_deg": 0.09254955747740924
+    },
+    {
+      "pose": "pose_13",
+      "point_rms_px": 2.7156800622039787,
+      "extrinsic_translation_change_mm": 0.6859558772125567,
+      "extrinsic_rotation_change_deg": 0.12106613735849546
+    },
+    {
+      "pose": "pose_14",
+      "point_rms_px": 2.8369887095345137,
+      "extrinsic_translation_change_mm": 0.33243867550066464,
+      "extrinsic_rotation_change_deg": 0.023407607835439152
+    },
+    {
+      "pose": "pose_15",
+      "point_rms_px": 2.1513645993602815,
+      "extrinsic_translation_change_mm": 0.1171393110580922,
+      "extrinsic_rotation_change_deg": 0.025283822433263416
+    }
+  ],
+  "ippe_comparison": [
+    {
+      "pose": "pose_01",
+      "nearest_ippe_branch": 0,
+      "orientation_disagreement_deg": 6.916965834409491
+    },
+    {
+      "pose": "pose_02",
+      "nearest_ippe_branch": 0,
+      "orientation_disagreement_deg": 2.0443967750214873
+    },
+    {
+      "pose": "pose_03_retry",
+      "nearest_ippe_branch": 0,
+      "orientation_disagreement_deg": 2.7334097969711197
+    },
+    {
+      "pose": "pose_04",
+      "nearest_ippe_branch": 0,
+      "orientation_disagreement_deg": 7.106950770361289
+    },
+    {
+      "pose": "pose_05",
+      "nearest_ippe_branch": 0,
+      "orientation_disagreement_deg": 1.1463395676466432
+    },
+    {
+      "pose": "pose_06",
+      "nearest_ippe_branch": 0,
+      "orientation_disagreement_deg": 1.3575242374437342
+    },
+    {
+      "pose": "pose_07_retry",
+      "nearest_ippe_branch": 0,
+      "orientation_disagreement_deg": 2.8394256736488632
+    },
+    {
+      "pose": "pose_08",
+      "nearest_ippe_branch": 0,
+      "orientation_disagreement_deg": 3.579770441054772
+    },
+    {
+      "pose": "pose_09",
+      "nearest_ippe_branch": 0,
+      "orientation_disagreement_deg": 4.939792170864211
+    },
+    {
+      "pose": "pose_10",
+      "nearest_ippe_branch": 0,
+      "orientation_disagreement_deg": 3.9521990724529252
+    },
+    {
+      "pose": "pose_11",
+      "nearest_ippe_branch": 0,
+      "orientation_disagreement_deg": 1.9843625555118143
+    },
+    {
+      "pose": "pose_12",
+      "nearest_ippe_branch": 0,
+      "orientation_disagreement_deg": 4.227276741928522
+    },
+    {
+      "pose": "pose_13",
+      "nearest_ippe_branch": 0,
+      "orientation_disagreement_deg": 1.82966648172595
+    },
+    {
+      "pose": "pose_14",
+      "nearest_ippe_branch": 0,
+      "orientation_disagreement_deg": 1.7393358592382717
+    },
+    {
+      "pose": "pose_15",
+      "nearest_ippe_branch": 0,
+      "orientation_disagreement_deg": 12.675357144329398
+    }
+  ],
+  "offline_pixel_screen_passed": true,
+  "limitations": [
+    "Factory intrinsics not independently validated",
+    "Pixel residuals are not measured robot positioning accuracy",
+    "Requires an independent stationary validation pose before use"
+  ],
+  "target": {
+    "schema": 1,
+    "dictionary": "DICT_4X4_50",
+    "marker_id": 0,
+    "black_square_side_m": 0.079,
+    "size_confirmation": "User remeasured and confirmed 79 mm outer black-square side, excluding white margin and frame; supersedes initial 100 mm assumption.",
+    "confirmed_date": "2026-10-20",
+    "reference_capture": "20261020T125411_capture_efdf4e37",
+    "purpose": "RGB marker measurements and planned eye-in-hand calibration",
+    "robot_camera_extrinsics": null
+  },
+  "model_sha256": "4f36289a0d701acf6b28e57cfc061a5d90a48eb4c4e2995ce83c39c09bd5d414",
+  "camera_calibration": {
+    "width": 640,
+    "height": 480,
+    "frame_id": "camera_color_optical_frame",
+    "distortion_model": "plumb_bob",
+    "k": [
+      603.71875,
+      0.0,
+      329.0629577636719,
+      0.0,
+      603.6610107421875,
+      243.52255249023438,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "d": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

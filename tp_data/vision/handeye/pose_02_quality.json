@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "bag": "pose_02",
+  "topic_counts": {
+    "/tf_static": 2,
+    "/tf": 5183,
+    "/joint_states": 4976,
+    "/camera/camera/color/image_raw": 318,
+    "/camera/camera/color/camera_info": 317
+  },
+  "matched_frames": 297,
+  "excluded_frames": 21,
+  "max_joint_peak_to_peak_rad": 0.00023031234741210938,
+  "worst_nearest_joint_delta_ms": 0.991154,
+  "representative_stamp_ns": 1792503398314454590,
+  "representative_joints_rad": {
+    "shoulder_pan_joint": 0.27706772089004517,
+    "shoulder_lift_joint": -1.657426496545309,
+    "elbow_joint": 1.6828563849078577,
+    "wrist_1_joint": -1.649302145043844,
+    "wrist_2_joint": -1.8498247305499476,
+    "wrist_3_joint": -0.0323107878314417
+  },
+  "sampled_marker_ids": [
+    0
+  ],
+  "candidate_point_rms_px": [
+    [
+      0.23792047252519657,
+      8.718801307737087
+    ]
+  ],
+  "handeye_solution_computed": false,
+  "robot_translation_change_m": 0.07356366117734542,
+  "robot_rotation_change_deg": 23.823029096600166
+}

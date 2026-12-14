@@ -1,0 +1,13 @@
+{
+  "robot_motion": false,
+  "grasp_authorized": false,
+  "rejection_counts": {
+    "Waiting for measured joints": 28,
+    "Waiting for joints covering the image timestamp": 1,
+    "No valid horizontal marker fit": 271
+  },
+  "last_decoded_ids": [
+    0
+  ],
+  "image_file": "image.png"
+}

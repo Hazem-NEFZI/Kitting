@@ -1,0 +1,15 @@
+{
+  "robot_motion": false,
+  "grasp_authorized": false,
+  "expected_height_mm": 122.0,
+  "marker_surface_above_table_mm": 6.0,
+  "source_capture": "tp_data/vision/captures/20261110T104445_capture_e9d25eca",
+  "cap_camera_m": [
+    0.03134943599372759,
+    -0.021589024315211973,
+    0.2840019987870553
+  ],
+  "axis_ratio": 0.9558777523607009,
+  "planes": [],
+  "limitation": "Single RGB image; shared intrinsics, planar ambiguity and cap-size approximation; no independent accuracy certification."
+}

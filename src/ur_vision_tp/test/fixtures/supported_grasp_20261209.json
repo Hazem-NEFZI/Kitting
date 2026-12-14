@@ -1,0 +1,175 @@
+{
+  "scene": {
+    "schema": 1,
+    "workflow": "lying_bottle_to_upright_geometry_v1",
+    "robot_motion": false,
+    "grasp_authorized": false,
+    "frame": "base_link",
+    "detection": "automatic_known_bottle_silhouette",
+    "cap_face_centre_base_m": [
+      0.26862947353485866,
+      0.18727151654541083,
+      0.01946042398371789
+    ],
+    "bottom_face_centre_base_m": [
+      0.2601991989646859,
+      0.3189673476176795,
+      0.019460423983717945
+    ],
+    "axis_midpoint_base_m": [
+      0.2644143362497723,
+      0.25311943208154514,
+      0.019460423983717917
+    ],
+    "bottom_to_cap_axis_base": [
+      0.06388247119423683,
+      -0.9979574288886864,
+      -4.206493501453159e-16
+    ],
+    "reconstructed_length_mm": 131.96537974462854,
+    "measured_body_diameter_mm": 40.0,
+    "measured_length_mm": 128.0,
+    "marker_support_mm": 6.0,
+    "upright_object_rotation_axis_base": [
+      -0.9979574288886864,
+      -0.06388247119423683,
+      0.0
+    ],
+    "upright_object_rotation_angle_deg": 90.00000000000003,
+    "final_object_axis_base": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "limitations": [
+      "Assumes level cylindrical body on unchanged horizontal table.",
+      "Manual endpoint selection; no automatic lying-bottle detector.",
+      "Roll around bottle axis is unobserved; this is not a full 6D pose.",
+      "Object rotation is not a wrist command or collision-checked path.",
+      "No grasp point, gripper clearance, IK or upright placement validated."
+    ],
+    "body_width_check": {
+      "observed_px": 46.31989804403528,
+      "expected_px": 38.412348471731555
+    },
+    "evidence": {
+      "joints": {
+        "shoulder_pan_joint": 0.7859376072883606,
+        "shoulder_lift_joint": -2.0941373310484828,
+        "elbow_joint": 0.6978972593890589,
+        "wrist_1_joint": -0.5240135949901124,
+        "wrist_2_joint": -1.5711291472064417,
+        "wrist_3_joint": 7.854181114827291
+      },
+      "T_base_tool0": [
+        [
+          -0.6917724298564509,
+          -0.6741336022834694,
+          0.258833520941193,
+          -0.06597610109735676
+        ],
+        [
+          -0.6366369963734716,
+          0.7385241583843921,
+          0.22198063503645937,
+          0.111942752332556
+        ],
+        [
+          -0.3407994133490639,
+          -0.011222912052521683,
+          -0.9400690432654377,
+          0.5149114439019474
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "T_base_camera": [
+        [
+          0.665138397607473,
+          -0.6994480435106704,
+          0.26146385306053044,
+          -0.03827799155143822
+        ],
+        [
+          -0.7466453442037863,
+          -0.6279232093248824,
+          0.21962052083070374,
+          0.18477405530048793
+        ],
+        [
+          0.010566078126387638,
+          -0.34129880987228073,
+          -0.9398954624705834,
+          0.50964235435133
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "posture": "lying",
+      "image_stamp_ns": 1796830423458468506,
+      "calibration": {
+        "width": 640,
+        "height": 480,
+        "frame_id": "camera_color_optical_frame",
+        "distortion_model": "plumb_bob",
+        "k": [
+          603.71875,
+          0.0,
+          329.0629577636719,
+          0.0,
+          603.6610107421875,
+          243.52255249023438,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "d": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "candidate_sha256": "e44abda926bb90e7fb4f998b007b7a0942c43edbf98a5288b54bdd6593fa048c",
+      "marker_base_m": [
+        0.08661981016673806,
+        0.29695203347300264,
+        0.0054604239837179585
+      ],
+      "marker_reprojection_rms_px": 1.2097823508588101,
+      "diagnostic_marker_fit": false
+    },
+    "selected_endpoints_px": [
+      [
+        548.7954186142302,
+        188.97086881265548
+      ],
+      [
+        428.03504583472784,
+        109.94932912210732
+      ]
+    ]
+  },
+  "grasp_pose": {
+    "translation_m": [
+      0.26683156317096246,
+      0.20006732099211405,
+      0.16841171778166283
+    ],
+    "quaternion_xyzw": [
+      -0.6876152924870275,
+      -0.7260751232817316,
+      -0.00034643849590664877,
+      6.978371268729956e-05
+    ]
+  }
+}

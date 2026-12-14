@@ -1,0 +1,6 @@
+{
+  "item": "bottle",
+  "method": "visual-align",
+  "execute_requested": true,
+  "recipe": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/kitting/recipe_horizontal.json"
+}

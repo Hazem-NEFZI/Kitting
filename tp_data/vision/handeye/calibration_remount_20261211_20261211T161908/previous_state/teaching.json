@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "points": {
+    "hover": {
+      "joints_rad": {
+        "shoulder_pan_joint": 0.5368542075157166,
+        "shoulder_lift_joint": -1.8142925701537074,
+        "elbow_joint": 1.8466499487506312,
+        "wrist_1_joint": -1.6047598324217738,
+        "wrist_2_joint": -1.5221708456622522,
+        "wrist_3_joint": 3.7988178730010986
+      },
+      "tool_pose": {
+        "translation_m": [
+          0.1385537018365196,
+          0.23566051438153607,
+          0.2836408125301988
+        ],
+        "quaternion_xyzw": [
+          -0.7472917002677126,
+          -0.664496058742981,
+          0.0001541063493327415,
+          0.0002808509729219218
+        ]
+      },
+      "grasp_base_m": [
+        0.13846152408841825,
+        0.23569334140482529,
+        0.1309208438762952
+      ],
+      "gripper": "unknown",
+      "recorded_at_unix_s": 1796739650.8163617,
+      "model_hash": "68dfd466854f85ccb6eba81054436cf919db0ef65b380fa96f604abc002f4fac"
+    },
+    "grasp": {
+      "joints_rad": {
+        "shoulder_pan_joint": 0.23008322715759277,
+        "shoulder_lift_joint": -1.360445649628975,
+        "elbow_joint": 1.987751309071676,
+        "wrist_1_joint": -2.2011200390257777,
+        "wrist_2_joint": -1.5324514547931116,
+        "wrist_3_joint": 9.630289856587545
+      },
+      "tool_pose": {
+        "translation_m": [
+          0.26683156317096246,
+          0.20006732099211405,
+          0.16841171778166283
+        ],
+        "quaternion_xyzw": [
+          -0.6876152924870275,
+          -0.7260751232817316,
+          -0.00034643849590664877,
+          6.978371268729956e-05
+        ]
+      },
+      "grasp_base_m": [
+        0.26688884789008527,
+        0.2001588078230903,
+        0.015691755927880552
+      ],
+      "gripper": "empty_confirmed",
+      "recorded_at_unix_s": 1796832515.714471,
+      "model_hash": "68dfd466854f85ccb6eba81054436cf919db0ef65b380fa96f604abc002f4fac"
+    }
+  },
+  "gripper": "open_commanded_unverified",
+  "sequence_execution_enabled": false,
+  "fingerprint": "c6a85ad2b97970446142057fc6c1e25fcae4d8cdaabe494f9bc5d155ffd72c16",
+  "events": [
+    {
+      "action": "close",
+      "time_unix_s": 1796832678.8072407,
+      "physical_result_verified": false
+    },
+    {
+      "action": "open",
+      "time_unix_s": 1796833756.1914122,
+      "physical_result_verified": false
+    }
+  ]
+}

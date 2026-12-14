@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "bag": "pose_03",
+  "matched_frames": 219,
+  "excluded_frames": 22,
+  "max_joint_peak_to_peak_rad": 0.00020551681518554688,
+  "worst_nearest_joint_delta_ms": 1.009693,
+  "representative_stamp_ns": 1792503608830467041,
+  "representative_joints_rad": {
+    "shoulder_pan_joint": 0.13030458241701126,
+    "shoulder_lift_joint": -1.9719840488829554,
+    "elbow_joint": 2.0108307043658655,
+    "wrist_1_joint": -2.0709554157652796,
+    "wrist_2_joint": -1.4173525015460413,
+    "wrist_3_joint": -0.9609292189227503
+  },
+  "sampled_marker_ids": [],
+  "candidate_point_rms_px": [],
+  "rotation_from_pose1_deg": 69.8948996514152,
+  "rotation_from_pose2_deg": 53.19670757955281,
+  "relative_rotation_axis_separation_deg": 38.80255076675833,
+  "handeye_solution_computed": false,
+  "marker_checks_across_recording": [
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "usable_handeye_observation": false
+}

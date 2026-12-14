@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "bag": "pose_09",
+  "topic_counts": {
+    "/tf_static": 2,
+    "/camera/camera/color/image_raw": 284,
+    "/camera/camera/color/camera_info": 284,
+    "/joint_states": 4731,
+    "/tf": 4731
+  },
+  "tf_edges": {
+    "/tf:base->tool0_controller": 4731,
+    "/tf_static:camera_link->camera_color_frame": 1,
+    "/tf_static:camera_color_frame->camera_color_optical_frame": 1,
+    "/tf_static:world->base_link": 1,
+    "/tf_static:base_link->base": 1,
+    "/tf_static:base_link->base_link_inertia": 1,
+    "/tf_static:flange->tool0": 1,
+    "/tf_static:wrist_3_link->flange": 1,
+    "/tf_static:wrist_3_link->ft_frame": 1
+  },
+  "matched_frames": 283,
+  "excluded_frames": 1,
+  "max_joint_peak_to_peak_rad": 0.00022432208061218262,
+  "representative_joints_rad": {
+    "shoulder_lift_joint": -1.3099507254413147,
+    "elbow_joint": 0.8775194326983851,
+    "wrist_1_joint": -1.1032601457885285,
+    "wrist_2_joint": -1.6466057936297815,
+    "wrist_3_joint": -0.02736360231508428,
+    "shoulder_pan_joint": 0.12835311889648438
+  },
+  "sampled_marker_checks": [
+    {
+      "stamp_ns": 1792505112849224121,
+      "ids": [
+        0
+      ],
+      "rms_px": [
+        [
+          0.6914704964133073,
+          2.575479133344484
+        ]
+      ]
+    },
+    {
+      "stamp_ns": 1792505115184202393,
+      "ids": [
+        0
+      ],
+      "rms_px": [
+        [
+          0.6492773828128791,
+          2.461349482998697
+        ]
+      ]
+    },
+    {
+      "stamp_ns": 1792505117552586914,
+      "ids": [
+        0
+      ],
+      "rms_px": [
+        [
+          0.7001188300470611,
+          2.5997696558936623
+        ]
+      ]
+    },
+    {
+      "stamp_ns": 1792505119887615234,
+      "ids": [
+        0
+      ],
+      "rms_px": [
+        [
+          0.6676162923828859,
+          2.523195776307352
+        ]
+      ]
+    },
+    {
+      "stamp_ns": 1792505122255963135,
+      "ids": [
+        0
+      ],
+      "rms_px": [
+        [
+          0.6835594432494453,
+          2.591423191116818
+        ]
+      ]
+    }
+  ],
+  "handeye_solution_computed": false
+}

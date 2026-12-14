@@ -1,0 +1,129 @@
+{
+  "robot_motion": false,
+  "trials": [
+    {
+      "file": "tp_data/vision/tracking/20261021T085742_return_view_5bfc15fa/execution.json",
+      "target": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/desired_views/20261021T083052.json",
+      "status": "stopped",
+      "samples": 16,
+      "duration_s": 0.600466308,
+      "initial_image_px": 47.820432733551236,
+      "last_image_px": 44.85353273482277,
+      "min_image_px": 44.85353273482277,
+      "initial_pose_mm": 24.445464207622592,
+      "last_pose_mm": 21.275501023526026,
+      "tail_pose_mm_range": [
+        21.275501023526026,
+        24.3876955880855
+      ],
+      "near_image_samples": 0,
+      "near_image_pose_mm_range": null,
+      "near_image_pose_deg_range": null
+    },
+    {
+      "file": "tp_data/vision/tracking/20261023T093950_return_view_d7888cd2/execution.json",
+      "target": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/desired_views/20261023T092431_stationary.json",
+      "status": "stopped",
+      "samples": 532,
+      "duration_s": 17.839384034,
+      "initial_image_px": 0.20982666692535962,
+      "last_image_px": 3.3491136130898798,
+      "min_image_px": 0.1361195874132271,
+      "initial_pose_mm": 10.562959127427144,
+      "last_pose_mm": 5.63290315942285,
+      "tail_pose_mm_range": [
+        5.327742422050974,
+        6.0408356834824515
+      ],
+      "near_image_samples": 126,
+      "near_image_pose_mm_range": [
+        6.1639159978220475,
+        11.289493925533211
+      ],
+      "near_image_pose_deg_range": [
+        0.5312870287474464,
+        1.3703553001508517
+      ]
+    },
+    {
+      "file": "tp_data/vision/tracking/20261023T094545_return_view_9e6044c1/execution.json",
+      "target": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/desired_views/20261023T092431_stationary.json",
+      "status": "reached",
+      "samples": 689,
+      "duration_s": 23.283522705,
+      "initial_image_px": 3.337256712525486,
+      "last_image_px": 0.6048011793890717,
+      "min_image_px": 0.17006391346110994,
+      "initial_pose_mm": 11.58713071794716,
+      "last_pose_mm": 1.4684227242934034,
+      "tail_pose_mm_range": [
+        0.6207616241167309,
+        1.4684227242934034
+      ],
+      "near_image_samples": 297,
+      "near_image_pose_mm_range": [
+        0.6207616241167309,
+        8.761957101481395
+      ],
+      "near_image_pose_deg_range": [
+        0.023269651619933232,
+        1.1923685761275222
+      ]
+    },
+    {
+      "file": "tp_data/vision/tracking/20261023T094816_return_view_71711254/execution.json",
+      "target": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/desired_views/20261023T092431_stationary.json",
+      "status": "reached",
+      "samples": 236,
+      "duration_s": 7.938531983,
+      "initial_image_px": 6.103903172699273,
+      "last_image_px": 0.5605200021138187,
+      "min_image_px": 0.48807888516906867,
+      "initial_pose_mm": 2.525034293072086,
+      "last_pose_mm": 1.0863270569521823,
+      "tail_pose_mm_range": [
+        0.8794343262486216,
+        1.2789596238661618
+      ],
+      "near_image_samples": 181,
+      "near_image_pose_mm_range": [
+        0.8794343262486216,
+        3.1689943215196172
+      ],
+      "near_image_pose_deg_range": [
+        0.02165158348089719,
+        0.3368859010014484
+      ]
+    },
+    {
+      "file": "tp_data/vision/tracking/20261023T095353_return_view_abe99cf2/execution.json",
+      "target": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/desired_views/20261023T092431_stationary.json",
+      "status": "stopped",
+      "samples": 98,
+      "duration_s": 3.268955078,
+      "initial_image_px": 5.926093460089277,
+      "last_image_px": 1.2218374102089973,
+      "min_image_px": 1.0514073019180412,
+      "initial_pose_mm": 2.933513720311154,
+      "last_pose_mm": 3.532486517702225,
+      "tail_pose_mm_range": [
+        2.504549101410676,
+        3.532486517702225
+      ],
+      "near_image_samples": 44,
+      "near_image_pose_mm_range": [
+        0.7647404699068512,
+        3.532486517702225
+      ],
+      "near_image_pose_deg_range": [
+        0.02264707677498692,
+        0.3513134313691926
+      ]
+    }
+  ],
+  "limitations": [
+    "Camera estimates are not independent physical ground truth.",
+    "Controller versions changed between trials.",
+    "A commanded 5 mm offset is not proof of an actual 5 mm displacement."
+  ]
+}

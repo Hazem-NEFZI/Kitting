@@ -1,0 +1,13 @@
+{
+  "total_records": 6,
+  "methods": {
+    "visual-align": {
+      "attempts": 6,
+      "controller_completed": 2,
+      "physical_results_reported": 2,
+      "human_reported_successes": 2,
+      "human_reported_success_fraction_of_attempts": 0.3333333333333333,
+      "missing_run_reports": 0
+    }
+  }
+}

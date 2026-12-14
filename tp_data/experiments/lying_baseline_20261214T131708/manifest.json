@@ -1,0 +1,13 @@
+{
+  "purpose": "Successful manual lying experiment before changed-layout tests; historical evidence, not fresh motion authorization",
+  "sha256": {
+    "tp_data/vision/lying_bottle/teaching.json": "cf0a580f9220293e4438d01118f0b2e34a98912f39a6fe8421d2e47690cb9139",
+    "tp_data/vision/search/memory.json": "364525ed1ba266988e7a32555dd463467e3dee091925186db86c2dcc39d400a5",
+    "tp_data/vision/search/scene_contract.json": "0e27f0ed362208675993f8c2ae530c35846231f3afa7355b97d9d036884ee7a2",
+    "tp_data/vision/search/generated_scene.json": "38b50b0c163dd9ba8485f3fafe5a649f0d184d1da90da14cd59f305fa02ab339",
+    "tp_data/vision/search/automatic_lying_scene.json": "1660dd3ead476fc697b28cd01c5c1add8186374ce5ed044b7cdd482c7617a58e",
+    "src/ur_vision_tp/config/lying_bottle_task.json": "1b66e4948a1636af3dae39eef0ecc3045a039487abcc4f1c161c7e399c798dd1",
+    "src/ur_vision_tp/config/grasp_tcp.json": "59bba63af532aa10158247d50614d468edb52c3d4200faddf6b8193c83b842f6",
+    "tp_data/vision/handeye/active_candidate.json": "bc4372d02829d06d73cc925ec49da676dd5fef057da83c8e55128587f2b54879"
+  }
+}

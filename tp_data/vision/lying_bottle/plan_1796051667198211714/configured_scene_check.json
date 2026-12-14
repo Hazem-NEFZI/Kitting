@@ -1,0 +1,10 @@
+{
+  "robot_motion": false,
+  "gripper_io": false,
+  "source": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/lying_bottle/plan_1796051667198211714/preview.json",
+  "scope": "Configured robot/static scene only; excludes carried bottle, box support validation and live-start recovery",
+  "alternatives": [],
+  "world_object_ids": [],
+  "tool_attachment_ids": [],
+  "failure": "Current MoveIt scene lacks environment or attached tool geometry"
+}

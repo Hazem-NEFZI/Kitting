@@ -1,0 +1,5105 @@
+{
+  "robot_motion": false,
+  "samples": [
+    {
+      "image_stamp_ns": 1792749341953195557,
+      "position_error_mm": 1.1908067712910508,
+      "orientation_error_deg": 0.08262315912247999,
+      "corner_rms_px": 0.9131774322153079,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5406018590988901,
+        "median_rms_px": 0.5517795243149032,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.020835353475804567,
+        "turn_deg": 0.031313664728559364,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749341986552490,
+      "position_error_mm": 1.1604132055199843,
+      "orientation_error_deg": 0.07680817648370733,
+      "corner_rms_px": 0.915011182354524,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5429945752678916,
+        "median_rms_px": 0.5531230188212669,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.005494646823549536,
+        "turn_deg": 0.006692109418955239,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342019910645,
+      "position_error_mm": 1.2986177981151852,
+      "orientation_error_deg": 0.09031733073813002,
+      "corner_rms_px": 1.125170831379589,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.803421655385745,
+        "median_rms_px": 0.5515940015662388,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.008557388307981884,
+        "turn_deg": 0.01731477833270053,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342053268799,
+      "position_error_mm": 1.9059988428216148,
+      "orientation_error_deg": 0.16880558408698287,
+      "corner_rms_px": 1.2063308880871093,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9039319808256149,
+        "median_rms_px": 0.5688694455696659,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.07840980327778747,
+        "turn_deg": 0.08014367748688571,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342086626953,
+      "position_error_mm": 2.0018661464162895,
+      "orientation_error_deg": 0.1773358448528214,
+      "corner_rms_px": 1.1496076138718396,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8431339179955694,
+        "median_rms_px": 0.5698858664625807,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.02482555978286831,
+        "turn_deg": 0.013407242524220483,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342119985107,
+      "position_error_mm": 1.7478222850439225,
+      "orientation_error_deg": 0.14234256411281945,
+      "corner_rms_px": 0.9139552668823451,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5272972692278667,
+        "median_rms_px": 0.5535601325191691,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.023709832699939343,
+        "turn_deg": 0.03533762172726436,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342153343262,
+      "position_error_mm": 2.050866448098371,
+      "orientation_error_deg": 0.18095539072378258,
+      "corner_rms_px": 1.2056707195475644,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9060748107017086,
+        "median_rms_px": 0.5525279885144316,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.04448190084630052,
+        "turn_deg": 0.03996364827775559,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342186701416,
+      "position_error_mm": 2.628670402516398,
+      "orientation_error_deg": 0.25555386685919745,
+      "corner_rms_px": 1.2002377462573324,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8843525912785343,
+        "median_rms_px": 0.7931061798989044,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.04589880002226702,
+        "turn_deg": 0.07391739369426997,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342220059570,
+      "position_error_mm": 2.8720956437688585,
+      "orientation_error_deg": 0.2844126379850335,
+      "corner_rms_px": 1.1827818579979608,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8597767459046081,
+        "median_rms_px": 0.8321227072179282,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.024844122175061316,
+        "turn_deg": 0.028725157977120008,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342253417725,
+      "position_error_mm": 3.2586759125138816,
+      "orientation_error_deg": 0.33078436558293456,
+      "corner_rms_px": 1.2041321550669504,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8716801926065638,
+        "median_rms_px": 0.8518012588693274,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.02348925252282823,
+        "turn_deg": 0.050024500346130506,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342286775879,
+      "position_error_mm": 3.4426940614816117,
+      "orientation_error_deg": 0.35180884914432453,
+      "corner_rms_px": 1.170566191755409,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8263598709722132,
+        "median_rms_px": 0.847130601658319,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.01886784946763471,
+        "turn_deg": 0.025088972812631692,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342320134033,
+      "position_error_mm": 3.5136339431354684,
+      "orientation_error_deg": 0.35948159698028465,
+      "corner_rms_px": 1.1932892253941514,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8563612609805508,
+        "median_rms_px": 0.8563612609805508,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.0042348841490934324,
+        "turn_deg": 0.005550049742969037,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342353492188,
+      "position_error_mm": 3.4299757252709018,
+      "orientation_error_deg": 0.34962056166354444,
+      "corner_rms_px": 1.1716244789670003,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8259244811987521,
+        "median_rms_px": 0.8462964047670196,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.01654210228841033,
+        "turn_deg": 0.009179762105184671,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342386850342,
+      "position_error_mm": 3.404593327680226,
+      "orientation_error_deg": 0.34277775205436617,
+      "corner_rms_px": 1.1252475536178002,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7898002091268193,
+        "median_rms_px": 0.8467362355294906,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.005184439045656379,
+        "turn_deg": 0.005417689545572048,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342420208496,
+      "position_error_mm": 3.3830917194773344,
+      "orientation_error_deg": 0.3439802704592869,
+      "corner_rms_px": 0.9302801232801275,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4991858057218629,
+        "median_rms_px": 0.8461500120301391,
+        "evaluations": 3,
+        "converged": true,
+        "shift_mm": 0.017854789184878192,
+        "turn_deg": 0.002982113654130402,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342453566650,
+      "position_error_mm": 3.1806466147699437,
+      "orientation_error_deg": 0.31779832093871957,
+      "corner_rms_px": 0.931889776198227,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5229442243690787,
+        "median_rms_px": 0.8296660909518009,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.035037243295547624,
+        "turn_deg": 0.024958051540353045,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342486925049,
+      "position_error_mm": 3.111525442425229,
+      "orientation_error_deg": 0.3106117073734812,
+      "corner_rms_px": 1.1648162314227974,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8303294350499872,
+        "median_rms_px": 0.8295058874407781,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.006061853278435472,
+        "turn_deg": 0.011296396669498034,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342520283203,
+      "position_error_mm": 3.131715176628937,
+      "orientation_error_deg": 0.30936875775330336,
+      "corner_rms_px": 1.1343924632291669,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8040897275202367,
+        "median_rms_px": 0.8300316576690655,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.0183341686977503,
+        "turn_deg": 0.012888342404030846,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342553641357,
+      "position_error_mm": 2.979558297216825,
+      "orientation_error_deg": 0.29259672616030685,
+      "corner_rms_px": 1.1791146540297721,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.862393271458883,
+        "median_rms_px": 0.8335929913326887,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.008901019538963618,
+        "turn_deg": 0.01694963219675198,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342586999512,
+      "position_error_mm": 3.105168228739632,
+      "orientation_error_deg": 0.31103785904229786,
+      "corner_rms_px": 1.1976689838620656,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8697590930012311,
+        "median_rms_px": 0.8326069707361002,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.007549519401128474,
+        "turn_deg": 0.01593092561461773,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342620357666,
+      "position_error_mm": 3.1611029879317556,
+      "orientation_error_deg": 0.31697196916742365,
+      "corner_rms_px": 1.1966615473236968,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8748549655140073,
+        "median_rms_px": 0.8332754390232289,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.014964172860950663,
+        "turn_deg": 0.0073085499671374475,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342653716064,
+      "position_error_mm": 3.088117203140568,
+      "orientation_error_deg": 0.30832701527754897,
+      "corner_rms_px": 1.1288630072153047,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7919781771251306,
+        "median_rms_px": 0.8065247787907863,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.007290070162710228,
+        "turn_deg": 0.012860954347239838,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342687074219,
+      "position_error_mm": 3.0190626805967407,
+      "orientation_error_deg": 0.30348048765678615,
+      "corner_rms_px": 1.1713145180090598,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8329002167880558,
+        "median_rms_px": 0.8329002167880558,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.02006780373274413,
+        "turn_deg": 0.00912184374554001,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342720432373,
+      "position_error_mm": 3.0800216015660493,
+      "orientation_error_deg": 0.3083344673620876,
+      "corner_rms_px": 0.9206377578225231,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5104671922657559,
+        "median_rms_px": 0.8317070442826078,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.008483583805686642,
+        "turn_deg": 0.010919049067115208,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342753790527,
+      "position_error_mm": 3.3759324383142224,
+      "orientation_error_deg": 0.3401535198405356,
+      "corner_rms_px": 1.1754922397033816,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8358353180114096,
+        "median_rms_px": 0.8282448823349953,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.031299815207087384,
+        "turn_deg": 0.03381122639610911,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342787148926,
+      "position_error_mm": 3.334821734368804,
+      "orientation_error_deg": 0.3401645591781883,
+      "corner_rms_px": 1.2227858231096793,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8964741790993972,
+        "median_rms_px": 0.8377048847709878,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.009765627375167816,
+        "turn_deg": 0.007538906775410134,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342820507080,
+      "position_error_mm": 3.347101906859374,
+      "orientation_error_deg": 0.3378544056819268,
+      "corner_rms_px": 1.1914127109565047,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8641173439698524,
+        "median_rms_px": 0.857964243788825,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.009591288956349066,
+        "turn_deg": 0.013409813464994834,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342853865234,
+      "position_error_mm": 3.554273480467594,
+      "orientation_error_deg": 0.36791419294725697,
+      "corner_rms_px": 1.1923791684847198,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8275429669318167,
+        "median_rms_px": 0.8355456603017491,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.015955738996894984,
+        "turn_deg": 0.027213078384086486,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342887223633,
+      "position_error_mm": 3.513108279272173,
+      "orientation_error_deg": 0.36083203680650067,
+      "corner_rms_px": 1.1774910380688393,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8386201338405534,
+        "median_rms_px": 0.8372048312499788,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.006017835343058937,
+        "turn_deg": 0.011107956149172909,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342920581787,
+      "position_error_mm": 3.0841621064005573,
+      "orientation_error_deg": 0.3063254969739333,
+      "corner_rms_px": 0.9418406464782748,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5307559683468741,
+        "median_rms_px": 0.8340705812132587,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.05515259506539957,
+        "turn_deg": 0.05431335291156131,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342953940186,
+      "position_error_mm": 3.314469445882433,
+      "orientation_error_deg": 0.3370627715888266,
+      "corner_rms_px": 1.165080669335476,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8390461289961247,
+        "median_rms_px": 0.8390461289961247,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.03656004141312569,
+        "turn_deg": 0.030735807853944745,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749342987298340,
+      "position_error_mm": 3.0564495640148994,
+      "orientation_error_deg": 0.30465584927921413,
+      "corner_rms_px": 0.9538548029150921,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5452154826653338,
+        "median_rms_px": 0.8419066638278419,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.03054813519287601,
+        "turn_deg": 0.03174297054840069,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343020655518,
+      "position_error_mm": 3.4742355004245495,
+      "orientation_error_deg": 0.3479830527080607,
+      "corner_rms_px": 1.1163114679020463,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7678741970595009,
+        "median_rms_px": 0.838346542160552,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.048768153765177694,
+        "turn_deg": 0.04846771450382662,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343054012451,
+      "position_error_mm": 3.1294954296553947,
+      "orientation_error_deg": 0.3110415345237713,
+      "corner_rms_px": 0.9100774717959,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5198219478429498,
+        "median_rms_px": 0.8373226554763583,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.027277709000015894,
+        "turn_deg": 0.03966104525812523,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343087369629,
+      "position_error_mm": 3.1077751381150662,
+      "orientation_error_deg": 0.3114774414937694,
+      "corner_rms_px": 1.224004105165777,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8884106257891662,
+        "median_rms_px": 0.8376640787232298,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.003634453369857288,
+        "turn_deg": 0.00919985630716728,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343120726807,
+      "position_error_mm": 3.1176192835587333,
+      "orientation_error_deg": 0.3119330062083527,
+      "corner_rms_px": 1.1818835315721175,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8537184368429933,
+        "median_rms_px": 0.8368859486772982,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.003498851374915164,
+        "turn_deg": 0.009703666390779292,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343154083740,
+      "position_error_mm": 3.0681803843247484,
+      "orientation_error_deg": 0.30314311328380283,
+      "corner_rms_px": 1.1855075841862437,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8609562388398387,
+        "median_rms_px": 0.8442250193529596,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.010467270208709115,
+        "turn_deg": 0.007302951007169735,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343187440918,
+      "position_error_mm": 3.098549443003336,
+      "orientation_error_deg": 0.30565694075855204,
+      "corner_rms_px": 1.1737693230507822,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8726055538277168,
+        "median_rms_px": 0.8450300278525135,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.01935339415208389,
+        "turn_deg": 0.004949459924145644,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343220798096,
+      "position_error_mm": 3.692688376542565,
+      "orientation_error_deg": 0.3789205403695484,
+      "corner_rms_px": 1.217420002402635,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.876416808916237,
+        "median_rms_px": 0.8494945948077436,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.06579585429074927,
+        "turn_deg": 0.07222933355861719,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343254155273,
+      "position_error_mm": 3.7417781634417997,
+      "orientation_error_deg": 0.3907514153760356,
+      "corner_rms_px": 1.3073687458960994,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9797764136176068,
+        "median_rms_px": 0.8545852663388731,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.008207993842640924,
+        "turn_deg": 0.010705921674636302,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343287512207,
+      "position_error_mm": 4.005211755546363,
+      "orientation_error_deg": 0.42113663936082973,
+      "corner_rms_px": 1.157319466066305,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8467329903483028,
+        "median_rms_px": 0.8519652770130408,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.04438963070960021,
+        "turn_deg": 0.03324806632270844,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343320869385,
+      "position_error_mm": 3.9975561808759505,
+      "orientation_error_deg": 0.4207866577591829,
+      "corner_rms_px": 1.1438131449199953,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8007587984276545,
+        "median_rms_px": 0.8495362144905734,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.014487288149402342,
+        "turn_deg": 0.009508590681820786,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343354226563,
+      "position_error_mm": 4.227139578431022,
+      "orientation_error_deg": 0.4457121808103283,
+      "corner_rms_px": 1.1422690409706988,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.772769302584941,
+        "median_rms_px": 0.8432939587877619,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.01273521786365026,
+        "turn_deg": 0.02726315662327849,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343387583496,
+      "position_error_mm": 3.7782448864655795,
+      "orientation_error_deg": 0.39474773895121085,
+      "corner_rms_px": 0.8979142401756094,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.529025385288274,
+        "median_rms_px": 0.8452237030186266,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.031452436083299465,
+        "turn_deg": 0.05481895857006485,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343420940674,
+      "position_error_mm": 3.7279109287463355,
+      "orientation_error_deg": 0.3891376152044352,
+      "corner_rms_px": 1.1767169544529315,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8435599635121007,
+        "median_rms_px": 0.8455360702611662,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.00494264452987915,
+        "turn_deg": 0.012790519426923046,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343454297852,
+      "position_error_mm": 3.314736469120698,
+      "orientation_error_deg": 0.335694027486017,
+      "corner_rms_px": 0.934988546535413,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.522434555100414,
+        "median_rms_px": 0.8469583703034571,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.051424716296137964,
+        "turn_deg": 0.054190151902282005,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343487654785,
+      "position_error_mm": 3.130319763036405,
+      "orientation_error_deg": 0.30911234784073033,
+      "corner_rms_px": 0.9387311806349055,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5436168255386755,
+        "median_rms_px": 0.8067652958269743,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.033787453392361826,
+        "turn_deg": 0.025668057543696377,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343521011963,
+      "position_error_mm": 3.072595927069858,
+      "orientation_error_deg": 0.3076108323133271,
+      "corner_rms_px": 1.2183604083758013,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8974104971505772,
+        "median_rms_px": 0.8076888252820301,
+        "evaluations": 3,
+        "converged": true,
+        "shift_mm": 0.006030973675362808,
+        "turn_deg": 0.0039087752977457315,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343554368896,
+      "position_error_mm": 3.0554815523325756,
+      "orientation_error_deg": 0.30889392019306205,
+      "corner_rms_px": 1.2778146002472692,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9609189265498191,
+        "median_rms_px": 0.8089189595858916,
+        "evaluations": 3,
+        "converged": true,
+        "shift_mm": 0.003225784186932698,
+        "turn_deg": 0.002006815251026975,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343587726074,
+      "position_error_mm": 3.0029390445702675,
+      "orientation_error_deg": 0.298553624751126,
+      "corner_rms_px": 1.1351916098566508,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8135610426731663,
+        "median_rms_px": 0.8078839734196459,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.009007394486478288,
+        "turn_deg": 0.00967517663789605,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343621083252,
+      "position_error_mm": 3.1782221014667815,
+      "orientation_error_deg": 0.3186113560838501,
+      "corner_rms_px": 1.2239863806501434,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9248060496140753,
+        "median_rms_px": 0.814037463651444,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.032305410897867794,
+        "turn_deg": 0.0212648699040205,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343654440186,
+      "position_error_mm": 3.3091190793881484,
+      "orientation_error_deg": 0.33394775945290983,
+      "corner_rms_px": 1.145087735323643,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7846329880217189,
+        "median_rms_px": 0.8139604247812827,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.014987986064660995,
+        "turn_deg": 0.019730650247581503,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343687797363,
+      "position_error_mm": 3.69221384600868,
+      "orientation_error_deg": 0.38130990059559977,
+      "corner_rms_px": 1.1867329843911656,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8616955927198444,
+        "median_rms_px": 0.8427132862704986,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.021286606423665387,
+        "turn_deg": 0.0477600729639156,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343721154541,
+      "position_error_mm": 3.734506958441994,
+      "orientation_error_deg": 0.3856963693767921,
+      "corner_rms_px": 1.2127638431951548,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8747481335055807,
+        "median_rms_px": 0.860965955233935,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.0017376256648217597,
+        "turn_deg": 0.004686977510003771,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343754511475,
+      "position_error_mm": 4.151572361008218,
+      "orientation_error_deg": 0.44061148070958983,
+      "corner_rms_px": 1.2560800627349051,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9201091046504566,
+        "median_rms_px": 0.8710693362636741,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.04474220220221479,
+        "turn_deg": 0.053983648301667006,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343787868652,
+      "position_error_mm": 4.460803461222996,
+      "orientation_error_deg": 0.4736507745138748,
+      "corner_rms_px": 1.157934973672653,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8123108318726309,
+        "median_rms_px": 0.8667891248202361,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.020818533931658133,
+        "turn_deg": 0.03764220733933721,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343821225586,
+      "position_error_mm": 4.182754420207093,
+      "orientation_error_deg": 0.44040004040561204,
+      "corner_rms_px": 1.1661482057250123,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8287845352548439,
+        "median_rms_px": 0.8560826793386745,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.033404909907949386,
+        "turn_deg": 0.03417249682929968,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343854582764,
+      "position_error_mm": 4.07837383049952,
+      "orientation_error_deg": 0.4275382290177183,
+      "corner_rms_px": 1.1889939199247455,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8389290148914951,
+        "median_rms_px": 0.8389290148914951,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.011983993258531982,
+        "turn_deg": 0.017408022553640233,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343887939941,
+      "position_error_mm": 4.082682122623046,
+      "orientation_error_deg": 0.42783196455993133,
+      "corner_rms_px": 1.1632632994189134,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8129438990422494,
+        "median_rms_px": 0.8398422747945762,
+        "evaluations": 3,
+        "converged": true,
+        "shift_mm": 0.012376395603980524,
+        "turn_deg": 0.0024279004833445313,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343921296875,
+      "position_error_mm": 3.9111291339753693,
+      "orientation_error_deg": 0.4074334474032143,
+      "corner_rms_px": 1.1772215983239247,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8478673851598784,
+        "median_rms_px": 0.8410415359345905,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.022528871029799967,
+        "turn_deg": 0.021777430645834806,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343954654053,
+      "position_error_mm": 3.8183250387484775,
+      "orientation_error_deg": 0.39810402716495397,
+      "corner_rms_px": 1.1934824858983724,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8546162909340224,
+        "median_rms_px": 0.8487845418795729,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.0022847632310992313,
+        "turn_deg": 0.009888662025425748,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749343988011230,
+      "position_error_mm": 3.8296361150035456,
+      "orientation_error_deg": 0.4006888114558208,
+      "corner_rms_px": 1.1682506207165655,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8399827820710899,
+        "median_rms_px": 0.8420405284966523,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.012798276449657003,
+        "turn_deg": 0.007809264486242243,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344021368164,
+      "position_error_mm": 3.4050732013078484,
+      "orientation_error_deg": 0.3445828547625823,
+      "corner_rms_px": 0.9476186674980985,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5382327196615683,
+        "median_rms_px": 0.8446537202860855,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.03965475372900918,
+        "turn_deg": 0.05466738116111209,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344054725098,
+      "position_error_mm": 3.38006813418517,
+      "orientation_error_deg": 0.34253740067227634,
+      "corner_rms_px": 1.125446698343835,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7548306346020518,
+        "median_rms_px": 0.835504445134824,
+        "evaluations": 3,
+        "converged": true,
+        "shift_mm": 0.011338246513366424,
+        "turn_deg": 0.003875945046549858,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344088082275,
+      "position_error_mm": 3.273370946323639,
+      "orientation_error_deg": 0.3291356516511968,
+      "corner_rms_px": 1.1655127657301678,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8282152037602942,
+        "median_rms_px": 0.8354786346940593,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.009742580528807403,
+        "turn_deg": 0.01811115816851553,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344121439209,
+      "position_error_mm": 2.9326852040627394,
+      "orientation_error_deg": 0.2837258717561801,
+      "corner_rms_px": 0.8990117065651653,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5035820734336205,
+        "median_rms_px": 0.8315065734096243,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.035932496722434606,
+        "turn_deg": 0.0445766417046242,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344154796143,
+      "position_error_mm": 2.934430748600119,
+      "orientation_error_deg": 0.28822888098999494,
+      "corner_rms_px": 1.1495012720687785,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8460771459979074,
+        "median_rms_px": 0.8319951214255404,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.01718060350264445,
+        "turn_deg": 0.008428298634960706,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344188153076,
+      "position_error_mm": 3.0186976238551604,
+      "orientation_error_deg": 0.29734460164671794,
+      "corner_rms_px": 1.2134438104238887,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8960488411006929,
+        "median_rms_px": 0.8436373498051641,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.006503068048387763,
+        "turn_deg": 0.010855048451435392,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344221510254,
+      "position_error_mm": 2.916182516731935,
+      "orientation_error_deg": 0.28266427446047127,
+      "corner_rms_px": 1.1859912188025838,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8433938016483086,
+        "median_rms_px": 0.8433938016483086,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.01928980224374745,
+        "turn_deg": 0.018833186324499963,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344254867188,
+      "position_error_mm": 3.022525624355522,
+      "orientation_error_deg": 0.3007709625450428,
+      "corner_rms_px": 1.1594096054096843,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8100707324969212,
+        "median_rms_px": 0.8297646847821498,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.009069546604480484,
+        "turn_deg": 0.012980326255923828,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344288224121,
+      "position_error_mm": 3.0880060477506577,
+      "orientation_error_deg": 0.3060264120118023,
+      "corner_rms_px": 1.2556731593791688,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9291154676772011,
+        "median_rms_px": 0.8291905162062472,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.005300249534636881,
+        "turn_deg": 0.010530285234731254,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344321581055,
+      "position_error_mm": 3.3863208054189253,
+      "orientation_error_deg": 0.34294603678759744,
+      "corner_rms_px": 1.0955528415846674,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7757497131021454,
+        "median_rms_px": 0.8278577290986281,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.034652991372416675,
+        "turn_deg": 0.03700424088124119,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344354938232,
+      "position_error_mm": 3.271764314996115,
+      "orientation_error_deg": 0.33009775710736855,
+      "corner_rms_px": 1.1679979430298852,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8361090984805404,
+        "median_rms_px": 0.8361090984805404,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.01172608161069366,
+        "turn_deg": 0.014240811117358186,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344388295166,
+      "position_error_mm": 2.8896647867803567,
+      "orientation_error_deg": 0.2847865170023856,
+      "corner_rms_px": 0.9416724481360083,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5689016555104929,
+        "median_rms_px": 0.8402650029586374,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.03456051891688785,
+        "turn_deg": 0.04654118081507569,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344421652100,
+      "position_error_mm": 3.356777271445768,
+      "orientation_error_deg": 0.3375604915453236,
+      "corner_rms_px": 1.2129956833320907,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8836627230746337,
+        "median_rms_px": 0.8389254019677698,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.03201811310327613,
+        "turn_deg": 0.05749688170923178,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344455009033,
+      "position_error_mm": 2.9001185667749403,
+      "orientation_error_deg": 0.28032922660021253,
+      "corner_rms_px": 0.9456094409884243,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5510912761257514,
+        "median_rms_px": 0.8386848609254132,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.07769170330792644,
+        "turn_deg": 0.06044595428846919,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344488365967,
+      "position_error_mm": 2.8345033351752598,
+      "orientation_error_deg": 0.26994788417745497,
+      "corner_rms_px": 1.1706961046675808,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.82739123297709,
+        "median_rms_px": 0.82739123297709,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.015594374349326399,
+        "turn_deg": 0.02175988228544461,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344521723145,
+      "position_error_mm": 3.1069430569616543,
+      "orientation_error_deg": 0.30380345723689767,
+      "corner_rms_px": 1.2074026583491946,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8544670051494612,
+        "median_rms_px": 0.8278302328477251,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.04133491942725508,
+        "turn_deg": 0.03585195074438936,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344555080078,
+      "position_error_mm": 2.9892251248532977,
+      "orientation_error_deg": 0.2929981414457744,
+      "corner_rms_px": 1.164042301664856,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8260764452500413,
+        "median_rms_px": 0.8267897734400858,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.015131973086553853,
+        "turn_deg": 0.015279399519608812,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344588437012,
+      "position_error_mm": 2.908502374294582,
+      "orientation_error_deg": 0.28289161343759744,
+      "corner_rms_px": 1.1690914011542246,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8359878383442869,
+        "median_rms_px": 0.8286698097732836,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.007787409260105044,
+        "turn_deg": 0.01208867324638009,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344621793945,
+      "position_error_mm": 3.10092876486678,
+      "orientation_error_deg": 0.3042981740161794,
+      "corner_rms_px": 1.136028333278253,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7874545158865954,
+        "median_rms_px": 0.8242883061589986,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.008383712300746287,
+        "turn_deg": 0.02251227719538522,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344655150879,
+      "position_error_mm": 3.1586150474863315,
+      "orientation_error_deg": 0.31442318885280934,
+      "corner_rms_px": 1.140654401757005,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.785991406602731,
+        "median_rms_px": 0.8242102240630289,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.006410937153591838,
+        "turn_deg": 0.00987985979314817,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344688507813,
+      "position_error_mm": 3.5598956068025926,
+      "orientation_error_deg": 0.3630393288892863,
+      "corner_rms_px": 1.1723490356052495,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8405179050392266,
+        "median_rms_px": 0.8215276369303257,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.04002844769827951,
+        "turn_deg": 0.049714889851762194,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344721864746,
+      "position_error_mm": 3.7148265282357005,
+      "orientation_error_deg": 0.38263506734334646,
+      "corner_rms_px": 1.1660876790624632,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8220398933820228,
+        "median_rms_px": 0.8215099149791169,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.02877770187615746,
+        "turn_deg": 0.02083559664284121,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344755221924,
+      "position_error_mm": 4.23504525548681,
+      "orientation_error_deg": 0.4491789317124173,
+      "corner_rms_px": 1.2230702769693949,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8762873915016143,
+        "median_rms_px": 0.8185597636780706,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.06818986998044105,
+        "turn_deg": 0.06812911952241497,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344788578857,
+      "position_error_mm": 4.318727445047331,
+      "orientation_error_deg": 0.45940493532055776,
+      "corner_rms_px": 1.189402491552041,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8381045745759534,
+        "median_rms_px": 0.8273547077992711,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.012755720168999403,
+        "turn_deg": 0.020601957515219014,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344821935791,
+      "position_error_mm": 3.592370980863242,
+      "orientation_error_deg": 0.3720922052056629,
+      "corner_rms_px": 0.9283455866579094,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5266333889138444,
+        "median_rms_px": 0.828279695762431,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.07103646681352492,
+        "turn_deg": 0.08974591226406897,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344855292725,
+      "position_error_mm": 3.5643042928005864,
+      "orientation_error_deg": 0.371267515298606,
+      "corner_rms_px": 1.1458265797122469,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.799781104932967,
+        "median_rms_px": 0.8308208647833647,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.005617953549467723,
+        "turn_deg": 0.005701564336014341,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344888649658,
+      "position_error_mm": 3.4258041098318923,
+      "orientation_error_deg": 0.35247804868637217,
+      "corner_rms_px": 1.1729066211735193,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.881870112450992,
+        "median_rms_px": 0.8312354209313416,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.0065776272554337436,
+        "turn_deg": 0.017543778428383994,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344922006592,
+      "position_error_mm": 3.5180199054361756,
+      "orientation_error_deg": 0.36467208539096013,
+      "corner_rms_px": 1.2123701499264268,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8970576862472005,
+        "median_rms_px": 0.8494804487530987,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.02536426179288757,
+        "turn_deg": 0.01700287485440867,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344955363525,
+      "position_error_mm": 3.4843020266277227,
+      "orientation_error_deg": 0.3565798210440883,
+      "corner_rms_px": 1.1565580142928773,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.82992904111877,
+        "median_rms_px": 0.8495950027520537,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.004348306407615909,
+        "turn_deg": 0.007433714332537244,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749344988720459,
+      "position_error_mm": 3.524847255189523,
+      "orientation_error_deg": 0.35697570019198094,
+      "corner_rms_px": 1.1432652158628125,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.80470574499724,
+        "median_rms_px": 0.8311599937377078,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.002436097130765161,
+        "turn_deg": 0.0052148780878389705,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345022077393,
+      "position_error_mm": 3.057264494137321,
+      "orientation_error_deg": 0.3009800189069644,
+      "corner_rms_px": 0.9467727680930165,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5588032805710847,
+        "median_rms_px": 0.8325376395115847,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.056692772735848405,
+        "turn_deg": 0.058672143967949834,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345055434570,
+      "position_error_mm": 3.1077482347247467,
+      "orientation_error_deg": 0.3077256321663882,
+      "corner_rms_px": 1.1994166344192838,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8677870941869616,
+        "median_rms_px": 0.8297462377829739,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.014735844000517568,
+        "turn_deg": 0.005707061675393803,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345088791748,
+      "position_error_mm": 3.0649206571984293,
+      "orientation_error_deg": 0.30655193837418265,
+      "corner_rms_px": 1.1736606841823312,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8359966307193198,
+        "median_rms_px": 0.8290643781659616,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.006457111447960251,
+        "turn_deg": 0.010848651624303535,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345122148682,
+      "position_error_mm": 3.3353814780300963,
+      "orientation_error_deg": 0.3308941656814681,
+      "corner_rms_px": 0.9352935519648466,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5341957875480087,
+        "median_rms_px": 0.8233960655694986,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.013926135559455441,
+        "turn_deg": 0.0317820726741681,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345155505859,
+      "position_error_mm": 3.489060892126307,
+      "orientation_error_deg": 0.3557552659219203,
+      "corner_rms_px": 1.2041635975918028,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8685874627766723,
+        "median_rms_px": 0.8272657850822313,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.006334019240741954,
+        "turn_deg": 0.02168984576807588,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345188862793,
+      "position_error_mm": 3.6674192656592304,
+      "orientation_error_deg": 0.3760542112086063,
+      "corner_rms_px": 1.1897136592616784,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8495900527978187,
+        "median_rms_px": 0.8259978575219791,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.0063609712457895675,
+        "turn_deg": 0.023651612853579584,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345222219971,
+      "position_error_mm": 3.2163462619498593,
+      "orientation_error_deg": 0.3225006931663114,
+      "corner_rms_px": 0.9338259490521945,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.532834411763563,
+        "median_rms_px": 0.8221299633413968,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.06214333752601898,
+        "turn_deg": 0.05836445220556566,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345255576904,
+      "position_error_mm": 3.270491260514698,
+      "orientation_error_deg": 0.32325529344094794,
+      "corner_rms_px": 1.1321383592615,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7949298475629006,
+        "median_rms_px": 0.7978835016871064,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.0083570397615406,
+        "turn_deg": 0.005877459637917218,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345288934082,
+      "position_error_mm": 3.32656246340231,
+      "orientation_error_deg": 0.3290009012105087,
+      "corner_rms_px": 1.1706176247775313,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8302755631381958,
+        "median_rms_px": 0.8282010213381316,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.007371159875971158,
+        "turn_deg": 0.008631536467785719,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345322291016,
+      "position_error_mm": 3.5953965567253903,
+      "orientation_error_deg": 0.36244403696035027,
+      "corner_rms_px": 1.137210088359228,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7893426491499438,
+        "median_rms_px": 0.8247852137519095,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.03597488657177908,
+        "turn_deg": 0.03348428297943197,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345355648193,
+      "position_error_mm": 3.5340378085462913,
+      "orientation_error_deg": 0.3586699388027423,
+      "corner_rms_px": 1.1756379656531497,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8526837786597826,
+        "median_rms_px": 0.8254148905505295,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.011135630529193724,
+        "turn_deg": 0.010418739432272398,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345389005127,
+      "position_error_mm": 3.3407275942099095,
+      "orientation_error_deg": 0.33521350536901723,
+      "corner_rms_px": 0.9633544781129096,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5623568065032724,
+        "median_rms_px": 0.7952762817382847,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.029508062855877572,
+        "turn_deg": 0.026300200001636423,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345422362305,
+      "position_error_mm": 3.8172568258384394,
+      "orientation_error_deg": 0.39245777058954234,
+      "corner_rms_px": 1.1837506231739328,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8342096545835344,
+        "median_rms_px": 0.8266006531027213,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.05721996208675217,
+        "turn_deg": 0.05789831267197163,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345455719238,
+      "position_error_mm": 3.655196071112471,
+      "orientation_error_deg": 0.3736752701014673,
+      "corner_rms_px": 1.1690822544050832,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8287644181780836,
+        "median_rms_px": 0.8273537359296689,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.016610316584223458,
+        "turn_deg": 0.01948038408045884,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345489076416,
+      "position_error_mm": 3.7186030551032325,
+      "orientation_error_deg": 0.3814938920114304,
+      "corner_rms_px": 1.2018531826939969,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8514537534913843,
+        "median_rms_px": 0.8277463629103933,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.024172158348324944,
+        "turn_deg": 0.009323175077108663,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345522433350,
+      "position_error_mm": 3.9619072791684675,
+      "orientation_error_deg": 0.4112724281084557,
+      "corner_rms_px": 1.1405226714340015,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8175338152058497,
+        "median_rms_px": 0.8270612899878725,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.039447721958966724,
+        "turn_deg": 0.03152107209401393,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345555790527,
+      "position_error_mm": 3.979604211670973,
+      "orientation_error_deg": 0.41577650187777476,
+      "corner_rms_px": 1.1897463333403564,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8343262728829933,
+        "median_rms_px": 0.8295613825519076,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.00365994545535039,
+        "turn_deg": 0.0052953321176791406,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345589147461,
+      "position_error_mm": 4.002405629984425,
+      "orientation_error_deg": 0.41938322959751034,
+      "corner_rms_px": 1.2316117708319105,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8899410556452279,
+        "median_rms_px": 0.832359036775332,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.011715092636336437,
+        "turn_deg": 0.011295658578617312,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345622504639,
+      "position_error_mm": 3.986751667401183,
+      "orientation_error_deg": 0.41576579702781113,
+      "corner_rms_px": 1.1177722747537548,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7511476799235555,
+        "median_rms_px": 0.8323797354253265,
+        "evaluations": 3,
+        "converged": true,
+        "shift_mm": 0.008176937571178567,
+        "turn_deg": 0.00459798558779896,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345655861572,
+      "position_error_mm": 3.822263187862797,
+      "orientation_error_deg": 0.39449821998330104,
+      "corner_rms_px": 1.110211911818894,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7585417107430157,
+        "median_rms_px": 0.8291618243382539,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.025269132368723114,
+        "turn_deg": 0.023212667862534616,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345689218506,
+      "position_error_mm": 4.001085107281295,
+      "orientation_error_deg": 0.41653266579806586,
+      "corner_rms_px": 1.1276800805535236,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.757488918225783,
+        "median_rms_px": 0.8253479130187054,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.02010151198176742,
+        "turn_deg": 0.021738217622705894,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345722575684,
+      "position_error_mm": 3.55615362121537,
+      "orientation_error_deg": 0.35944607287392083,
+      "corner_rms_px": 0.9710650966799463,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5508804840774931,
+        "median_rms_px": 0.8181349756014572,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.06750853169781466,
+        "turn_deg": 0.05514476278551903,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345755932617,
+      "position_error_mm": 3.6770703379783463,
+      "orientation_error_deg": 0.3743587423604196,
+      "corner_rms_px": 1.2082589406639495,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8454235737491738,
+        "median_rms_px": 0.8187547974579892,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.02535714082917873,
+        "turn_deg": 0.016164972756348584,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345789289795,
+      "position_error_mm": 3.5249987385090744,
+      "orientation_error_deg": 0.35678452207369354,
+      "corner_rms_px": 1.1381896904389353,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7979711091822314,
+        "median_rms_px": 0.7979711091822314,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.01569315606793666,
+        "turn_deg": 0.017250207367041193,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345822646729,
+      "position_error_mm": 3.6829033677054173,
+      "orientation_error_deg": 0.37424078511725056,
+      "corner_rms_px": 1.212728744180334,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8733945422882516,
+        "median_rms_px": 0.7966713566968516,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.009024113422673037,
+        "turn_deg": 0.018994962012780406,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345856003662,
+      "position_error_mm": 3.4937311760045113,
+      "orientation_error_deg": 0.35274807798460933,
+      "corner_rms_px": 0.9271817274940474,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5239406692930447,
+        "median_rms_px": 0.7635930568148581,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.012995813874320765,
+        "turn_deg": 0.024013125678128064,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345889360840,
+      "position_error_mm": 3.4059640929599007,
+      "orientation_error_deg": 0.3431008906759615,
+      "corner_rms_px": 1.1994617840760273,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8781125725538337,
+        "median_rms_px": 0.765394535096956,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.012213721289940294,
+        "turn_deg": 0.012190922195477306,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345922717773,
+      "position_error_mm": 3.6010372561734787,
+      "orientation_error_deg": 0.366137236343136,
+      "corner_rms_px": 1.1770450226350668,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8118689543957789,
+        "median_rms_px": 0.7978956275096604,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.014084906544472791,
+        "turn_deg": 0.022926153476833962,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345956074707,
+      "position_error_mm": 3.2013326955340555,
+      "orientation_error_deg": 0.3173582632094198,
+      "corner_rms_px": 0.8793318668979273,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5140455536946502,
+        "median_rms_px": 0.803749231579742,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.0389290404711793,
+        "turn_deg": 0.05067374304602249,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749345989431885,
+      "position_error_mm": 2.946878515490286,
+      "orientation_error_deg": 0.28767991094381135,
+      "corner_rms_px": 0.9526789729100664,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5572840578959898,
+        "median_rms_px": 0.8081797204903038,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.025300820641312952,
+        "turn_deg": 0.03057377179637855,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346022789551,
+      "position_error_mm": 3.007270240960008,
+      "orientation_error_deg": 0.29509369271163266,
+      "corner_rms_px": 0.971825225199643,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5414113643030767,
+        "median_rms_px": 0.8079918360050073,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.025928726372427005,
+        "turn_deg": 0.008361906084994727,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346056147217,
+      "position_error_mm": 2.753235696258996,
+      "orientation_error_deg": 0.2643983336977962,
+      "corner_rms_px": 1.131728613633182,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7971871353387413,
+        "median_rms_px": 0.7971871353387413,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.0406282274370122,
+        "turn_deg": 0.032011969251825985,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346089505127,
+      "position_error_mm": 2.660534625682516,
+      "orientation_error_deg": 0.2509470963421568,
+      "corner_rms_px": 1.169264159853759,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8604603786445402,
+        "median_rms_px": 0.797004378603736,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.019622295249941725,
+        "turn_deg": 0.013980548679867285,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346122862793,
+      "position_error_mm": 2.63762422385594,
+      "orientation_error_deg": 0.24524478175415207,
+      "corner_rms_px": 1.1798647027487545,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8515688860917697,
+        "median_rms_px": 0.795704470161423,
+        "evaluations": 3,
+        "converged": true,
+        "shift_mm": 0.008935749484207965,
+        "turn_deg": 0.004334575254007992,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346156220703,
+      "position_error_mm": 2.7435280159986424,
+      "orientation_error_deg": 0.26573311120028104,
+      "corner_rms_px": 1.1296818282931778,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8197426722825658,
+        "median_rms_px": 0.8185014064497216,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.022290567032650546,
+        "turn_deg": 0.01906358290628683,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346189578369,
+      "position_error_mm": 2.9225325903894217,
+      "orientation_error_deg": 0.2776689452962403,
+      "corner_rms_px": 1.3266482346875033,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 1.0075463116366408,
+        "median_rms_px": 0.8159764375011241,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.006917486336825314,
+        "turn_deg": 0.01884245253913182,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346222936035,
+      "position_error_mm": 2.8507013240762267,
+      "orientation_error_deg": 0.27205063932069323,
+      "corner_rms_px": 1.2129963554816225,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8788236663263838,
+        "median_rms_px": 0.8198443086655625,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.006119968010975199,
+        "turn_deg": 0.009903861599458849,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346256293945,
+      "position_error_mm": 2.962411673704894,
+      "orientation_error_deg": 0.28845093357885876,
+      "corner_rms_px": 0.9523049225828298,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5396169415799618,
+        "median_rms_px": 0.8151248675678465,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.009334638487244916,
+        "turn_deg": 0.01864132320166038,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346289651611,
+      "position_error_mm": 3.218376426903933,
+      "orientation_error_deg": 0.3202578662278513,
+      "corner_rms_px": 1.2021905600705074,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8873003174186265,
+        "median_rms_px": 0.8411110700634015,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.035597273784872804,
+        "turn_deg": 0.03452686155680738,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346323009521,
+      "position_error_mm": 3.088287734189556,
+      "orientation_error_deg": 0.3050841767693047,
+      "corner_rms_px": 0.9196128327079119,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5044462743990291,
+        "median_rms_px": 0.841683959513678,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.01385203624593946,
+        "turn_deg": 0.01708298458688528,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346356367188,
+      "position_error_mm": 2.8900409706515813,
+      "orientation_error_deg": 0.28277423207848496,
+      "corner_rms_px": 0.9448143885703163,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5586865378861534,
+        "median_rms_px": 0.8460185172560505,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.014088007250953827,
+        "turn_deg": 0.02433315856796171,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346389725098,
+      "position_error_mm": 2.7268678254232417,
+      "orientation_error_deg": 0.26076410536697725,
+      "corner_rms_px": 0.9367706464018821,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.519563346703184,
+        "median_rms_px": 0.8218367063333681,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.01869918275486574,
+        "turn_deg": 0.02158786448915161,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346423083008,
+      "position_error_mm": 2.676054393690515,
+      "orientation_error_deg": 0.2569601440505273,
+      "corner_rms_px": 1.1692623811737772,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8563372191493923,
+        "median_rms_px": 0.8242151307827501,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.0053639375545717705,
+        "turn_deg": 0.008447201515306847,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346456440674,
+      "position_error_mm": 2.227969164776568,
+      "orientation_error_deg": 0.1993715041292935,
+      "corner_rms_px": 0.8801567410899733,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4790234140567116,
+        "median_rms_px": 0.5620341096742604,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.0544418310306938,
+        "turn_deg": 0.05670530798064596,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346489798584,
+      "position_error_mm": 2.0726759114273485,
+      "orientation_error_deg": 0.18130597527786743,
+      "corner_rms_px": 1.207091717218215,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9126189365793027,
+        "median_rms_px": 0.5632079304313296,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.008701609450272183,
+        "turn_deg": 0.019551561921415744,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346523156250,
+      "position_error_mm": 2.103860327801667,
+      "orientation_error_deg": 0.18378789635873635,
+      "corner_rms_px": 1.1911881741817463,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8941931944443564,
+        "median_rms_px": 0.562806670166677,
+        "evaluations": 3,
+        "converged": true,
+        "shift_mm": 0.003846978068536505,
+        "turn_deg": 0.004091788740716783,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346556514160,
+      "position_error_mm": 2.3786390647073694,
+      "orientation_error_deg": 0.2162431356445833,
+      "corner_rms_px": 1.221582180095366,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9458726004504113,
+        "median_rms_px": 0.8625318500277972,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.05149560007023406,
+        "turn_deg": 0.037005716823952095,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346589872070,
+      "position_error_mm": 2.341799756175397,
+      "orientation_error_deg": 0.2130991526873952,
+      "corner_rms_px": 1.1431420391028584,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8269087554639335,
+        "median_rms_px": 0.8269087554639335,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.010189156611264995,
+        "turn_deg": 0.008877425235115727,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346623229736,
+      "position_error_mm": 2.7243373638851223,
+      "orientation_error_deg": 0.2626323625036625,
+      "corner_rms_px": 1.1738505865887592,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8402337298256253,
+        "median_rms_px": 0.8402337298256253,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.04459360251715834,
+        "turn_deg": 0.048521602157971536,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346656587646,
+      "position_error_mm": 3.1445946164355525,
+      "orientation_error_deg": 0.30983735718428224,
+      "corner_rms_px": 1.1567042499205984,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8449662094995289,
+        "median_rms_px": 0.8449662094995289,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.058728213149220616,
+        "turn_deg": 0.05157378474852438,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346689945557,
+      "position_error_mm": 3.4828910108711693,
+      "orientation_error_deg": 0.3560417944589829,
+      "corner_rms_px": 1.1481169583309654,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7809229036986077,
+        "median_rms_px": 0.8404441785640402,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.04366109414589907,
+        "turn_deg": 0.04423147632673217,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346723303467,
+      "position_error_mm": 3.012913502456906,
+      "orientation_error_deg": 0.2947995839898198,
+      "corner_rms_px": 0.9178433251444077,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.519538243581941,
+        "median_rms_px": 0.8374184013909183,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.05745469583460752,
+        "turn_deg": 0.0600449901335373,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346756661133,
+      "position_error_mm": 3.2882621557036167,
+      "orientation_error_deg": 0.32935547759767003,
+      "corner_rms_px": 0.9372246169861811,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.552978708954544,
+        "median_rms_px": 0.8352457541442987,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.028051948750210703,
+        "turn_deg": 0.03448154847738842,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346790019043,
+      "position_error_mm": 3.1824118300425877,
+      "orientation_error_deg": 0.3161144129250191,
+      "corner_rms_px": 1.1663875865410878,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8525554764879218,
+        "median_rms_px": 0.8352832224773786,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.016702606593830285,
+        "turn_deg": 0.016224780758764986,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346823376953,
+      "position_error_mm": 2.987027243504223,
+      "orientation_error_deg": 0.28998872582154867,
+      "corner_rms_px": 1.0905061705330197,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7335047638571017,
+        "median_rms_px": 0.8216508748255474,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.0271346013995228,
+        "turn_deg": 0.02626362679793507,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346856734863,
+      "position_error_mm": 3.1478389437924736,
+      "orientation_error_deg": 0.3102865845678043,
+      "corner_rms_px": 1.1907921463650264,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8683047649849123,
+        "median_rms_px": 0.8214343305438013,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.016017906604345555,
+        "turn_deg": 0.020665846256610852,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346890092773,
+      "position_error_mm": 3.249143872514691,
+      "orientation_error_deg": 0.3242757491148548,
+      "corner_rms_px": 1.1797426037884378,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.863311398944904,
+        "median_rms_px": 0.8374016372776033,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.01742350628155577,
+        "turn_deg": 0.011798810297643833,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346923450684,
+      "position_error_mm": 3.2516217432210324,
+      "orientation_error_deg": 0.3245108456209743,
+      "corner_rms_px": 1.1841258238299635,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8632531810981418,
+        "median_rms_px": 0.8455743514658652,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.005654252363734854,
+        "turn_deg": 0.016815211673963482,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346956808350,
+      "position_error_mm": 2.903889701299989,
+      "orientation_error_deg": 0.2824102781845916,
+      "corner_rms_px": 0.9269050815228121,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5343558886485398,
+        "median_rms_px": 0.7908999199983971,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.049815718082875604,
+        "turn_deg": 0.04473375397461505,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749346990166260,
+      "position_error_mm": 2.774790621430696,
+      "orientation_error_deg": 0.2666124412223322,
+      "corner_rms_px": 1.2511023056736421,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9393272466136847,
+        "median_rms_px": 0.8594386005794937,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.018366905983748027,
+        "turn_deg": 0.015956054414112446,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347023523926,
+      "position_error_mm": 3.187742723265891,
+      "orientation_error_deg": 0.31570898123492874,
+      "corner_rms_px": 1.1655263128429525,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8515967636145916,
+        "median_rms_px": 0.8537274899551515,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.025750665976674036,
+        "turn_deg": 0.05063164045714258,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347056881348,
+      "position_error_mm": 2.9316986818452397,
+      "orientation_error_deg": 0.2867413510772263,
+      "corner_rms_px": 0.9132450881621015,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.527237686026238,
+        "median_rms_px": 0.8543402044363726,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.027174093659792564,
+        "turn_deg": 0.031304870690684834,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347090239014,
+      "position_error_mm": 3.0665110312177437,
+      "orientation_error_deg": 0.30128893076037805,
+      "corner_rms_px": 1.169100494072764,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.817864991880296,
+        "median_rms_px": 0.8490230769068732,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.004850065043992737,
+        "turn_deg": 0.01573395512953894,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347123596436,
+      "position_error_mm": 2.995016117078336,
+      "orientation_error_deg": 0.29329656872495397,
+      "corner_rms_px": 0.9313072997938046,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5592402470196277,
+        "median_rms_px": 0.8508312719050077,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.013883511817484925,
+        "turn_deg": 0.011734308746801942,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347156954102,
+      "position_error_mm": 2.654151615509949,
+      "orientation_error_deg": 0.25139409698846304,
+      "corner_rms_px": 0.9665571995508966,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5641759237638915,
+        "median_rms_px": 0.8231617974214188,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.037888209586444906,
+        "turn_deg": 0.041973471412396435,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347190311523,
+      "position_error_mm": 2.642712981622633,
+      "orientation_error_deg": 0.25241370328886426,
+      "corner_rms_px": 1.1909544786516932,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.847485980762918,
+        "median_rms_px": 0.8231058768349859,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.010046235709512885,
+        "turn_deg": 0.011964989939814959,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347223669189,
+      "position_error_mm": 2.5896328436856297,
+      "orientation_error_deg": 0.23891127544653235,
+      "corner_rms_px": 1.1117412631051107,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7697270961190126,
+        "median_rms_px": 0.7697270961190126,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.020617350998071226,
+        "turn_deg": 0.02264775721892778,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347257026611,
+      "position_error_mm": 2.929283001147368,
+      "orientation_error_deg": 0.283682065843136,
+      "corner_rms_px": 1.1752952357811952,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8516810164686898,
+        "median_rms_px": 0.8154997836387878,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.03757005272984086,
+        "turn_deg": 0.042805377180105526,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347290384277,
+      "position_error_mm": 2.9539004483998443,
+      "orientation_error_deg": 0.28776891616396694,
+      "corner_rms_px": 1.1768850430280224,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8631081588180967,
+        "median_rms_px": 0.8151733036067366,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.00897631297657961,
+        "turn_deg": 0.007821744929655981,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347323741699,
+      "position_error_mm": 3.0880454482156656,
+      "orientation_error_deg": 0.30393123491637125,
+      "corner_rms_px": 1.189143270367303,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8325355208872034,
+        "median_rms_px": 0.8142401965617294,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.024592276800163747,
+        "turn_deg": 0.020537972176780137,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347357099365,
+      "position_error_mm": 3.6306952634668144,
+      "orientation_error_deg": 0.37061139489638967,
+      "corner_rms_px": 1.2079189918466375,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.884231455281088,
+        "median_rms_px": 0.8277913708040933,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.055246314318979715,
+        "turn_deg": 0.0683445752726422,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347390456787,
+      "position_error_mm": 3.606125222233692,
+      "orientation_error_deg": 0.368874815275458,
+      "corner_rms_px": 1.1673877951071494,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8177219533642914,
+        "median_rms_px": 0.8293766598248515,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.007830671780460858,
+        "turn_deg": 0.008796259883681885,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347423814453,
+      "position_error_mm": 3.911750310698887,
+      "orientation_error_deg": 0.4069119339670155,
+      "corner_rms_px": 1.1332157196247157,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7921332877142346,
+        "median_rms_px": 0.8257036441403054,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.014299310634405208,
+        "turn_deg": 0.03777519627923192,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347457172119,
+      "position_error_mm": 4.248422051958847,
+      "orientation_error_deg": 0.4500570029782285,
+      "corner_rms_px": 1.239939239541636,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9045797446772111,
+        "median_rms_px": 0.829226160799207,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.03424467847782598,
+        "turn_deg": 0.04136858176093579,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347490529541,
+      "position_error_mm": 4.100976940086428,
+      "orientation_error_deg": 0.4308004428613224,
+      "corner_rms_px": 1.140499310852705,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7940725285497556,
+        "median_rms_px": 0.8244122216244384,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.008069890929157912,
+        "turn_deg": 0.016014442875150588,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347523887207,
+      "position_error_mm": 3.8206965208037764,
+      "orientation_error_deg": 0.3994837093977544,
+      "corner_rms_px": 0.9234123684406563,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5290555200138379,
+        "median_rms_px": 0.8296040669042712,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.007036648038723699,
+        "turn_deg": 0.04074180696861294,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347557244629,
+      "position_error_mm": 3.8655214111886957,
+      "orientation_error_deg": 0.3994209105311801,
+      "corner_rms_px": 1.1816608524158323,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8551450093866654,
+        "median_rms_px": 0.8337348304045675,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.02103307951956095,
+        "turn_deg": 0.007678769554103515,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347590602295,
+      "position_error_mm": 3.87878672416154,
+      "orientation_error_deg": 0.40471351759119184,
+      "corner_rms_px": 1.1758606254737967,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8422893593254555,
+        "median_rms_px": 0.8339584034655688,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.005630210998904318,
+        "turn_deg": 0.012244891069170037,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347623959717,
+      "position_error_mm": 3.8201331330002617,
+      "orientation_error_deg": 0.39449621914832483,
+      "corner_rms_px": 1.1706319022960907,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8045313751129503,
+        "median_rms_px": 0.8208537230681952,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.02325865459485406,
+        "turn_deg": 0.009851839395044169,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347657317383,
+      "position_error_mm": 3.722824016284634,
+      "orientation_error_deg": 0.38302420400840875,
+      "corner_rms_px": 1.1907484172816931,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8483070281647287,
+        "median_rms_px": 0.8206989463939871,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.018571382427698156,
+        "turn_deg": 0.016704834903237913,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347690674805,
+      "position_error_mm": 3.53979170293094,
+      "orientation_error_deg": 0.3641493094214532,
+      "corner_rms_px": 1.1491973694560558,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8270142812749828,
+        "median_rms_px": 0.8270142812749828,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.023189694099535054,
+        "turn_deg": 0.020602098085688657,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347724032471,
+      "position_error_mm": 3.020252200291731,
+      "orientation_error_deg": 0.2970653497586658,
+      "corner_rms_px": 0.8805822034313938,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4698496476427324,
+        "median_rms_px": 0.8347136921968712,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.03550994184771076,
+        "turn_deg": 0.06804665282034143,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347757389893,
+      "position_error_mm": 3.0512135904468574,
+      "orientation_error_deg": 0.3067946486879909,
+      "corner_rms_px": 1.2738948871200506,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9617811686369785,
+        "median_rms_px": 0.8343929142568033,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.007375290790771087,
+        "turn_deg": 0.006120411310826749,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347790747559,
+      "position_error_mm": 2.8414697809856495,
+      "orientation_error_deg": 0.27966997161207274,
+      "corner_rms_px": 0.9330027952253741,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5711717281883982,
+        "median_rms_px": 0.8356578774826305,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.02256655884722229,
+        "turn_deg": 0.02699509523186564,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347824104980,
+      "position_error_mm": 3.0966942482881077,
+      "orientation_error_deg": 0.3073804183353315,
+      "corner_rms_px": 1.1365776090771074,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8294337535534131,
+        "median_rms_px": 0.8319958647802262,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.02388058885886571,
+        "turn_deg": 0.03165106279346739,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347857462646,
+      "position_error_mm": 2.850908366854023,
+      "orientation_error_deg": 0.27689189943594755,
+      "corner_rms_px": 0.9610943058775949,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5525979416243151,
+        "median_rms_px": 0.830498606985132,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.03127186908703918,
+        "turn_deg": 0.031249372728280166,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347890820068,
+      "position_error_mm": 2.8240420644811555,
+      "orientation_error_deg": 0.27654194734935655,
+      "corner_rms_px": 1.1774764100590072,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8397829988251289,
+        "median_rms_px": 0.8306814009526998,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.008599554867958322,
+        "turn_deg": 0.018823999268704483,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347924177734,
+      "position_error_mm": 2.4051640533483467,
+      "orientation_error_deg": 0.22817520728992793,
+      "corner_rms_px": 0.895845895631881,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.49147160783908284,
+        "median_rms_px": 0.8384904022000891,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.02500365205900918,
+        "turn_deg": 0.05169516416552271,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347957535156,
+      "position_error_mm": 2.5993121341436023,
+      "orientation_error_deg": 0.24571951517624852,
+      "corner_rms_px": 1.2508563478016823,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9281149602229584,
+        "median_rms_px": 0.8366449562546605,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.026233513772378644,
+        "turn_deg": 0.027347748466951403,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749347990892822,
+      "position_error_mm": 2.78224566490246,
+      "orientation_error_deg": 0.27113174994344386,
+      "corner_rms_px": 1.1374926459999435,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8097084425273233,
+        "median_rms_px": 0.8097084425273233,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.007454952680920183,
+        "turn_deg": 0.024503151731075454,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348024249756,
+      "position_error_mm": 3.1678550249060975,
+      "orientation_error_deg": 0.3184968752352537,
+      "corner_rms_px": 1.1108770830222037,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7624995359797742,
+        "median_rms_px": 0.8036428353345012,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.026467435646408285,
+        "turn_deg": 0.05267242405086731,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348057606689,
+      "position_error_mm": 2.6833539229628145,
+      "orientation_error_deg": 0.25914524127550004,
+      "corner_rms_px": 0.9298796082910744,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5406567043524212,
+        "median_rms_px": 0.7672250699662041,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.038961485464370275,
+        "turn_deg": 0.05936856095844928,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348090963623,
+      "position_error_mm": 2.975789545954697,
+      "orientation_error_deg": 0.2885169181398879,
+      "corner_rms_px": 1.219625917863085,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9259160846900367,
+        "median_rms_px": 0.805754890485505,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.03133680992447216,
+        "turn_deg": 0.0333399344682966,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348124320313,
+      "position_error_mm": 2.716790238844107,
+      "orientation_error_deg": 0.2616685771653143,
+      "corner_rms_px": 0.9407881048233632,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5596518382831756,
+        "median_rms_px": 0.7685827023997676,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.017734936140396104,
+        "turn_deg": 0.030588276077609087,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348157677246,
+      "position_error_mm": 2.48582638515436,
+      "orientation_error_deg": 0.22986826412223973,
+      "corner_rms_px": 0.9261815196815079,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5216060014719778,
+        "median_rms_px": 0.7695476467795818,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.031136933118035403,
+        "turn_deg": 0.03162505043940169,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348191034180,
+      "position_error_mm": 2.1103440296277443,
+      "orientation_error_deg": 0.18190759775923462,
+      "corner_rms_px": 0.9563983499685116,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5641707077211299,
+        "median_rms_px": 0.5641707077211299,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.05411635874946089,
+        "turn_deg": 0.04981315808580621,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348224391113,
+      "position_error_mm": 2.6985321014443717,
+      "orientation_error_deg": 0.2533924483231888,
+      "corner_rms_px": 1.217337472667884,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8937215853898528,
+        "median_rms_px": 0.7641985894848171,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.056477977734762284,
+        "turn_deg": 0.07567998950718867,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348257748047,
+      "position_error_mm": 2.1194963302550485,
+      "orientation_error_deg": 0.18468278763388205,
+      "corner_rms_px": 0.9222671390136159,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5486379779971688,
+        "median_rms_px": 0.5627517980248461,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.06738995800262322,
+        "turn_deg": 0.07216982085077873,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348291104736,
+      "position_error_mm": 2.0496008787044677,
+      "orientation_error_deg": 0.17702400338244215,
+      "corner_rms_px": 1.2204443031240537,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9226694807796356,
+        "median_rms_px": 0.5642826595141408,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.02300474410004081,
+        "turn_deg": 0.01501473248778106,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348324461670,
+      "position_error_mm": 2.1966767095877,
+      "orientation_error_deg": 0.19393271097903855,
+      "corner_rms_px": 1.2301693694282312,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9023078365277203,
+        "median_rms_px": 0.5639042753072128,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.024014281869270227,
+        "turn_deg": 0.018845279075661785,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348357818604,
+      "position_error_mm": 2.7430920475551304,
+      "orientation_error_deg": 0.2592510524938233,
+      "corner_rms_px": 1.2387512828390648,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9335757341458754,
+        "median_rms_px": 0.8947154922178449,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.059408931421577986,
+        "turn_deg": 0.0678170436651233,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348391175293,
+      "position_error_mm": 2.6109956005521546,
+      "orientation_error_deg": 0.2471989856027645,
+      "corner_rms_px": 1.1913607448214336,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8979775265359268,
+        "median_rms_px": 0.8951911470435505,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.026751343630979075,
+        "turn_deg": 0.016834940423181097,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348424532227,
+      "position_error_mm": 2.957859606583256,
+      "orientation_error_deg": 0.2902341942254574,
+      "corner_rms_px": 1.109437976476553,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7767235122439398,
+        "median_rms_px": 0.8909971454420723,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.027068034818210594,
+        "turn_deg": 0.043345822007047057,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348457889160,
+      "position_error_mm": 3.3849774079652293,
+      "orientation_error_deg": 0.34498527499462234,
+      "corner_rms_px": 1.1335333918816155,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7704715569054453,
+        "median_rms_px": 0.885786207584646,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.0346031715983549,
+        "turn_deg": 0.05435479864431814,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348491245850,
+      "position_error_mm": 3.804261438532417,
+      "orientation_error_deg": 0.3971242061081357,
+      "corner_rms_px": 1.2045017650648213,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8865934058810064,
+        "median_rms_px": 0.8865934058810064,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.06313908927045529,
+        "turn_deg": 0.053912044092102464,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348524602783,
+      "position_error_mm": 3.7490860559383132,
+      "orientation_error_deg": 0.389798244276069,
+      "corner_rms_px": 1.1532300376835167,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7894903033571953,
+        "median_rms_px": 0.8870131733848531,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.004528684995609923,
+        "turn_deg": 0.010463037466522487,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348557959717,
+      "position_error_mm": 3.976975019027138,
+      "orientation_error_deg": 0.413234796182858,
+      "corner_rms_px": 1.1550429629905092,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8000005024684681,
+        "median_rms_px": 0.8829096861300729,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.01603740791298408,
+        "turn_deg": 0.02758986485379838,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348591316406,
+      "position_error_mm": 3.882219228502016,
+      "orientation_error_deg": 0.4020346990733388,
+      "corner_rms_px": 1.1680383333239952,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8465894430915532,
+        "median_rms_px": 0.8465894430915532,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.021646881031529702,
+        "turn_deg": 0.011636239376128388,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348624673340,
+      "position_error_mm": 3.8454826182817117,
+      "orientation_error_deg": 0.39726850709410677,
+      "corner_rms_px": 1.1934444935932327,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8458556107025552,
+        "median_rms_px": 0.8453959817228267,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.017340171483181514,
+        "turn_deg": 0.005303371817081082,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348658030029,
+      "position_error_mm": 3.7778741428831504,
+      "orientation_error_deg": 0.38733162865473125,
+      "corner_rms_px": 1.182671681096837,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8350178134416854,
+        "median_rms_px": 0.8350178134416854,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.0154638582709136,
+        "turn_deg": 0.01068773194315441,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348691386963,
+      "position_error_mm": 3.962436593243781,
+      "orientation_error_deg": 0.4173832402462184,
+      "corner_rms_px": 1.1819632875265986,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8561975470160774,
+        "median_rms_px": 0.8341706599756343,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.025375665516426615,
+        "turn_deg": 0.024618532352490674,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348724743896,
+      "position_error_mm": 4.056500203678123,
+      "orientation_error_deg": 0.42295409713738524,
+      "corner_rms_px": 1.2433248115594944,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9121462716931582,
+        "median_rms_px": 0.8434835301526086,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.014493384541860284,
+        "turn_deg": 0.009666954209618822,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348758100586,
+      "position_error_mm": 4.087543003012036,
+      "orientation_error_deg": 0.427285195053477,
+      "corner_rms_px": 1.12460503442732,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7717647243387081,
+        "median_rms_px": 0.8432531670187212,
+        "evaluations": 3,
+        "converged": true,
+        "shift_mm": 0.007881342553028765,
+        "turn_deg": 0.0038848256437564494,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348791457520,
+      "position_error_mm": 3.511548575782786,
+      "orientation_error_deg": 0.3607561392371958,
+      "corner_rms_px": 0.879522814406507,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.47986975759716527,
+        "median_rms_px": 0.8367687760667606,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.04918815182141304,
+        "turn_deg": 0.07015698091711829,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348824814209,
+      "position_error_mm": 3.508771801001476,
+      "orientation_error_deg": 0.3553899232613178,
+      "corner_rms_px": 1.1851740449402333,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8422449388627457,
+        "median_rms_px": 0.8422449388627457,
+        "evaluations": 3,
+        "converged": true,
+        "shift_mm": 0.013118306678924734,
+        "turn_deg": 0.003500430927153027,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348858171143,
+      "position_error_mm": 3.184910122081552,
+      "orientation_error_deg": 0.3188735049731592,
+      "corner_rms_px": 0.9436028032239252,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.550998363897766,
+        "median_rms_px": 0.8475688572608812,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.03776654555103489,
+        "turn_deg": 0.03921876884973419,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348891527832,
+      "position_error_mm": 3.4795852062255146,
+      "orientation_error_deg": 0.3524397482409833,
+      "corner_rms_px": 1.210946016477876,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8692723235983013,
+        "median_rms_px": 0.8443269508137584,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.029502873951639832,
+        "turn_deg": 0.036460126353487596,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348924884766,
+      "position_error_mm": 3.5706649873182195,
+      "orientation_error_deg": 0.3613664162267758,
+      "corner_rms_px": 1.1747818269531483,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8453334767771544,
+        "median_rms_px": 0.8441285029137123,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.014959465848697336,
+        "turn_deg": 0.010720563006842043,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348958241455,
+      "position_error_mm": 3.5578004816831164,
+      "orientation_error_deg": 0.3652684684889361,
+      "corner_rms_px": 1.1592044281740268,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.799817491572169,
+        "median_rms_px": 0.844270334588896,
+        "evaluations": 3,
+        "converged": true,
+        "shift_mm": 0.004146552788102168,
+        "turn_deg": 0.0029220280499105303,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749348991598389,
+      "position_error_mm": 3.541247308778647,
+      "orientation_error_deg": 0.3587699730186822,
+      "corner_rms_px": 1.1915587436482664,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8598915422943852,
+        "median_rms_px": 0.8432167756393333,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.009540163241505422,
+        "turn_deg": 0.01261627088654757,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349024955811,
+      "position_error_mm": 2.9617390335091787,
+      "orientation_error_deg": 0.2932777375400186,
+      "corner_rms_px": 0.9161089654887601,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5516071918271432,
+        "median_rms_px": 0.8062673257009801,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.06559316107849636,
+        "turn_deg": 0.07026777893853056,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349058313477,
+      "position_error_mm": 2.965814146826688,
+      "orientation_error_deg": 0.2916186100525918,
+      "corner_rms_px": 1.1960719855343973,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8724274094036699,
+        "median_rms_px": 0.8524607363958955,
+        "evaluations": 3,
+        "converged": true,
+        "shift_mm": 0.011156139748188396,
+        "turn_deg": 0.003931567107722681,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349091670898,
+      "position_error_mm": 3.4813414906868054,
+      "orientation_error_deg": 0.3555242060409024,
+      "corner_rms_px": 1.1491868385936856,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8182091053278857,
+        "median_rms_px": 0.8462166536406054,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.051653014948105626,
+        "turn_deg": 0.06494307944538615,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349125028320,
+      "position_error_mm": 3.127458862744668,
+      "orientation_error_deg": 0.306957875648608,
+      "corner_rms_px": 0.938524385746233,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5293519259534768,
+        "median_rms_px": 0.8220330723088554,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.04519395862295634,
+        "turn_deg": 0.04580101832297978,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349158385986,
+      "position_error_mm": 3.311346663036475,
+      "orientation_error_deg": 0.3332629729612232,
+      "corner_rms_px": 0.9660042141048791,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5722567173802809,
+        "median_rms_px": 0.8181630377119136,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.022566528597349908,
+        "turn_deg": 0.02197813582048816,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349191743652,
+      "position_error_mm": 3.027518261821969,
+      "orientation_error_deg": 0.29563871355448984,
+      "corner_rms_px": 1.1200805987981068,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.794300502134827,
+        "median_rms_px": 0.8040991286320994,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.03240442368970125,
+        "turn_deg": 0.036102420217238626,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349225101074,
+      "position_error_mm": 2.886483416859482,
+      "orientation_error_deg": 0.28076292770627387,
+      "corner_rms_px": 1.1625933992179578,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8233982230898295,
+        "median_rms_px": 0.8062479936108208,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.015397590216366634,
+        "turn_deg": 0.016358219700811163,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349258458740,
+      "position_error_mm": 2.7784469379450543,
+      "orientation_error_deg": 0.2675751178666813,
+      "corner_rms_px": 1.1954855336639925,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8857864565712801,
+        "median_rms_px": 0.8259661714122906,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.012823170544510366,
+        "turn_deg": 0.015816991817925636,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349291816162,
+      "position_error_mm": 2.701223122928194,
+      "orientation_error_deg": 0.26343215966058653,
+      "corner_rms_px": 1.1570443009490137,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8418351830661869,
+        "median_rms_px": 0.8278426382757712,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.005363953552581542,
+        "turn_deg": 0.010320318733337925,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349325173828,
+      "position_error_mm": 3.102614788617041,
+      "orientation_error_deg": 0.3109416659192564,
+      "corner_rms_px": 1.136599263215596,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8199144459353416,
+        "median_rms_px": 0.8210600216581445,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.028665568343957937,
+        "turn_deg": 0.05333253478721552,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349358531250,
+      "position_error_mm": 3.0289997334228085,
+      "orientation_error_deg": 0.2940374668445323,
+      "corner_rms_px": 1.146264925680694,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7846165275629395,
+        "median_rms_px": 0.818603498576167,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.030163483978869123,
+        "turn_deg": 0.014042143076225354,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349391888916,
+      "position_error_mm": 3.118518519966411,
+      "orientation_error_deg": 0.31104802740702725,
+      "corner_rms_px": 1.1754565073186163,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8139955055163595,
+        "median_rms_px": 0.8139955055163595,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.02044349810594642,
+        "turn_deg": 0.01212584977167391,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349425246582,
+      "position_error_mm": 3.4755444887162286,
+      "orientation_error_deg": 0.3515384417619111,
+      "corner_rms_px": 1.1389010716283396,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8026713325078237,
+        "median_rms_px": 0.8095391118800201,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.03610229846174039,
+        "turn_deg": 0.043304836913226466,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349458604004,
+      "position_error_mm": 3.2844445069280646,
+      "orientation_error_deg": 0.3288777016526104,
+      "corner_rms_px": 0.9473892021948274,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.535286053794349,
+        "median_rms_px": 0.8129638057733307,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.015824056925575952,
+        "turn_deg": 0.022022505606711915,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349491961670,
+      "position_error_mm": 3.49990278817903,
+      "orientation_error_deg": 0.35786235859870036,
+      "corner_rms_px": 1.2195435516197994,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8814153032047777,
+        "median_rms_px": 0.8147437744964512,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.028378346636135886,
+        "turn_deg": 0.02649238200311205,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349525319336,
+      "position_error_mm": 3.5736243507362397,
+      "orientation_error_deg": 0.36219171554434,
+      "corner_rms_px": 1.1931994114481632,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8656340917772413,
+        "median_rms_px": 0.8135562211260264,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.01060703473001861,
+        "turn_deg": 0.011449197823301381,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349558676758,
+      "position_error_mm": 3.761403114784292,
+      "orientation_error_deg": 0.39013158398069786,
+      "corner_rms_px": 1.2193015430779388,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8981166781608408,
+        "median_rms_px": 0.8113636944780729,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.015288801212839634,
+        "turn_deg": 0.024674118035995094,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349592034424,
+      "position_error_mm": 3.7806596033385746,
+      "orientation_error_deg": 0.3894112273353168,
+      "corner_rms_px": 1.1566401452746673,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8030309917487902,
+        "median_rms_px": 0.8072033382791319,
+        "evaluations": 3,
+        "converged": true,
+        "shift_mm": 0.016968032053557368,
+        "turn_deg": 0.003019486589816175,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349625392090,
+      "position_error_mm": 3.85640305366559,
+      "orientation_error_deg": 0.3999810340166978,
+      "corner_rms_px": 1.179955989902487,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8431834098763357,
+        "median_rms_px": 0.8060838514870927,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.0070672162115215376,
+        "turn_deg": 0.012252911202580955,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349658749512,
+      "position_error_mm": 3.954283113137425,
+      "orientation_error_deg": 0.40839894348062783,
+      "corner_rms_px": 1.1556732054487235,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7985460877226414,
+        "median_rms_px": 0.8054767730190019,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.012879768897508782,
+        "turn_deg": 0.01280128061961011,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349692107178,
+      "position_error_mm": 4.04033783240027,
+      "orientation_error_deg": 0.42119049777140727,
+      "corner_rms_px": 1.227675913384893,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8655081086804749,
+        "median_rms_px": 0.8413289251431281,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.017550865852176387,
+        "turn_deg": 0.016020084760777837,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349725464844,
+      "position_error_mm": 3.8286651779380456,
+      "orientation_error_deg": 0.39456780628169663,
+      "corner_rms_px": 0.9316601179535339,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5311250895379979,
+        "median_rms_px": 0.8448482094941292,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.024400222155532413,
+        "turn_deg": 0.027839873952902435,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349758822510,
+      "position_error_mm": 4.262916401491753,
+      "orientation_error_deg": 0.4526812467357541,
+      "corner_rms_px": 1.2202979191248138,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8872242565093776,
+        "median_rms_px": 0.8582986692882131,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.03778983711856757,
+        "turn_deg": 0.0568740866728463,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349792179932,
+      "position_error_mm": 3.974148982878619,
+      "orientation_error_deg": 0.41473527235419533,
+      "corner_rms_px": 0.9204060081071779,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5215941588845767,
+        "median_rms_px": 0.8455869749776033,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.02072922964217194,
+        "turn_deg": 0.03881568155374532,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349825537598,
+      "position_error_mm": 3.861664515719083,
+      "orientation_error_deg": 0.4020426519329279,
+      "corner_rms_px": 1.1360610615664348,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8053063305723087,
+        "median_rms_px": 0.8053520934106554,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.016131729112841258,
+        "turn_deg": 0.015215417895070703,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349858895264,
+      "position_error_mm": 3.34120173022962,
+      "orientation_error_deg": 0.33364607473034813,
+      "corner_rms_px": 0.9184784690591955,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5539204676807487,
+        "median_rms_px": 0.8101983780754853,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.05045369771202684,
+        "turn_deg": 0.06396117785596654,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349892252930,
+      "position_error_mm": 3.279605720261663,
+      "orientation_error_deg": 0.32750096793927214,
+      "corner_rms_px": 1.1275474655084459,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7830063042606239,
+        "median_rms_px": 0.8082109858684894,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.0028408445913032402,
+        "turn_deg": 0.014086850103292178,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349925610596,
+      "position_error_mm": 3.212787973974601,
+      "orientation_error_deg": 0.31611880585268437,
+      "corner_rms_px": 1.1373499317412858,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8142669252772782,
+        "median_rms_px": 0.8088162101555426,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.0006920767764284455,
+        "turn_deg": 0.010914305844449319,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349958968018,
+      "position_error_mm": 3.180226979188915,
+      "orientation_error_deg": 0.31586157150325644,
+      "corner_rms_px": 1.2230869580913428,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8921539523005516,
+        "median_rms_px": 0.8107732082114532,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.003783682197156346,
+        "turn_deg": 0.006898671750758234,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749349992325684,
+      "position_error_mm": 2.7180437258414427,
+      "orientation_error_deg": 0.2582129959813475,
+      "corner_rms_px": 0.9461092102776226,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5395544604105416,
+        "median_rms_px": 0.7890629428875897,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.05158651701461948,
+        "turn_deg": 0.058608383801209724,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350025683838,
+      "position_error_mm": 2.3981676929958016,
+      "orientation_error_deg": 0.2218861192096388,
+      "corner_rms_px": 0.9360612713347227,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5432458124087758,
+        "median_rms_px": 0.7912062873409754,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.04285681588933352,
+        "turn_deg": 0.03936937238062104,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350059041748,
+      "position_error_mm": 1.8745457836714512,
+      "orientation_error_deg": 0.15366978900176181,
+      "corner_rms_px": 0.9162203728438926,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5139153436091426,
+        "median_rms_px": 0.5541461428634611,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.06277855268309826,
+        "turn_deg": 0.06900560117865549,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350092399658,
+      "position_error_mm": 2.123396628853939,
+      "orientation_error_deg": 0.18214652313322205,
+      "corner_rms_px": 1.2105664109936978,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8971481165878092,
+        "median_rms_px": 0.7912881284474654,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.021740634319526723,
+        "turn_deg": 0.03049142914292048,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350125757813,
+      "position_error_mm": 2.2764032746771257,
+      "orientation_error_deg": 0.19942641757019194,
+      "corner_rms_px": 1.1876426107706308,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8508639114121215,
+        "median_rms_px": 0.7900012374550217,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.01331765045868245,
+        "turn_deg": 0.019627723712363716,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350159115723,
+      "position_error_mm": 2.5847320138213936,
+      "orientation_error_deg": 0.24044997069670326,
+      "corner_rms_px": 1.1664834732061689,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8439656626053001,
+        "median_rms_px": 0.8152861665868506,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.022334334778082353,
+        "turn_deg": 0.039201392291936726,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350192473633,
+      "position_error_mm": 2.6480116384923864,
+      "orientation_error_deg": 0.2499212920332296,
+      "corner_rms_px": 1.164562433126589,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8421521817874584,
+        "median_rms_px": 0.8421521817874584,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.022206710844933333,
+        "turn_deg": 0.018589145196618685,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350225831787,
+      "position_error_mm": 2.3609127886177523,
+      "orientation_error_deg": 0.212063912727605,
+      "corner_rms_px": 0.9190890317993207,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5445501606927183,
+        "median_rms_px": 0.846772606002686,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.030942169148430475,
+        "turn_deg": 0.038510007550632254,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350259189697,
+      "position_error_mm": 2.0554276004320378,
+      "orientation_error_deg": 0.1815480618360651,
+      "corner_rms_px": 0.9417835772675515,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5680215281973822,
+        "median_rms_px": 0.5680215281973822,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.022543986705164464,
+        "turn_deg": 0.038628165303489594,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350292547852,
+      "position_error_mm": 2.301073861632457,
+      "orientation_error_deg": 0.21013780660644293,
+      "corner_rms_px": 1.1484831339897876,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8100461570594069,
+        "median_rms_px": 0.8100461570594069,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.035089094239034634,
+        "turn_deg": 0.03244651659800671,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350325905762,
+      "position_error_mm": 2.724575091056108,
+      "orientation_error_deg": 0.2620877931425847,
+      "corner_rms_px": 1.1678388181794042,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8163930604986774,
+        "median_rms_px": 0.8163930604986774,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.03903588502062296,
+        "turn_deg": 0.055972895468726996,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350359263672,
+      "position_error_mm": 3.2901933669572374,
+      "orientation_error_deg": 0.3288089272850173,
+      "corner_rms_px": 1.1652571655712245,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8400679815409078,
+        "median_rms_px": 0.8328062946907874,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.06859365614037473,
+        "turn_deg": 0.06857280218196903,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350392621826,
+      "position_error_mm": 3.3210402545398585,
+      "orientation_error_deg": 0.3332721464078798,
+      "corner_rms_px": 1.1732589928834987,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8430523360632067,
+        "median_rms_px": 0.8334717176826834,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.004355174663417206,
+        "turn_deg": 0.004759136639806897,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350425979736,
+      "position_error_mm": 2.7838715429525402,
+      "orientation_error_deg": 0.26852735869067007,
+      "corner_rms_px": 0.8993360891440395,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4800815526624489,
+        "median_rms_px": 0.818812906575548,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.04529833819999973,
+        "turn_deg": 0.06692911390292772,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350459337891,
+      "position_error_mm": 2.876842486536927,
+      "orientation_error_deg": 0.28030974365015,
+      "corner_rms_px": 1.1144915192488172,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7588312198966046,
+        "median_rms_px": 0.8043511569327526,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.00806943226487367,
+        "turn_deg": 0.012964801947590022,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350492695801,
+      "position_error_mm": 2.9456590277844175,
+      "orientation_error_deg": 0.28772778232636514,
+      "corner_rms_px": 1.2289642071289792,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9064264441134039,
+        "median_rms_px": 0.8036542671600079,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.006596466377669707,
+        "turn_deg": 0.008921984613109626,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350526053955,
+      "position_error_mm": 3.314299439164728,
+      "orientation_error_deg": 0.33458056776848444,
+      "corner_rms_px": 1.1933698605318905,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.870595710158953,
+        "median_rms_px": 0.8141928880983896,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.032889510894611375,
+        "turn_deg": 0.04746657377283532,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350559411865,
+      "position_error_mm": 3.4742674012848105,
+      "orientation_error_deg": 0.34886745756936793,
+      "corner_rms_px": 1.172972281935936,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8091145689028697,
+        "median_rms_px": 0.8134031319308193,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.004723723215264546,
+        "turn_deg": 0.02192441637766378,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350592770020,
+      "position_error_mm": 3.512289327175359,
+      "orientation_error_deg": 0.3559868495185093,
+      "corner_rms_px": 1.166804037193521,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8269939072840711,
+        "median_rms_px": 0.8269939072840711,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.022223789040073324,
+        "turn_deg": 0.010890191011640682,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350626128174,
+      "position_error_mm": 3.6839557069216196,
+      "orientation_error_deg": 0.3852963987803808,
+      "corner_rms_px": 1.293246888266059,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9964407813465216,
+        "median_rms_px": 0.8453501184344914,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.04946097849894015,
+        "turn_deg": 0.028988338317908233,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350659486084,
+      "position_error_mm": 3.5778841186009323,
+      "orientation_error_deg": 0.366319724996917,
+      "corner_rms_px": 1.177419576727747,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8639043025342859,
+        "median_rms_px": 0.8497782268675701,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.015054141472828488,
+        "turn_deg": 0.01574089665488318,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350692844238,
+      "position_error_mm": 3.2689715746748638,
+      "orientation_error_deg": 0.3268944192791123,
+      "corner_rms_px": 0.9327785870177043,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5376316793800018,
+        "median_rms_px": 0.8323904664505948,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.032388539582560445,
+        "turn_deg": 0.039253425036665,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350726202148,
+      "position_error_mm": 3.7516206184037473,
+      "orientation_error_deg": 0.39009415293458327,
+      "corner_rms_px": 1.182334720419545,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8486138027521675,
+        "median_rms_px": 0.8486138027521675,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.05157206584443085,
+        "turn_deg": 0.0625032073368966,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350759560303,
+      "position_error_mm": 3.873249074285801,
+      "orientation_error_deg": 0.4067545513893279,
+      "corner_rms_px": 1.1687409755839426,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7933227753407818,
+        "median_rms_px": 0.8491137879935207,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.019356433163099405,
+        "turn_deg": 0.01613086398522755,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350792918457,
+      "position_error_mm": 3.3601951632055154,
+      "orientation_error_deg": 0.3434869751823348,
+      "corner_rms_px": 0.924941098123,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5820957028438057,
+        "median_rms_px": 0.8313877359299138,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.03979646030775733,
+        "turn_deg": 0.06230596866931873,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350826276367,
+      "position_error_mm": 3.408690877942633,
+      "orientation_error_deg": 0.34324717068368765,
+      "corner_rms_px": 1.2619497631454053,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.9262055608162842,
+        "median_rms_px": 0.8295452309816804,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.008407298896824409,
+        "turn_deg": 0.008110352644801111,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350859634521,
+      "position_error_mm": 3.725451440505201,
+      "orientation_error_deg": 0.39154087322674713,
+      "corner_rms_px": 1.1896345350806834,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8431470379578321,
+        "median_rms_px": 0.8431470379578321,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.041769806537326926,
+        "turn_deg": 0.04317887034743202,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350892992676,
+      "position_error_mm": 3.8339706438068166,
+      "orientation_error_deg": 0.39920930854146625,
+      "corner_rms_px": 1.1674922259142018,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8269491096803557,
+        "median_rms_px": 0.839889003935938,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.009398858506304404,
+        "turn_deg": 0.014311616443730893,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350926350586,
+      "position_error_mm": 3.2776634745319964,
+      "orientation_error_deg": 0.3292788263926679,
+      "corner_rms_px": 0.9448343086862895,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5355876831047692,
+        "median_rms_px": 0.8317631275291223,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.06556157499258777,
+        "turn_deg": 0.07181678791163579,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350959708740,
+      "position_error_mm": 3.2674248939459023,
+      "orientation_error_deg": 0.32554718205348043,
+      "corner_rms_px": 1.1473251246690157,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8101426593868446,
+        "median_rms_px": 0.8101426593868446,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.011331200661282783,
+        "turn_deg": 0.009910865157418416,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749350993066895,
+      "position_error_mm": 3.6197567323442588,
+      "orientation_error_deg": 0.37644866883970335,
+      "corner_rms_px": 1.167690986738602,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8257071559495743,
+        "median_rms_px": 0.8257071559495743,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.042250601577829366,
+        "turn_deg": 0.045808413808730714,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351026423828,
+      "position_error_mm": 3.609757183185547,
+      "orientation_error_deg": 0.3707506133971745,
+      "corner_rms_px": 1.1759185547368634,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8601421254858385,
+        "median_rms_px": 0.826289694927238,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.00797357467721059,
+        "turn_deg": 0.01057357034497283,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351059780762,
+      "position_error_mm": 3.486399885217363,
+      "orientation_error_deg": 0.35168040004886514,
+      "corner_rms_px": 1.1858958980190992,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8362753685057968,
+        "median_rms_px": 0.8264777745835467,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.034129240868203466,
+        "turn_deg": 0.022203934911717606,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351093137939,
+      "position_error_mm": 3.972952108284269,
+      "orientation_error_deg": 0.4117137737492835,
+      "corner_rms_px": 1.166244250535391,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8307405054250537,
+        "median_rms_px": 0.8298632720465409,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.039927212940795036,
+        "turn_deg": 0.06113290514026131,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351126494873,
+      "position_error_mm": 3.8983200694166955,
+      "orientation_error_deg": 0.40576115582054606,
+      "corner_rms_px": 1.149518339110699,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8024512951858495,
+        "median_rms_px": 0.8229319540083455,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.013976789214504673,
+        "turn_deg": 0.009401519705247507,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351159851807,
+      "position_error_mm": 3.624082087299738,
+      "orientation_error_deg": 0.37279260635884176,
+      "corner_rms_px": 1.1571737480601574,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8292428309095675,
+        "median_rms_px": 0.8240445803558049,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.020235185501427184,
+        "turn_deg": 0.0358443981623309,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351193208740,
+      "position_error_mm": 3.7440569944129565,
+      "orientation_error_deg": 0.38606767023360844,
+      "corner_rms_px": 1.2162248045612614,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8529680467143479,
+        "median_rms_px": 0.8277357529429453,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.015239968118106231,
+        "turn_deg": 0.014213069874080775,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351226565918,
+      "position_error_mm": 3.942386978837591,
+      "orientation_error_deg": 0.41035449158879983,
+      "corner_rms_px": 0.9338114424015194,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5115434850829332,
+        "median_rms_px": 0.8273500130932536,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.02041534340252986,
+        "turn_deg": 0.025406123290269266,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351259922852,
+      "position_error_mm": 3.95068587290679,
+      "orientation_error_deg": 0.4107527412754602,
+      "corner_rms_px": 1.1579927781587496,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8044187846549132,
+        "median_rms_px": 0.826544974806648,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.006230315151312817,
+        "turn_deg": 0.01371852881688015,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351293279785,
+      "position_error_mm": 3.8154300738764655,
+      "orientation_error_deg": 0.3936920135349247,
+      "corner_rms_px": 1.1382193719832097,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8063547054337722,
+        "median_rms_px": 0.8272547699972445,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.009083132755348519,
+        "turn_deg": 0.020571412471209645,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351326636719,
+      "position_error_mm": 3.8475890805633246,
+      "orientation_error_deg": 0.4026851079146498,
+      "corner_rms_px": 1.1582560435201956,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8087617252801871,
+        "median_rms_px": 0.8087617252801871,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.00879191620591517,
+        "turn_deg": 0.012109476856458164,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351359993652,
+      "position_error_mm": 4.03730631110328,
+      "orientation_error_deg": 0.42519891786147157,
+      "corner_rms_px": 1.225748373129119,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8793894163054715,
+        "median_rms_px": 0.8099369870400895,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.03216530158642777,
+        "turn_deg": 0.023829872319661424,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351393350830,
+      "position_error_mm": 3.880725316627119,
+      "orientation_error_deg": 0.4021028006955205,
+      "corner_rms_px": 1.1702523328023149,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8312313591291995,
+        "median_rms_px": 0.8094525645303989,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.03293419715149665,
+        "turn_deg": 0.025805957154563425,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351426707764,
+      "position_error_mm": 3.954973258152292,
+      "orientation_error_deg": 0.41073701446102584,
+      "corner_rms_px": 1.1701409432168943,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8016350253358092,
+        "median_rms_px": 0.8076481851110928,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.006194112697858696,
+        "turn_deg": 0.010244162346753606,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351460064697,
+      "position_error_mm": 3.9537501374489064,
+      "orientation_error_deg": 0.40857883339163453,
+      "corner_rms_px": 1.1656461622638055,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7763580098592516,
+        "median_rms_px": 0.8032191380926005,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.02661811763692664,
+        "turn_deg": 0.007766094981585123,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351493421631,
+      "position_error_mm": 3.408676963562449,
+      "orientation_error_deg": 0.3502241202299116,
+      "corner_rms_px": 0.898188140998708,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5366522239645191,
+        "median_rms_px": 0.8121099568496353,
+        "evaluations": 5,
+        "converged": true,
+        "shift_mm": 0.02162273962887641,
+        "turn_deg": 0.0683256222981065,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351526778564,
+      "position_error_mm": 3.779768174553067,
+      "orientation_error_deg": 0.38954530253945807,
+      "corner_rms_px": 1.191690433577705,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8494180153359295,
+        "median_rms_px": 0.8083459645143453,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.03499796036367746,
+        "turn_deg": 0.048781591041007114,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351560135498,
+      "position_error_mm": 3.801068965904425,
+      "orientation_error_deg": 0.3931100246229144,
+      "corner_rms_px": 1.1906785927854378,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8284893935393055,
+        "median_rms_px": 0.8082236432572026,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.02584010740570566,
+        "turn_deg": 0.005596496217343866,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351593492432,
+      "position_error_mm": 3.8332637643114666,
+      "orientation_error_deg": 0.3940735798741005,
+      "corner_rms_px": 1.1687208163788723,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.83111023489759,
+        "median_rms_px": 0.8255612286916677,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.022962453906572537,
+        "turn_deg": 0.012196227652540203,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351626849609,
+      "position_error_mm": 3.737610222879703,
+      "orientation_error_deg": 0.38075341975067967,
+      "corner_rms_px": 1.1925771430531569,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8749465866645184,
+        "median_rms_px": 0.8272619462040751,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.0035729388558919245,
+        "turn_deg": 0.013560284389379196,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351660206543,
+      "position_error_mm": 3.5342404804489758,
+      "orientation_error_deg": 0.3561697654602564,
+      "corner_rms_px": 1.1736999017750194,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8312589129543891,
+        "median_rms_px": 0.829071152510137,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.01998860811950258,
+        "turn_deg": 0.02528428084751984,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351693563477,
+      "position_error_mm": 3.6249957793303182,
+      "orientation_error_deg": 0.3679090447264774,
+      "corner_rms_px": 1.1684297815358953,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8228905397253734,
+        "median_rms_px": 0.829966913625232,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.019261489764807963,
+        "turn_deg": 0.013600819806862303,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351726920410,
+      "position_error_mm": 3.74591867980837,
+      "orientation_error_deg": 0.3826488074634288,
+      "corner_rms_px": 1.141746341059363,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7530972950907694,
+        "median_rms_px": 0.8265352465046304,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.012536566469453357,
+        "turn_deg": 0.019138997547254302,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351760277344,
+      "position_error_mm": 3.7742513320085305,
+      "orientation_error_deg": 0.3896369756954092,
+      "corner_rms_px": 1.1564385694671393,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7924474312115997,
+        "median_rms_px": 0.827368313481059,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.012247416037236185,
+        "turn_deg": 0.0056952289243662165,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351793634277,
+      "position_error_mm": 3.8598523842730494,
+      "orientation_error_deg": 0.3961911660496901,
+      "corner_rms_px": 0.9353257962514571,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5088202433804792,
+        "median_rms_px": 0.8226085412613972,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.017258534217642195,
+        "turn_deg": 0.009334278351870116,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351826991211,
+      "position_error_mm": 3.4448410812007397,
+      "orientation_error_deg": 0.3430585029258563,
+      "corner_rms_px": 0.9139280290369469,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5215285679371582,
+        "median_rms_px": 0.8227156520067667,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.040993665933641364,
+        "turn_deg": 0.05554430373644953,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351860348145,
+      "position_error_mm": 3.4309590838068433,
+      "orientation_error_deg": 0.34490482260243016,
+      "corner_rms_px": 1.1407868115752484,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7987532644701862,
+        "median_rms_px": 0.7987532644701862,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.0393057683744313,
+        "turn_deg": 0.0016519939832253354,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351893705078,
+      "position_error_mm": 3.01201564569714,
+      "orientation_error_deg": 0.2944662215379791,
+      "corner_rms_px": 0.9315005737527643,
+      "blocked_reason": "Image already matches the saved view but 3D pose disagrees; no return motion allowed. Re-establish a consistent desired pose from image observations.",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.5408658284995449,
+        "median_rms_px": 0.8028495532563709,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.042405835124629594,
+        "turn_deg": 0.053765296159254,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "image_stamp_ns": 1792749351927062012,
+      "position_error_mm": 3.1332753671888325,
+      "orientation_error_deg": 0.3103084214644124,
+      "corner_rms_px": 1.1969567546080024,
+      "blocked_reason": null,
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8827249048040261,
+        "median_rms_px": 0.8022720386905805,
+        "evaluations": 4,
+        "converged": true,
+        "shift_mm": 0.014783324753021233,
+        "turn_deg": 0.016701194666917038,
+        "rejection_reasons": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "schema": 1,
+  "points": {
+    "hover": {
+      "joints_rad": {
+        "shoulder_pan_joint": 0.41009923815727234,
+        "shoulder_lift_joint": -1.52634151399646,
+        "elbow_joint": 1.5925505797015589,
+        "wrist_1_joint": -1.6389109096922816,
+        "wrist_2_joint": -1.5228927771197718,
+        "wrist_3_joint": 3.551407814025879
+      },
+      "tool_pose": {
+        "translation_m": [
+          0.23044526055066078,
+          0.24409198575271046,
+          0.28347588212970753
+        ],
+        "quaternion_xyzw": [
+          -0.7050524673737782,
+          -0.7091551195448917,
+          5.229252448049657e-06,
+          0.00018613455495334645
+        ]
+      },
+      "grasp_base_m": [
+        0.23040381687236336,
+        0.2441309373784789,
+        0.13075589272035623
+      ],
+      "gripper": "empty_confirmed",
+      "recorded_at_unix_s": 1797243681.652462,
+      "model_hash": "68dfd466854f85ccb6eba81054436cf919db0ef65b380fa96f604abc002f4fac"
+    },
+    "grasp": {
+      "joints_rad": {
+        "shoulder_pan_joint": 0.39024871587753296,
+        "shoulder_lift_joint": -1.3689895582250138,
+        "elbow_joint": 1.9978259245501917,
+        "wrist_1_joint": -2.202064653436178,
+        "wrist_2_joint": -1.532555882130758,
+        "wrist_3_joint": 3.555835008621216
+      },
+      "tool_pose": {
+        "translation_m": [
+          0.2293944176983049,
+          0.23917626732560293,
+          0.16852687512059247
+        ],
+        "quaternion_xyzw": [
+          -0.7050356532488302,
+          -0.7091718311512215,
+          -3.948526341067038e-05,
+          0.00019997633017347413
+        ]
+      },
+      "grasp_base_m": [
+        0.22935960393367677,
+        0.2392278843273418,
+        0.01580688781150799
+      ],
+      "gripper": "empty_confirmed",
+      "recorded_at_unix_s": 1797244806.073001,
+      "model_hash": "68dfd466854f85ccb6eba81054436cf919db0ef65b380fa96f604abc002f4fac"
+    },
+    "lift": {
+      "joints_rad": {
+        "shoulder_pan_joint": 0.3964923918247223,
+        "shoulder_lift_joint": -1.5434362863055249,
+        "elbow_joint": 1.6337898413287562,
+        "wrist_1_joint": -1.6630155048766078,
+        "wrist_2_joint": -1.5229280630694788,
+        "wrist_3_joint": 3.538757801055908
+      },
+      "tool_pose": {
+        "translation_m": [
+          0.22936011076277282,
+          0.23918336273923144,
+          0.2784893424730236
+        ],
+        "quaternion_xyzw": [
+          -0.7050113142062523,
+          -0.7091960218076926,
+          2.4908452084374452e-05,
+          0.000221072125709834
+        ]
+      },
+      "grasp_base_m": [
+        0.2293068590664687,
+        0.23922557252361612,
+        0.12576935759026198
+      ],
+      "gripper": "close_commanded_unverified",
+      "recorded_at_unix_s": 1797247170.4712281,
+      "model_hash": "68dfd466854f85ccb6eba81054436cf919db0ef65b380fa96f604abc002f4fac"
+    },
+    "preplace": {
+      "joints_rad": {
+        "shoulder_pan_joint": 1.1251592636108398,
+        "shoulder_lift_joint": -1.9791776142516078,
+        "elbow_joint": 1.97548753419985,
+        "wrist_1_joint": -1.5691512570814048,
+        "wrist_2_joint": -1.5219863096820276,
+        "wrist_3_joint": 4.261899948120117
+      },
+      "tool_pose": {
+        "translation_m": [
+          -0.03151666542819047,
+          0.2388453399645576,
+          0.278477559270724
+        ],
+        "quaternion_xyzw": [
+          -0.7049993329953964,
+          -0.7092079298355287,
+          4.069476997623598e-05,
+          0.00022600527813576102
+        ]
+      },
+      "grasp_base_m": [
+        -0.03157438580592387,
+        0.23888519149007956,
+        0.1257575753779344
+      ],
+      "gripper": "close_commanded_unverified",
+      "recorded_at_unix_s": 1797247934.3058512,
+      "model_hash": "68dfd466854f85ccb6eba81054436cf919db0ef65b380fa96f604abc002f4fac"
+    },
+    "place": {
+      "joints_rad": {
+        "shoulder_pan_joint": 1.1201934814453125,
+        "shoulder_lift_joint": -1.9375854931273402,
+        "elbow_joint": 2.2190550009356897,
+        "wrist_1_joint": -1.8545543156065882,
+        "wrist_2_joint": -1.5240138212787073,
+        "wrist_3_joint": 4.269866466522217
+      },
+      "tool_pose": {
+        "translation_m": [
+          -0.031583026020293475,
+          0.23878592594582948,
+          0.22247360992352716
+        ],
+        "quaternion_xyzw": [
+          -0.7049281080961332,
+          -0.7092786950561619,
+          0.00010315614073226262,
+          0.00029071333830080236
+        ]
+      },
+      "grasp_base_m": [
+        -0.03166821764695407,
+        0.2388261724156295,
+        0.06975363898780307
+      ],
+      "gripper": "close_commanded_unverified",
+      "recorded_at_unix_s": 1797248970.107355,
+      "model_hash": "68dfd466854f85ccb6eba81054436cf919db0ef65b380fa96f604abc002f4fac"
+    },
+    "retreat": {
+      "joints_rad": {
+        "shoulder_pan_joint": 1.1269402503967285,
+        "shoulder_lift_joint": -1.9760600529112757,
+        "elbow_joint": 1.8732569853412073,
+        "wrist_1_joint": -1.4697953474572678,
+        "wrist_2_joint": -1.521982494984762,
+        "wrist_3_joint": 4.258891582489014
+      },
+      "tool_pose": {
+        "translation_m": [
+          -0.031568299104925424,
+          0.23878857263778475,
+          0.2999173495139714
+        ],
+        "quaternion_xyzw": [
+          -0.7049310802406841,
+          -0.7092757467904327,
+          0.00012226769823704575,
+          0.0002686562604849717
+        ]
+      },
+      "grasp_base_m": [
+        -0.03165282708072696,
+        0.23881992991300133,
+        0.14719737612560743
+      ],
+      "gripper": "empty_confirmed",
+      "recorded_at_unix_s": 1797249528.2346892,
+      "model_hash": "68dfd466854f85ccb6eba81054436cf919db0ef65b380fa96f604abc002f4fac"
+    },
+    "home": {
+      "joints_rad": {
+        "shoulder_pan_joint": 1.5705046653747559,
+        "shoulder_lift_joint": -2.0942446194090785,
+        "elbow_joint": 0.6986377874957483,
+        "wrist_1_joint": -0.5239368242076416,
+        "wrist_2_joint": -1.570505444203512,
+        "wrist_3_joint": 1.5712811946868896
+      },
+      "tool_pose": {
+        "translation_m": [
+          -0.12583785094624778,
+          0.0326795260426826,
+          0.5147913317727418
+        ],
+        "quaternion_xyzw": [
+          -0.680781102923655,
+          0.7118255763970501,
+          0.11546263273116224,
+          0.12849054102091778
+        ]
+      },
+      "grasp_base_m": [
+        -0.12191048052845128,
+        0.08450144998004247,
+        0.3711861008059281
+      ],
+      "gripper": "empty_confirmed",
+      "recorded_at_unix_s": 1797250486.0846078,
+      "model_hash": "68dfd466854f85ccb6eba81054436cf919db0ef65b380fa96f604abc002f4fac"
+    }
+  },
+  "gripper": "empty_confirmed",
+  "sequence_execution_enabled": false,
+  "reset_reason": "Camera mount removed; old teaching preserved in /home/hazem-nefzi/ros2_tp_ws/tp_data/vision/handeye/calibration_remount_20261211_20261211T161908/previous_state/teaching.json",
+  "fingerprint": "928cd95ae0945db93b9f9b03ca1abe479605013ca25291a96bf9dca18d1c9f80",
+  "events": [
+    {
+      "action": "close",
+      "time_unix_s": 1797244839.0239484,
+      "physical_result_verified": false
+    },
+    {
+      "action": "open",
+      "time_unix_s": 1797245069.55528,
+      "physical_result_verified": false
+    },
+    {
+      "action": "close",
+      "time_unix_s": 1797245563.8448977,
+      "physical_result_verified": false
+    },
+    {
+      "action": "open",
+      "time_unix_s": 1797245933.035017,
+      "physical_result_verified": false
+    },
+    {
+      "action": "close",
+      "time_unix_s": 1797246575.0118039,
+      "physical_result_verified": false
+    },
+    {
+      "action": "open",
+      "time_unix_s": 1797248999.2878573,
+      "physical_result_verified": false
+    }
+  ],
+  "carry_geometry": {
+    "schema": 1,
+    "centre_tool_m": [
+      0.05642883449003736,
+      0.0008553641535602654,
+      0.14652757829194707
+    ],
+    "quaternion_tool_xyzw": [
+      -0.0003299350491809665,
+      -0.7071990801007448,
+      0.0,
+      0.7070143932392916
+    ],
+    "height_m": 0.132,
+    "radius_m": 0.022,
+    "support_z_base_m": 0.0,
+    "nominal_radius_m": 0.02,
+    "nominal_centre_base_m": [
+      0.2299144011704158,
+      0.29562433871974536,
+      0.019999999999999997
+    ],
+    "source": "observed_axis_and_recorded_supported_grasp",
+    "calibrated_at_unix_s": 1797246580.2262468,
+    "measured_support_plane": {
+      "source": "reviewed_table_plus_measured_marker_support",
+      "marker_z_base_m": 0.006,
+      "original_marker_z_base_m": 0.010835030525562658,
+      "observations": 20,
+      "max_reprojection_rms_px": 1.051680569693573,
+      "fit_limit_px": 1.5
+    },
+    "calibration_tool_pose": {
+      "translation_m": [
+        0.2294205099356546,
+        0.23915342341471146,
+        0.16851303015739522
+      ],
+      "quaternion_xyzw": [
+        -0.705054377201762,
+        -0.7091532236128611,
+        -9.455349630695487e-06,
+        0.00017475331037778195
+      ]
+    },
+    "support_contact_policy": {
+      "schema": 1,
+      "max_depth_m": 0.0001,
+      "axis": "base_link_positive_z"
+    }
+  }
+}

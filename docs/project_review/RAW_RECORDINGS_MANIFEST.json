@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "included_in_git": false,
+  "reason": "Raw ROS recordings exceed practical normal Git limits; transfer separately from the lab",
+  "total_files": 37,
+  "total_bytes": 9163497472,
+  "recordings": [
+    {
+      "path": "tp_data/vision/handeye/check_20261106_pose01/check_20261106_pose01_0.db3",
+      "size_bytes": 208658432
+    },
+    {
+      "path": "tp_data/vision/handeye/check_20261106_pose02/check_20261106_pose02_0.db3",
+      "size_bytes": 185626624
+    },
+    {
+      "path": "tp_data/vision/handeye/check_20261106_pose03/check_20261106_pose03_0.db3",
+      "size_bytes": 182829056
+    },
+    {
+      "path": "tp_data/vision/handeye/pose_01/pose_01_0.db3",
+      "size_bytes": 215449600
+    },
+    {
+      "path": "tp_data/vision/handeye/pose_02/pose_02_0.db3",
+      "size_bytes": 296431616
+    },
+    {
+      "path": "tp_data/vision/handeye/pose_03/pose_03_0.db3",
+      "size_bytes": 224591872
+    },
+    {
+      "path": "tp_data/vision/handeye/pose_03_retry/pose_03_retry_0.db3",
+      "size_bytes": 219205632
+    },
+    {
+      "path": "tp_data/vision/handeye/pose_04/pose_04_0.db3",
+      "size_bytes": 301932544
+    },
+    {
+      "path": "tp_data/vision/handeye/pose_05/pose_05_0.db3",
+      "size_bytes": 242524160
+    },
+    {
+      "path": "tp_data/vision/handeye/pose_06/pose_06_0.db3",
+      "size_bytes": 209223680
+    },
+    {
+      "path": "tp_data/vision/handeye/pose_07/pose_07_0.db3",
+      "size_bytes": 340447232
+    },
+    {
+      "path": "tp_data/vision/handeye/pose_07_retry/pose_07_retry_0.db3",
+      "size_bytes": 236720128
+    },
+    {
+      "path": "tp_data/vision/handeye/pose_08/pose_08_0.db3",
+      "size_bytes": 225751040
+    },
+    {
+      "path": "tp_data/vision/handeye/pose_09/pose_09_0.db3",
+      "size_bytes": 264798208
+    },
+    {
+      "path": "tp_data/vision/handeye/pose_10/pose_10_0.db3",
+      "size_bytes": 263045120
+    },
+    {
+      "path": "tp_data/vision/handeye/pose_11/pose_11_0.db3",
+      "size_bytes": 253431808
+    },
+    {
+      "path": "tp_data/vision/handeye/pose_12/pose_12_0.db3",
+      "size_bytes": 244101120
+    },
+    {
+      "path": "tp_data/vision/handeye/pose_13/pose_13_0.db3",
+      "size_bytes": 230670336
+    },
+    {
+      "path": "tp_data/vision/handeye/pose_14/pose_14_0.db3",
+      "size_bytes": 242434048
+    },
+    {
+      "path": "tp_data/vision/handeye/pose_15/pose_15_0.db3",
+      "size_bytes": 312287232
+    },
+    {
+      "path": "tp_data/vision/handeye/remount_20261211/pose_01/pose_01_0.db3",
+      "size_bytes": 243646464
+    },
+    {
+      "path": "tp_data/vision/handeye/remount_20261211/pose_02/pose_02_0.db3",
+      "size_bytes": 244576256
+    },
+    {
+      "path": "tp_data/vision/handeye/remount_20261211/pose_03/pose_03_0.db3",
+      "size_bytes": 244588544
+    },
+    {
+      "path": "tp_data/vision/handeye/remount_20261211/pose_04/pose_04_0.db3",
+      "size_bytes": 243671040
+    },
+    {
+      "path": "tp_data/vision/handeye/remount_20261211/pose_05/pose_05_0.db3",
+      "size_bytes": 261222400
+    },
+    {
+      "path": "tp_data/vision/handeye/remount_20261211/pose_06/pose_06_0.db3",
+      "size_bytes": 244621312
+    },
+    {
+      "path": "tp_data/vision/handeye/remount_20261211/pose_07/pose_07_0.db3",
+      "size_bytes": 243646464
+    },
+    {
+      "path": "tp_data/vision/handeye/remount_20261211/pose_08/pose_08_0.db3",
+      "size_bytes": 272302080
+    },
+    {
+      "path": "tp_data/vision/handeye/remount_20261211/pose_09/pose_09_0.db3",
+      "size_bytes": 242712576
+    },
+    {
+      "path": "tp_data/vision/handeye/remount_20261211/pose_10/pose_10_0.db3",
+      "size_bytes": 272314368
+    },
+    {
+      "path": "tp_data/vision/handeye/remount_20261211/pose_11/pose_11_0.db3",
+      "size_bytes": 262856704
+    },
+    {
+      "path": "tp_data/vision/handeye/remount_20261211/pose_12/pose_12_0.db3",
+      "size_bytes": 273223680
+    },
+    {
+      "path": "tp_data/vision/handeye/remount_20261211/pose_13/pose_13_0.db3",
+      "size_bytes": 261214208
+    },
+    {
+      "path": "tp_data/vision/handeye/remount_20261211/pose_14/pose_14_0.db3",
+      "size_bytes": 245501952
+    },
+    {
+      "path": "tp_data/vision/handeye/remount_20261211/pose_15/pose_15_0.db3",
+      "size_bytes": 242737152
+    },
+    {
+      "path": "tp_data/vision/handeye/remount_20261211/validation_01/validation_01_0.db3",
+      "size_bytes": 244543488
+    },
+    {
+      "path": "tp_data/vision/handeye/validation_01/validation_01_0.db3",
+      "size_bytes": 219959296
+    }
+  ]
+}

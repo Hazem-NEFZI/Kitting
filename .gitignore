@@ -1,0 +1,34 @@
+# ROS/colcon generated output
+/build/
+/install/
+/log/
+**/build/
+**/install/
+**/log/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+node_modules/
+
+# Raw ROS recordings are listed in docs/project_review/RAW_RECORDINGS_MANIFEST.json.
+*.db3
+*.db3-*
+*.mcap
+*.bag
+*.log
+*.lock
+
+# Local credentials and editor/OS state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+.vscode/
+.idea/

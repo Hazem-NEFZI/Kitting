@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="500" viewBox="0 0 1280 500" role="img" aria-labelledby="title desc">
+<title id="title">NEXUS — UR3e vision-guided kitting</title><desc id="desc">A stylized three-dimensional robot arm above a worktable, camera, bottle and destination box. ROS 2 Humble, MoveIt 2, and supervised teaching.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08111f"/><stop offset="1" stop-color="#142940"/></linearGradient>
+<linearGradient id="metal" x2="1" y2=".4"><stop stop-color="#547c99"/><stop offset=".4" stop-color="#d9edf9"/><stop offset=".65" stop-color="#9bb9cd"/><stop offset="1" stop-color="#436b89"/></linearGradient>
+<linearGradient id="cyan"><stop stop-color="#9ceff2"/><stop offset="1" stop-color="#54bfe9"/></linearGradient>
+<linearGradient id="glass" x2="1" y2="1"><stop stop-color="#d6f7ff" stop-opacity=".85"/><stop offset="1" stop-color="#4a91b4" stop-opacity=".3"/></linearGradient>
+<pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#25435b" stroke-width=".6"/></pattern>
+</defs>
+<rect width="1280" height="500" rx="24" fill="url(#bg)"/><rect x="660" width="620" height="500" fill="url(#grid)" opacity=".45"/>
+<circle cx="1000" cy="240" r="190" fill="#225b75" opacity=".09"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<rect x="54" y="52" width="201" height="29" rx="14" fill="#12303c" stroke="#285368"/><circle cx="71" cy="66" r="4" fill="#67e2d6"/><text x="85" y="71" fill="#a8d7e6" font-size="11" letter-spacing="1.7">ROBOTICS / RESEARCH</text>
+<text x="49" y="170" fill="#f0f7ff" font-size="75" font-weight="bold" letter-spacing="-3">NEXUS<tspan fill="#64daea">.</tspan></text>
+<text x="54" y="216" fill="#c4d9ea" font-size="27">Vision-guided kitting.</text>
+<text x="54" y="259" fill="#8ba9bf" font-size="17">See the workspace. Teach the motion.</text>
+<text x="54" y="286" fill="#8ba9bf" font-size="17">Plan, review and measure every step.</text>
+<g font-size="12" font-weight="bold"><rect x="54" y="327" width="135" height="36" rx="8" fill="#142a40" stroke="#35536b"/><text x="73" y="350" fill="#a6eaf0">ROS 2 HUMBLE</text><rect x="201" y="327" width="107" height="36" rx="8" fill="#142a40" stroke="#35536b"/><text x="218" y="350" fill="#c1b6ff">MOVEIT 2</text><rect x="320" y="327" width="120" height="36" rx="8" fill="#142a40" stroke="#35536b"/><text x="338" y="350" fill="#d5e7f7">UR3e + D435</text></g>
+<text x="55" y="441" fill="#668ba6" font-size="11" letter-spacing="2.3">PERCEPTION  /  MEMORY  /  MOTION</text>
+</g>
+<g stroke-linejoin="round">
+<path d="m641 345 307-134 279 150-304 127Z" fill="#12293c" stroke="#2c526b"/><path d="m641 345 282 143v12L641 357Z" fill="#0b1c2b"/><path d="m923 488 304-127v13L923 500Z" fill="#1b364b"/>
+<path d="m685 341 289-118m-247 140 289-118m-245 141 289-118m-245 141 289-118m-244 140 289-118" stroke="#2a4b60" stroke-width="1"/>
+<path d="m728 307 282 145m-214-174 282 145m-214-174 282 145m-214-174 282 145" stroke="#29495e" stroke-width="1"/>
+<ellipse cx="872" cy="354" rx="61" ry="22" fill="#050e19" opacity=".55"/>
+<path d="m828 330 39-19 47 24-39 20Z" fill="#6f9bb5"/><path d="m828 330 47 25v14l-47-24Z" fill="#315d7a"/><path d="m875 355 39-20v14l-39 20Z" fill="#1c425c"/>
+<path d="M871 330V252l-73-90 76-81 101 38-23 95" fill="none" stroke="#10283d" stroke-width="44" stroke-linecap="round"/>
+<path d="M871 327V252l-73-90 76-81 101 38-23 95" fill="none" stroke="url(#metal)" stroke-width="29" stroke-linecap="round"/>
+<ellipse cx="871" cy="252" rx="22" ry="25" fill="#365f7d"/><ellipse cx="866" cy="249" rx="17" ry="20" fill="url(#cyan)"/>
+<ellipse cx="798" cy="162" rx="21" ry="24" fill="#365f7d"/><ellipse cx="793" cy="159" rx="16" ry="19" fill="url(#cyan)"/>
+<ellipse cx="874" cy="81" rx="19" ry="21" fill="#365f7d"/><ellipse cx="870" cy="78" rx="14" ry="16" fill="url(#cyan)"/>
+<ellipse cx="975" cy="119" rx="16" ry="18" fill="#b4e2f1"/>
+<path d="m931 203 32-15 30 18-32 16Z" fill="#91bbd0"/><path d="m931 203 30 19v41l-30-19Z" fill="#335d78"/><path d="m961 222 32-16v41l-32 16Z" fill="#183a55"/>
+<path d="m940 243 10 5v35l-10-5Zm27 15 10-5v35l-10 5Z" fill="#8de5ef"/>
+<path d="m992 183 21-10 26 15-21 11Z" fill="#85aac2"/><path d="m992 183 26 16v26l-26-16Z" fill="#23425e"/><path d="m1018 199 21-11v26l-21 11Z" fill="#102b43"/><ellipse cx="1005" cy="201" rx="7" ry="10" transform="rotate(-28 1005 201)" fill="#68e2ed"/>
+<path d="m1095 332 46-21 64 34-48 21Z" fill="#c19e67"/><path d="m1095 332 62 34v38l-62-34Z" fill="#8d673e"/><path d="m1157 366 48-21v38l-48 21Z" fill="#66472c"/><path d="m1105 334 36-16 51 27-35 15Z" fill="#e2c99e"/><path d="m1116 333 26-11 36 19-26 11Z" fill="#243747"/><path d="m1127 332 14-6 22 12-14 6Z" fill="#e2f3fa"/>
+<g transform="translate(984 360) rotate(-23)"><ellipse cx="26" cy="25" rx="53" ry="14" fill="#000" opacity=".22"/><rect x="-20" y="-6" width="77" height="29" rx="13" fill="url(#glass)" stroke="#a9d8e9"/><rect x="-30" y="-3" width="14" height="23" rx="4" fill="#dbe9ed"/><rect x="5" y="-5" width="25" height="27" rx="2" fill="#dbeaf2" opacity=".9"/><path d="M10 1h15M10 6h15M10 11h10" stroke="#6388a4" stroke-width="2"/></g>
+<path d="m1002 225 95 92M969 282l30 55" stroke="#67d8e7" stroke-dasharray="5 7" opacity=".5"/>
+</g>
+<text x="1005" y="467" fill="#6b91ab" font-size="10" font-family="DejaVu Sans,sans-serif" letter-spacing="1.4">SYSTEM ILLUSTRATION</text>
+</svg>

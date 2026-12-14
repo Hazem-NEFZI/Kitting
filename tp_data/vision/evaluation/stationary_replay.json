@@ -1,0 +1,1048 @@
+{
+  "robot_motion": false,
+  "source": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/tracking/20261023T100311_shared_preview_2b4b4e29/preview.json",
+  "replayed_updates": 208,
+  "samples": [
+    {
+      "image_stamp_ns": 1792749784775436523,
+      "position_error_mm": 2.238931998317221,
+      "orientation_error_deg": 0.19670434631155398
+    },
+    {
+      "image_stamp_ns": 1792749784808793945,
+      "position_error_mm": 1.9524005595819411,
+      "orientation_error_deg": 0.16282173375834516
+    },
+    {
+      "image_stamp_ns": 1792749784842151611,
+      "position_error_mm": 2.439635366901538,
+      "orientation_error_deg": 0.2226786084829161
+    },
+    {
+      "image_stamp_ns": 1792749784875509033,
+      "position_error_mm": 2.7413662255373508,
+      "orientation_error_deg": 0.2589983009236884
+    },
+    {
+      "image_stamp_ns": 1792749784908866455,
+      "position_error_mm": 3.226759557187935,
+      "orientation_error_deg": 0.3235036142857434
+    },
+    {
+      "image_stamp_ns": 1792749784942224121,
+      "position_error_mm": 3.4362522721857713,
+      "orientation_error_deg": 0.3502248520892331
+    },
+    {
+      "image_stamp_ns": 1792749784975581543,
+      "position_error_mm": 3.3922728526072627,
+      "orientation_error_deg": 0.34289648376703935
+    },
+    {
+      "image_stamp_ns": 1792749785008938965,
+      "position_error_mm": 2.925222413890515,
+      "orientation_error_deg": 0.28299392160578923
+    },
+    {
+      "image_stamp_ns": 1792749785042296387,
+      "position_error_mm": 3.1190488968534127,
+      "orientation_error_deg": 0.3085603634168913
+    },
+    {
+      "image_stamp_ns": 1792749785075653809,
+      "position_error_mm": 3.254044601864762,
+      "orientation_error_deg": 0.32436498322461493
+    },
+    {
+      "image_stamp_ns": 1792749785109011475,
+      "position_error_mm": 3.5384187091339303,
+      "orientation_error_deg": 0.3578854448047759
+    },
+    {
+      "image_stamp_ns": 1792749785142368896,
+      "position_error_mm": 3.428860329639993,
+      "orientation_error_deg": 0.34952341777110013
+    },
+    {
+      "image_stamp_ns": 1792749785175726318,
+      "position_error_mm": 3.924960241648957,
+      "orientation_error_deg": 0.4094684450791447
+    },
+    {
+      "image_stamp_ns": 1792749785209083984,
+      "position_error_mm": 3.4786958531134355,
+      "orientation_error_deg": 0.3532909918515042
+    },
+    {
+      "image_stamp_ns": 1792749785242441406,
+      "position_error_mm": 3.5091980681232116,
+      "orientation_error_deg": 0.358922175916027
+    },
+    {
+      "image_stamp_ns": 1792749785275798828,
+      "position_error_mm": 3.617277850643466,
+      "orientation_error_deg": 0.37314045038601706
+    },
+    {
+      "image_stamp_ns": 1792749785309156250,
+      "position_error_mm": 3.3513533922238405,
+      "orientation_error_deg": 0.3391320818953859
+    },
+    {
+      "image_stamp_ns": 1792749785342513916,
+      "position_error_mm": 3.329042082924276,
+      "orientation_error_deg": 0.3356400580643272
+    },
+    {
+      "image_stamp_ns": 1792749785375871338,
+      "position_error_mm": 3.20565626128808,
+      "orientation_error_deg": 0.32325205945377566
+    },
+    {
+      "image_stamp_ns": 1792749785409228760,
+      "position_error_mm": 3.0721283889710365,
+      "orientation_error_deg": 0.3018349371702214
+    },
+    {
+      "image_stamp_ns": 1792749785442586182,
+      "position_error_mm": 3.0873436930908573,
+      "orientation_error_deg": 0.3043355675093842
+    },
+    {
+      "image_stamp_ns": 1792749785475943604,
+      "position_error_mm": 3.0974641617149694,
+      "orientation_error_deg": 0.3110829926683841
+    },
+    {
+      "image_stamp_ns": 1792749785509301270,
+      "position_error_mm": 3.5668010185530754,
+      "orientation_error_deg": 0.36401698503632096
+    },
+    {
+      "image_stamp_ns": 1792749785542658691,
+      "position_error_mm": 3.6940211595311703,
+      "orientation_error_deg": 0.38177845307994607
+    },
+    {
+      "image_stamp_ns": 1792749785576016113,
+      "position_error_mm": 3.1115672078808063,
+      "orientation_error_deg": 0.30981995543640845
+    },
+    {
+      "image_stamp_ns": 1792749785609373535,
+      "position_error_mm": 3.4955978975394895,
+      "orientation_error_deg": 0.3567162712861381
+    },
+    {
+      "image_stamp_ns": 1792749785642730957,
+      "position_error_mm": 3.4459953603753153,
+      "orientation_error_deg": 0.34865725481508497
+    },
+    {
+      "image_stamp_ns": 1792749785676088379,
+      "position_error_mm": 3.6850836980200214,
+      "orientation_error_deg": 0.3773364551833235
+    },
+    {
+      "image_stamp_ns": 1792749785709446045,
+      "position_error_mm": 3.781557074386601,
+      "orientation_error_deg": 0.3910497589245228
+    },
+    {
+      "image_stamp_ns": 1792749785742803467,
+      "position_error_mm": 3.448400052273471,
+      "orientation_error_deg": 0.35043590212358827
+    },
+    {
+      "image_stamp_ns": 1792749785776160889,
+      "position_error_mm": 3.5588535433701027,
+      "orientation_error_deg": 0.3668669596982979
+    },
+    {
+      "image_stamp_ns": 1792749785809518311,
+      "position_error_mm": 3.1826016282000187,
+      "orientation_error_deg": 0.3200334497147171
+    },
+    {
+      "image_stamp_ns": 1792749785842875732,
+      "position_error_mm": 2.9336250703265416,
+      "orientation_error_deg": 0.2913508430532913
+    },
+    {
+      "image_stamp_ns": 1792749785876233154,
+      "position_error_mm": 3.422390525172828,
+      "orientation_error_deg": 0.34851783435141537
+    },
+    {
+      "image_stamp_ns": 1792749785909590576,
+      "position_error_mm": 3.142144168966991,
+      "orientation_error_deg": 0.31885852374671814
+    },
+    {
+      "image_stamp_ns": 1792749785942947998,
+      "position_error_mm": 3.2560440526881003,
+      "orientation_error_deg": 0.3317413668155939
+    },
+    {
+      "image_stamp_ns": 1792749785976305420,
+      "position_error_mm": 3.2628211995314405,
+      "orientation_error_deg": 0.3298722360485833
+    },
+    {
+      "image_stamp_ns": 1792749786009663086,
+      "position_error_mm": 3.2902771412091503,
+      "orientation_error_deg": 0.3323905727545572
+    },
+    {
+      "image_stamp_ns": 1792749786043020508,
+      "position_error_mm": 3.5756051463388716,
+      "orientation_error_deg": 0.363113598742279
+    },
+    {
+      "image_stamp_ns": 1792749786076377930,
+      "position_error_mm": 2.912870585822271,
+      "orientation_error_deg": 0.2863165137333902
+    },
+    {
+      "image_stamp_ns": 1792749786109735352,
+      "position_error_mm": 3.27688706580001,
+      "orientation_error_deg": 0.32920784538390974
+    },
+    {
+      "image_stamp_ns": 1792749786143093506,
+      "position_error_mm": 3.266005249841229,
+      "orientation_error_deg": 0.32959224357837047
+    },
+    {
+      "image_stamp_ns": 1792749786176451416,
+      "position_error_mm": 3.2118563752090195,
+      "orientation_error_deg": 0.3193869429628596
+    },
+    {
+      "image_stamp_ns": 1792749786209809570,
+      "position_error_mm": 3.595151626237102,
+      "orientation_error_deg": 0.36783549109117886
+    },
+    {
+      "image_stamp_ns": 1792749786243167725,
+      "position_error_mm": 3.1038108992256794,
+      "orientation_error_deg": 0.30619676968343823
+    },
+    {
+      "image_stamp_ns": 1792749786276525879,
+      "position_error_mm": 3.1801880292313944,
+      "orientation_error_deg": 0.3152816175923126
+    },
+    {
+      "image_stamp_ns": 1792749786309884033,
+      "position_error_mm": 3.2160916540594546,
+      "orientation_error_deg": 0.3200612886813829
+    },
+    {
+      "image_stamp_ns": 1792749786343241943,
+      "position_error_mm": 3.2552167627821027,
+      "orientation_error_deg": 0.3250338446630867
+    },
+    {
+      "image_stamp_ns": 1792749786376600098,
+      "position_error_mm": 3.441206050708728,
+      "orientation_error_deg": 0.3492492126571486
+    },
+    {
+      "image_stamp_ns": 1792749786409958252,
+      "position_error_mm": 3.3778213247882904,
+      "orientation_error_deg": 0.34435489152486415
+    },
+    {
+      "image_stamp_ns": 1792749786443316406,
+      "position_error_mm": 3.5277169127682964,
+      "orientation_error_deg": 0.36212277071090954
+    },
+    {
+      "image_stamp_ns": 1792749786476674561,
+      "position_error_mm": 3.5335717317230206,
+      "orientation_error_deg": 0.35941801026237985
+    },
+    {
+      "image_stamp_ns": 1792749786510032715,
+      "position_error_mm": 3.108936007757197,
+      "orientation_error_deg": 0.307571826652039
+    },
+    {
+      "image_stamp_ns": 1792749786543390869,
+      "position_error_mm": 3.508138803672299,
+      "orientation_error_deg": 0.35862363088993865
+    },
+    {
+      "image_stamp_ns": 1792749786576749023,
+      "position_error_mm": 2.9615081680654476,
+      "orientation_error_deg": 0.29187071294460887
+    },
+    {
+      "image_stamp_ns": 1792749786610107178,
+      "position_error_mm": 3.0158849454345376,
+      "orientation_error_deg": 0.3022338886253218
+    },
+    {
+      "image_stamp_ns": 1792749786643465332,
+      "position_error_mm": 3.021289248397231,
+      "orientation_error_deg": 0.29737660895171475
+    },
+    {
+      "image_stamp_ns": 1792749786676823486,
+      "position_error_mm": 2.8826589780144816,
+      "orientation_error_deg": 0.2803935410165394
+    },
+    {
+      "image_stamp_ns": 1792749786710181641,
+      "position_error_mm": 2.8456432180044566,
+      "orientation_error_deg": 0.279850531170708
+    },
+    {
+      "image_stamp_ns": 1792749786743539795,
+      "position_error_mm": 2.1921336092127834,
+      "orientation_error_deg": 0.20061254192016334
+    },
+    {
+      "image_stamp_ns": 1792749786776898193,
+      "position_error_mm": 2.1502835213954095,
+      "orientation_error_deg": 0.196550825420568
+    },
+    {
+      "image_stamp_ns": 1792749786810256348,
+      "position_error_mm": 2.6874792826989555,
+      "orientation_error_deg": 0.26130124697345114
+    },
+    {
+      "image_stamp_ns": 1792749786843614502,
+      "position_error_mm": 1.8675966542149014,
+      "orientation_error_deg": 0.1667617748373717
+    },
+    {
+      "image_stamp_ns": 1792749786876972656,
+      "position_error_mm": 2.4515762629186684,
+      "orientation_error_deg": 0.23136806184268743
+    },
+    {
+      "image_stamp_ns": 1792749786910330811,
+      "position_error_mm": 2.3570449744546966,
+      "orientation_error_deg": 0.21868582816175428
+    },
+    {
+      "image_stamp_ns": 1792749786943689209,
+      "position_error_mm": 2.431094726852402,
+      "orientation_error_deg": 0.229811930330547
+    },
+    {
+      "image_stamp_ns": 1792749786977047363,
+      "position_error_mm": 2.9595833114070156,
+      "orientation_error_deg": 0.29404191600324975
+    },
+    {
+      "image_stamp_ns": 1792749787010405518,
+      "position_error_mm": 2.9683508905203486,
+      "orientation_error_deg": 0.2928235071204062
+    },
+    {
+      "image_stamp_ns": 1792749787043763916,
+      "position_error_mm": 3.4405295384720036,
+      "orientation_error_deg": 0.3462439459091195
+    },
+    {
+      "image_stamp_ns": 1792749787077122070,
+      "position_error_mm": 2.9774951129500016,
+      "orientation_error_deg": 0.28991053545397544
+    },
+    {
+      "image_stamp_ns": 1792749787110480225,
+      "position_error_mm": 2.9113331420185,
+      "orientation_error_deg": 0.2822339563442296
+    },
+    {
+      "image_stamp_ns": 1792749787143839111,
+      "position_error_mm": 3.5566771227899285,
+      "orientation_error_deg": 0.3624504601863057
+    },
+    {
+      "image_stamp_ns": 1792749787177197754,
+      "position_error_mm": 3.553638123781202,
+      "orientation_error_deg": 0.36286038375693
+    },
+    {
+      "image_stamp_ns": 1792749787210556396,
+      "position_error_mm": 3.21424768953462,
+      "orientation_error_deg": 0.32042048041618143
+    },
+    {
+      "image_stamp_ns": 1792749787243915039,
+      "position_error_mm": 3.1072869751893544,
+      "orientation_error_deg": 0.30856269350561577
+    },
+    {
+      "image_stamp_ns": 1792749787277273926,
+      "position_error_mm": 2.7979825545494164,
+      "orientation_error_deg": 0.27000288827962815
+    },
+    {
+      "image_stamp_ns": 1792749787310632568,
+      "position_error_mm": 2.80543159907232,
+      "orientation_error_deg": 0.2718568244819199
+    },
+    {
+      "image_stamp_ns": 1792749787343991455,
+      "position_error_mm": 2.808653694718845,
+      "orientation_error_deg": 0.2696183786925454
+    },
+    {
+      "image_stamp_ns": 1792749787377350098,
+      "position_error_mm": 3.2203578779608693,
+      "orientation_error_deg": 0.32205930143281586
+    },
+    {
+      "image_stamp_ns": 1792749787410708740,
+      "position_error_mm": 3.1609819911853747,
+      "orientation_error_deg": 0.3133663608738189
+    },
+    {
+      "image_stamp_ns": 1792749787444067627,
+      "position_error_mm": 3.222747459772292,
+      "orientation_error_deg": 0.32127282042734007
+    },
+    {
+      "image_stamp_ns": 1792749787477426514,
+      "position_error_mm": 3.304227065535327,
+      "orientation_error_deg": 0.32976022030332
+    },
+    {
+      "image_stamp_ns": 1792749787510785156,
+      "position_error_mm": 3.70553295396881,
+      "orientation_error_deg": 0.37900002437840946
+    },
+    {
+      "image_stamp_ns": 1792749787544144043,
+      "position_error_mm": 3.4240010606633704,
+      "orientation_error_deg": 0.34907138861932635
+    },
+    {
+      "image_stamp_ns": 1792749787577502686,
+      "position_error_mm": 3.5509096346927236,
+      "orientation_error_deg": 0.35985452719769406
+    },
+    {
+      "image_stamp_ns": 1792749787610861572,
+      "position_error_mm": 3.2911099282620193,
+      "orientation_error_deg": 0.3325693273698413
+    },
+    {
+      "image_stamp_ns": 1792749787644220459,
+      "position_error_mm": 3.3315255357454387,
+      "orientation_error_deg": 0.3378374207633107
+    },
+    {
+      "image_stamp_ns": 1792749787677579102,
+      "position_error_mm": 3.122208729965235,
+      "orientation_error_deg": 0.31149293790995225
+    },
+    {
+      "image_stamp_ns": 1792749787710937988,
+      "position_error_mm": 3.1771251308703308,
+      "orientation_error_deg": 0.32146518183806205
+    },
+    {
+      "image_stamp_ns": 1792749787744296875,
+      "position_error_mm": 2.7618894011882316,
+      "orientation_error_deg": 0.2696387763719781
+    },
+    {
+      "image_stamp_ns": 1792749787777655762,
+      "position_error_mm": 2.623907579747857,
+      "orientation_error_deg": 0.2526128127318265
+    },
+    {
+      "image_stamp_ns": 1792749787811014648,
+      "position_error_mm": 2.5921693263549486,
+      "orientation_error_deg": 0.2430778314066972
+    },
+    {
+      "image_stamp_ns": 1792749787844373535,
+      "position_error_mm": 2.9040416765232027,
+      "orientation_error_deg": 0.2856317802525162
+    },
+    {
+      "image_stamp_ns": 1792749787877732422,
+      "position_error_mm": 3.072070870864128,
+      "orientation_error_deg": 0.30583057842196526
+    },
+    {
+      "image_stamp_ns": 1792749787911091309,
+      "position_error_mm": 3.2710775222252173,
+      "orientation_error_deg": 0.329907814471017
+    },
+    {
+      "image_stamp_ns": 1792749787944450195,
+      "position_error_mm": 3.3818666983701076,
+      "orientation_error_deg": 0.33846072079942685
+    },
+    {
+      "image_stamp_ns": 1792749787977809082,
+      "position_error_mm": 3.7706712017805537,
+      "orientation_error_deg": 0.38957675112604256
+    },
+    {
+      "image_stamp_ns": 1792749788011167969,
+      "position_error_mm": 3.4698423580288944,
+      "orientation_error_deg": 0.35309793689654867
+    },
+    {
+      "image_stamp_ns": 1792749788044526855,
+      "position_error_mm": 3.8792729604251597,
+      "orientation_error_deg": 0.40089482051309366
+    },
+    {
+      "image_stamp_ns": 1792749788077885742,
+      "position_error_mm": 3.8370900484769415,
+      "orientation_error_deg": 0.40100830379558844
+    },
+    {
+      "image_stamp_ns": 1792749788111244629,
+      "position_error_mm": 3.479615956500336,
+      "orientation_error_deg": 0.35359671772424667
+    },
+    {
+      "image_stamp_ns": 1792749788144602295,
+      "position_error_mm": 3.591178482822811,
+      "orientation_error_deg": 0.3660026023869806
+    },
+    {
+      "image_stamp_ns": 1792749788177959961,
+      "position_error_mm": 3.63170866005292,
+      "orientation_error_deg": 0.37413565348507927
+    },
+    {
+      "image_stamp_ns": 1792749788211317383,
+      "position_error_mm": 3.6351750369469977,
+      "orientation_error_deg": 0.37362253273233176
+    },
+    {
+      "image_stamp_ns": 1792749788244675049,
+      "position_error_mm": 3.494322278150724,
+      "orientation_error_deg": 0.35535740884625927
+    },
+    {
+      "image_stamp_ns": 1792749788278032715,
+      "position_error_mm": 3.461599730567457,
+      "orientation_error_deg": 0.35238092039540236
+    },
+    {
+      "image_stamp_ns": 1792749788311390381,
+      "position_error_mm": 3.899539031264859,
+      "orientation_error_deg": 0.4063696689067665
+    },
+    {
+      "image_stamp_ns": 1792749788344748047,
+      "position_error_mm": 3.749955326350631,
+      "orientation_error_deg": 0.38735219313725533
+    },
+    {
+      "image_stamp_ns": 1792749788378105713,
+      "position_error_mm": 3.8306106924217853,
+      "orientation_error_deg": 0.39983611408226016
+    },
+    {
+      "image_stamp_ns": 1792749788411463379,
+      "position_error_mm": 4.049063806183704,
+      "orientation_error_deg": 0.429053977971981
+    },
+    {
+      "image_stamp_ns": 1792749788444820801,
+      "position_error_mm": 4.032171523238501,
+      "orientation_error_deg": 0.4228200611786287
+    },
+    {
+      "image_stamp_ns": 1792749788478178467,
+      "position_error_mm": 3.821205267085395,
+      "orientation_error_deg": 0.3943388441520468
+    },
+    {
+      "image_stamp_ns": 1792749788511536133,
+      "position_error_mm": 3.766370214874222,
+      "orientation_error_deg": 0.3911091080812979
+    },
+    {
+      "image_stamp_ns": 1792749788544893799,
+      "position_error_mm": 3.4800777741587385,
+      "orientation_error_deg": 0.3571639208718119
+    },
+    {
+      "image_stamp_ns": 1792749788578251465,
+      "position_error_mm": 3.3826420277189193,
+      "orientation_error_deg": 0.34536139709655406
+    },
+    {
+      "image_stamp_ns": 1792749788611608887,
+      "position_error_mm": 3.1811230255486307,
+      "orientation_error_deg": 0.3183810173899936
+    },
+    {
+      "image_stamp_ns": 1792749788644966553,
+      "position_error_mm": 3.4509016194092914,
+      "orientation_error_deg": 0.35038802024490423
+    },
+    {
+      "image_stamp_ns": 1792749788678324219,
+      "position_error_mm": 2.9275407054510967,
+      "orientation_error_deg": 0.28737756676165416
+    },
+    {
+      "image_stamp_ns": 1792749788711681885,
+      "position_error_mm": 3.0218879939503274,
+      "orientation_error_deg": 0.30355651771405356
+    },
+    {
+      "image_stamp_ns": 1792749788745039551,
+      "position_error_mm": 2.5648555306239444,
+      "orientation_error_deg": 0.24301882769450514
+    },
+    {
+      "image_stamp_ns": 1792749788778396973,
+      "position_error_mm": 2.7302336192274206,
+      "orientation_error_deg": 0.26411426957722
+    },
+    {
+      "image_stamp_ns": 1792749788811754639,
+      "position_error_mm": 2.8390765579453725,
+      "orientation_error_deg": 0.2825459068809891
+    },
+    {
+      "image_stamp_ns": 1792749788845112305,
+      "position_error_mm": 3.2203975073660875,
+      "orientation_error_deg": 0.3235645771992205
+    },
+    {
+      "image_stamp_ns": 1792749788878469971,
+      "position_error_mm": 3.210209468085446,
+      "orientation_error_deg": 0.319508586495915
+    },
+    {
+      "image_stamp_ns": 1792749788911827393,
+      "position_error_mm": 2.9671163984211963,
+      "orientation_error_deg": 0.29087009668528263
+    },
+    {
+      "image_stamp_ns": 1792749788945185059,
+      "position_error_mm": 2.466736229562213,
+      "orientation_error_deg": 0.22844416286077837
+    },
+    {
+      "image_stamp_ns": 1792749788978542725,
+      "position_error_mm": 3.0590723990722735,
+      "orientation_error_deg": 0.3010479255554116
+    },
+    {
+      "image_stamp_ns": 1792749789011900391,
+      "position_error_mm": 2.5562837241947314,
+      "orientation_error_deg": 0.24179012158723706
+    },
+    {
+      "image_stamp_ns": 1792749789045257813,
+      "position_error_mm": 2.905954161757524,
+      "orientation_error_deg": 0.2816014097172836
+    },
+    {
+      "image_stamp_ns": 1792749789078615479,
+      "position_error_mm": 2.4813699652963557,
+      "orientation_error_deg": 0.22698211511006836
+    },
+    {
+      "image_stamp_ns": 1792749789111973145,
+      "position_error_mm": 2.4560674274264302,
+      "orientation_error_deg": 0.22565935320065572
+    },
+    {
+      "image_stamp_ns": 1792749789145330566,
+      "position_error_mm": 2.4552825378002483,
+      "orientation_error_deg": 0.22689040463068752
+    },
+    {
+      "image_stamp_ns": 1792749789178687988,
+      "position_error_mm": 2.431184954720206,
+      "orientation_error_deg": 0.22470426362692156
+    },
+    {
+      "image_stamp_ns": 1792749789212045410,
+      "position_error_mm": 2.497637227844878,
+      "orientation_error_deg": 0.23559011784182557
+    },
+    {
+      "image_stamp_ns": 1792749789245402832,
+      "position_error_mm": 2.421666818675115,
+      "orientation_error_deg": 0.22303146700489856
+    },
+    {
+      "image_stamp_ns": 1792749789278760254,
+      "position_error_mm": 2.584586364653394,
+      "orientation_error_deg": 0.2452423672314422
+    },
+    {
+      "image_stamp_ns": 1792749789312117676,
+      "position_error_mm": 3.013611394685582,
+      "orientation_error_deg": 0.29831001696142145
+    },
+    {
+      "image_stamp_ns": 1792749789345475098,
+      "position_error_mm": 2.907373043417468,
+      "orientation_error_deg": 0.2841741213912589
+    },
+    {
+      "image_stamp_ns": 1792749789378832520,
+      "position_error_mm": 3.1415882666520067,
+      "orientation_error_deg": 0.3116467444629422
+    },
+    {
+      "image_stamp_ns": 1792749789412189941,
+      "position_error_mm": 2.9730297133444212,
+      "orientation_error_deg": 0.29234586131704954
+    },
+    {
+      "image_stamp_ns": 1792749789445547363,
+      "position_error_mm": 2.911736867354138,
+      "orientation_error_deg": 0.280381965712592
+    },
+    {
+      "image_stamp_ns": 1792749789478904785,
+      "position_error_mm": 2.9924115006400362,
+      "orientation_error_deg": 0.2909726737471127
+    },
+    {
+      "image_stamp_ns": 1792749789512262207,
+      "position_error_mm": 3.096456502718947,
+      "orientation_error_deg": 0.3054974004356268
+    },
+    {
+      "image_stamp_ns": 1792749789545619629,
+      "position_error_mm": 3.5188160017380543,
+      "orientation_error_deg": 0.35536610553941483
+    },
+    {
+      "image_stamp_ns": 1792749789578977051,
+      "position_error_mm": 2.941929576272895,
+      "orientation_error_deg": 0.2818404164427688
+    },
+    {
+      "image_stamp_ns": 1792749789612334473,
+      "position_error_mm": 3.0072737993920295,
+      "orientation_error_deg": 0.2926127136116896
+    },
+    {
+      "image_stamp_ns": 1792749789645691895,
+      "position_error_mm": 3.198436803712676,
+      "orientation_error_deg": 0.3178540659884456
+    },
+    {
+      "image_stamp_ns": 1792749789679049316,
+      "position_error_mm": 3.1622598819267886,
+      "orientation_error_deg": 0.3145004188599936
+    },
+    {
+      "image_stamp_ns": 1792749789712406738,
+      "position_error_mm": 3.27222773855803,
+      "orientation_error_deg": 0.32419392754823684
+    },
+    {
+      "image_stamp_ns": 1792749789745764160,
+      "position_error_mm": 3.495066020765241,
+      "orientation_error_deg": 0.3538522192890291
+    },
+    {
+      "image_stamp_ns": 1792749789779121338,
+      "position_error_mm": 3.457733462213677,
+      "orientation_error_deg": 0.3509012378779321
+    },
+    {
+      "image_stamp_ns": 1792749789812478760,
+      "position_error_mm": 3.576767333906435,
+      "orientation_error_deg": 0.367210428110759
+    },
+    {
+      "image_stamp_ns": 1792749789845836182,
+      "position_error_mm": 3.2753600859581313,
+      "orientation_error_deg": 0.32934479629798025
+    },
+    {
+      "image_stamp_ns": 1792749789879193604,
+      "position_error_mm": 3.479129804523337,
+      "orientation_error_deg": 0.3585566857666197
+    },
+    {
+      "image_stamp_ns": 1792749789912551025,
+      "position_error_mm": 3.3142680863062206,
+      "orientation_error_deg": 0.3364789461330062
+    },
+    {
+      "image_stamp_ns": 1792749789945908447,
+      "position_error_mm": 3.3065492297684584,
+      "orientation_error_deg": 0.33406162000111667
+    },
+    {
+      "image_stamp_ns": 1792749789979265625,
+      "position_error_mm": 3.264241923013246,
+      "orientation_error_deg": 0.32617760661434037
+    },
+    {
+      "image_stamp_ns": 1792749790012623047,
+      "position_error_mm": 3.2686423549764494,
+      "orientation_error_deg": 0.32911138860830735
+    },
+    {
+      "image_stamp_ns": 1792749790045980469,
+      "position_error_mm": 3.105033919904313,
+      "orientation_error_deg": 0.312375473161178
+    },
+    {
+      "image_stamp_ns": 1792749790079337891,
+      "position_error_mm": 3.112388431811886,
+      "orientation_error_deg": 0.3089202262388598
+    },
+    {
+      "image_stamp_ns": 1792749790112695313,
+      "position_error_mm": 3.1447056438944183,
+      "orientation_error_deg": 0.3161904460317652
+    },
+    {
+      "image_stamp_ns": 1792749790146052734,
+      "position_error_mm": 3.3943789933096826,
+      "orientation_error_deg": 0.3457361241827434
+    },
+    {
+      "image_stamp_ns": 1792749790179410400,
+      "position_error_mm": 3.7402187241529314,
+      "orientation_error_deg": 0.38544064114082616
+    },
+    {
+      "image_stamp_ns": 1792749790212767822,
+      "position_error_mm": 3.8300768056111365,
+      "orientation_error_deg": 0.39381080285237013
+    },
+    {
+      "image_stamp_ns": 1792749790246125244,
+      "position_error_mm": 3.882631032327055,
+      "orientation_error_deg": 0.4034807353182763
+    },
+    {
+      "image_stamp_ns": 1792749790279482910,
+      "position_error_mm": 3.5825868398316896,
+      "orientation_error_deg": 0.3639746549805162
+    },
+    {
+      "image_stamp_ns": 1792749790312840332,
+      "position_error_mm": 3.56053892089551,
+      "orientation_error_deg": 0.36267549639722063
+    },
+    {
+      "image_stamp_ns": 1792749790346197998,
+      "position_error_mm": 3.2947377718877333,
+      "orientation_error_deg": 0.3298871157125764
+    },
+    {
+      "image_stamp_ns": 1792749790379555420,
+      "position_error_mm": 3.390946426653236,
+      "orientation_error_deg": 0.34549803758878056
+    },
+    {
+      "image_stamp_ns": 1792749790412913086,
+      "position_error_mm": 3.425211941441671,
+      "orientation_error_deg": 0.3481953650306243
+    },
+    {
+      "image_stamp_ns": 1792749790446270508,
+      "position_error_mm": 3.490170952678441,
+      "orientation_error_deg": 0.3565922571352056
+    },
+    {
+      "image_stamp_ns": 1792749790479627930,
+      "position_error_mm": 2.9143754361121728,
+      "orientation_error_deg": 0.28269833879816325
+    },
+    {
+      "image_stamp_ns": 1792749790512985596,
+      "position_error_mm": 2.928520025480915,
+      "orientation_error_deg": 0.2881268211833757
+    },
+    {
+      "image_stamp_ns": 1792749790546343018,
+      "position_error_mm": 2.586300115973295,
+      "orientation_error_deg": 0.24476286757944807
+    },
+    {
+      "image_stamp_ns": 1792749790579700439,
+      "position_error_mm": 2.93314305010799,
+      "orientation_error_deg": 0.2908316308636615
+    },
+    {
+      "image_stamp_ns": 1792749790613058105,
+      "position_error_mm": 3.064323794389874,
+      "orientation_error_deg": 0.30417461972379367
+    },
+    {
+      "image_stamp_ns": 1792749790646415527,
+      "position_error_mm": 3.357852380520097,
+      "orientation_error_deg": 0.3407789519885966
+    },
+    {
+      "image_stamp_ns": 1792749790679773193,
+      "position_error_mm": 3.3940969375224364,
+      "orientation_error_deg": 0.3406850745723884
+    },
+    {
+      "image_stamp_ns": 1792749790713130615,
+      "position_error_mm": 3.419106675903933,
+      "orientation_error_deg": 0.34556231233334855
+    },
+    {
+      "image_stamp_ns": 1792749790746488037,
+      "position_error_mm": 3.5039773039378095,
+      "orientation_error_deg": 0.3574323634654121
+    },
+    {
+      "image_stamp_ns": 1792749790779845703,
+      "position_error_mm": 3.900406154130766,
+      "orientation_error_deg": 0.4072415327953835
+    },
+    {
+      "image_stamp_ns": 1792749790813203125,
+      "position_error_mm": 3.88394887187904,
+      "orientation_error_deg": 0.403991676019227
+    },
+    {
+      "image_stamp_ns": 1792749790846560547,
+      "position_error_mm": 4.3029465027795615,
+      "orientation_error_deg": 0.45499917585051747
+    },
+    {
+      "image_stamp_ns": 1792749790879918213,
+      "position_error_mm": 4.455123768225426,
+      "orientation_error_deg": 0.47505594322509764
+    },
+    {
+      "image_stamp_ns": 1792749790913275635,
+      "position_error_mm": 4.567363882034446,
+      "orientation_error_deg": 0.4872171257395808
+    },
+    {
+      "image_stamp_ns": 1792749790946633057,
+      "position_error_mm": 4.205360257396651,
+      "orientation_error_deg": 0.4448135053368721
+    },
+    {
+      "image_stamp_ns": 1792749790979990479,
+      "position_error_mm": 4.180311346830091,
+      "orientation_error_deg": 0.4393303038659662
+    },
+    {
+      "image_stamp_ns": 1792749791013348145,
+      "position_error_mm": 3.520284203158561,
+      "orientation_error_deg": 0.35707916067268347
+    },
+    {
+      "image_stamp_ns": 1792749791046705566,
+      "position_error_mm": 3.558732202110254,
+      "orientation_error_deg": 0.36550515026218233
+    },
+    {
+      "image_stamp_ns": 1792749791080062988,
+      "position_error_mm": 3.4756819383035746,
+      "orientation_error_deg": 0.35340690789872214
+    },
+    {
+      "image_stamp_ns": 1792749791113420654,
+      "position_error_mm": 3.0068483376182886,
+      "orientation_error_deg": 0.3013463795620297
+    },
+    {
+      "image_stamp_ns": 1792749791146778076,
+      "position_error_mm": 2.957008317269302,
+      "orientation_error_deg": 0.2899036087597342
+    },
+    {
+      "image_stamp_ns": 1792749791180135498,
+      "position_error_mm": 2.54500057514159,
+      "orientation_error_deg": 0.23764279191599563
+    },
+    {
+      "image_stamp_ns": 1792749791213493164,
+      "position_error_mm": 2.072622367230246,
+      "orientation_error_deg": 0.18440752641452357
+    },
+    {
+      "image_stamp_ns": 1792749791246850586,
+      "position_error_mm": 2.5184142381981975,
+      "orientation_error_deg": 0.23914809438591686
+    },
+    {
+      "image_stamp_ns": 1792749791280208008,
+      "position_error_mm": 2.451630888017654,
+      "orientation_error_deg": 0.23054564709067857
+    },
+    {
+      "image_stamp_ns": 1792749791313565430,
+      "position_error_mm": 3.0702969132920552,
+      "orientation_error_deg": 0.30170265617903563
+    },
+    {
+      "image_stamp_ns": 1792749791346923096,
+      "position_error_mm": 2.705538710401226,
+      "orientation_error_deg": 0.25874601383209944
+    },
+    {
+      "image_stamp_ns": 1792749791380280518,
+      "position_error_mm": 2.5026860174061567,
+      "orientation_error_deg": 0.23553975888484807
+    },
+    {
+      "image_stamp_ns": 1792749791413637939,
+      "position_error_mm": 2.9020421349004035,
+      "orientation_error_deg": 0.2842741942658914
+    },
+    {
+      "image_stamp_ns": 1792749791446995361,
+      "position_error_mm": 2.9136890628389716,
+      "orientation_error_deg": 0.2867093574114902
+    },
+    {
+      "image_stamp_ns": 1792749791480353027,
+      "position_error_mm": 3.38315277061517,
+      "orientation_error_deg": 0.34133767453504454
+    },
+    {
+      "image_stamp_ns": 1792749791513710449,
+      "position_error_mm": 3.7132199500176672,
+      "orientation_error_deg": 0.3815234766778331
+    },
+    {
+      "image_stamp_ns": 1792749791547067871,
+      "position_error_mm": 3.5993122450539183,
+      "orientation_error_deg": 0.367663460251737
+    },
+    {
+      "image_stamp_ns": 1792749791580425293,
+      "position_error_mm": 3.2284139266553304,
+      "orientation_error_deg": 0.3230574141336435
+    },
+    {
+      "image_stamp_ns": 1792749791613782959,
+      "position_error_mm": 3.164993371882868,
+      "orientation_error_deg": 0.3153320203986885
+    },
+    {
+      "image_stamp_ns": 1792749791647140381,
+      "position_error_mm": 3.446601403944209,
+      "orientation_error_deg": 0.3477805126281245
+    },
+    {
+      "image_stamp_ns": 1792749791680497803,
+      "position_error_mm": 3.8250064283834573,
+      "orientation_error_deg": 0.39775309758008554
+    }
+  ],
+  "limitation": "Execution logs start after preflight; the replay rebuilds its own initial window."
+}

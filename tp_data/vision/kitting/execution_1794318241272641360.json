@@ -1,0 +1,28 @@
+{
+  "outcome": "approach_only_completed",
+  "events": [
+    {
+      "action": "release",
+      "time": 1794318213.3264427,
+      "verified": false
+    },
+    {
+      "action": "initial_vertical_clearance",
+      "measured_tool_m": [
+        -0.008334415332345009,
+        0.16815341158470604,
+        0.5025707439320682
+      ],
+      "time": 1794318216.6259472
+    },
+    {
+      "action": "above_pick",
+      "measured_tool_m": [
+        0.07993932654765282,
+        0.3083979474499423,
+        0.35054517446765465
+      ],
+      "time": 1794318241.2558208
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "outcome": "targets_remembered",
+  "failure": null,
+  "events": [
+    {
+      "phase": "recovery",
+      "time_unix_s": 1796830254.9924846,
+      "joints": {
+        "shoulder_pan_joint": 1.5707998275756836,
+        "shoulder_lift_joint": -2.0947801075377406,
+        "elbow_joint": 0.6980503241168421,
+        "wrist_1_joint": -0.523974136715271,
+        "wrist_2_joint": -1.5710228125201624,
+        "wrist_3_joint": 7.853516403828756
+      }
+    },
+    {
+      "phase": "sweep",
+      "view_index": 1,
+      "time_unix_s": 1796830266.0086248,
+      "joints": {
+        "shoulder_pan_joint": 1.3092761039733887,
+        "shoulder_lift_joint": -2.094395776788229,
+        "elbow_joint": 0.6980684439288538,
+        "wrist_1_joint": -0.5239368242076416,
+        "wrist_2_joint": -1.5710514227496546,
+        "wrist_3_joint": 7.85402757326235
+      }
+    },
+    {
+      "phase": "sweep",
+      "view_index": 2,
+      "time_unix_s": 1796830275.0466008,
+      "joints": {
+        "shoulder_pan_joint": 1.0475435256958008,
+        "shoulder_lift_joint": -2.094799657861227,
+        "elbow_joint": 0.6986826101886194,
+        "wrist_1_joint": -0.523789719944336,
+        "wrist_2_joint": -1.5712598005877894,
+        "wrist_3_joint": 7.8537530342685145
+      }
+    },
+    {
+      "phase": "sweep",
+      "view_index": 3,
+      "time_unix_s": 1796830287.2172456,
+      "joints": {
+        "shoulder_pan_joint": 0.7858045697212219,
+        "shoulder_lift_joint": -2.0940381489195765,
+        "elbow_joint": 0.6986554304706019,
+        "wrist_1_joint": -0.523187593822815,
+        "wrist_2_joint": -1.571073357258932,
+        "wrist_3_joint": 7.853487793599264
+      }
+    }
+  ],
+  "detection_progress": {
+    "confirmation": "READY",
+    "confirmed_roles": [
+      "marker",
+      "bottle"
+    ],
+    "sample_counts": {
+      "marker": 20,
+      "bottle": 20
+    },
+    "marker_seen": true,
+    "bottle_seen": false,
+    "rejection_counts": {
+      "Marker 0 not decoded; visible IDs: []": 86,
+      "No unambiguous upright/lying bottle candidate": 197,
+      "Multiple lying-bottle candidates": 3,
+      "Reconstructed length 162.7 mm disagrees with measured 128 mm by over 15 mm": 1,
+      "Reconstructed length 161.9 mm disagrees with measured 128 mm by over 15 mm": 1,
+      "Reconstructed length 161.1 mm disagrees with measured 128 mm by over 15 mm": 1,
+      "Reconstructed length 171.2 mm disagrees with measured 128 mm by over 15 mm": 1,
+      "Reconstructed length 162.8 mm disagrees with measured 128 mm by over 15 mm": 1,
+      "No cap contour supports a 26 mm circle on the known-height plane: {'Cap contour does not support a 26 mm circle on the known-height plane': 1}": 2,
+      "No cap contour supports a 26 mm circle on the known-height plane: {'Cap contour does not support a 26 mm circle on the known-height plane': 2}": 2
+    }
+  },
+  "total_visits": 4,
+  "dropped_oldest_events": 0,
+  "gripper_io_sent": false,
+  "search_only": true,
+  "scene_validation": {
+    "scene_hash": "cb84a4c21515fdb725f4e1569bc042c0a18e6d466fd1664bf4d85ac8188fa95d",
+    "scene_contract_schema": 1,
+    "table_object_ids": [
+      "table_search_envelope"
+    ],
+    "tool_attachment_ids": [
+      "tool_search_assembly"
+    ],
+    "scene_contract_sha256": "583209d3f8b2c35f3ef7c284798a18c39a47eaf775cce0e2b0b7f4d580c4f18f"
+  },
+  "raster": {
+    "schema": 1,
+    "kind": "base_only_search_v1",
+    "centre_joints_rad": {
+      "shoulder_pan_joint": 1.5707963267948966,
+      "shoulder_lift_joint": -2.0943951023931953,
+      "elbow_joint": 0.6983062337229312,
+      "wrist_1_joint": -0.5235987755982988,
+      "wrist_2_joint": -1.5707963267948966,
+      "wrist_3_joint": 7.853981633974483
+    },
+    "axes_rad": {
+      "shoulder_pan_joint": [
+        0.0,
+        0.26179938779914935,
+        0.5235987755982989,
+        0.7853981633974483,
+        1.0471975511965979,
+        1.3089969389957472,
+        1.5707963267948966,
+        1.832595714594046,
+        2.0943951023931953,
+        2.356194490192345,
+        2.617993877991494,
+        2.879793265790644,
+        3.141592653589793
+      ],
+      "wrist_2_joint": [
+        -1.5707963267948966
+      ],
+      "wrist_3_joint": [
+        7.853981633974483
+      ]
+    },
+    "order_slow_to_fast": [
+      "shoulder_pan_joint",
+      "wrist_2_joint",
+      "wrist_3_joint"
+    ],
+    "half_ranges_deg": {
+      "shoulder_pan_joint": 90.0,
+      "wrist_2_joint": 0.0,
+      "wrist_3_joint": 0.0
+    },
+    "step_deg": 15.0,
+    "target_count": 13,
+    "robot_motion": false,
+    "validated_motion_path": false,
+    "limitations": [
+      "This compact specification is not a trajectory or an executable plan.",
+      "Recovery, centre-to-first-view and every transition require collision-checked planning.",
+      "Wrist3 revolution count is preserved without angle wrapping.",
+      "Observed objects can end the search early; complete raster coverage is not guaranteed."
+    ]
+  },
+  "configured_scene_collision_checks": true,
+  "execution_backend": "moveit"
+}

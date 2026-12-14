@@ -1,0 +1,7 @@
+<library path="watchdog_velocity_controller">
+  <class name="ur_velocity_watchdog/WatchdogVelocityController"
+         type="ur_velocity_watchdog::WatchdogVelocityController"
+         base_class_type="controller_interface::ControllerInterface">
+    <description>Joint velocity controller that commands zero after 150 ms without a fresh command.</description>
+  </class>
+</library>

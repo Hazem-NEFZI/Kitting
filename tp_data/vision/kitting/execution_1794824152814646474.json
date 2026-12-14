@@ -1,0 +1,1481 @@
+{
+  "outcome": "completed_unverified_grasp",
+  "events": [
+    {
+      "action": "release",
+      "time": 1794824063.620944,
+      "verified": false
+    },
+    {
+      "action": "initial_vertical_clearance",
+      "measured_tool_m": [
+        0.16372119779881328,
+        0.25835352387812005,
+        0.3979131319100806
+      ],
+      "time": 1794824066.9207404
+    },
+    {
+      "action": "above_pick",
+      "measured_tool_m": [
+        0.2028543011681225,
+        0.2995814487870826,
+        0.3740712933901633
+      ],
+      "time": 1794824080.1618865
+    },
+    {
+      "action": "visual_alignment",
+      "attempt": 0,
+      "error_mm": 1.1712580705013147,
+      "scene": {
+        "schema": 1,
+        "geometry_method": "marker_plane_cap_ray_128mm_bottle_6mm_support_v1",
+        "horizontal_plane_preview": true,
+        "marker_position_source": "preflight_fixed_plane",
+        "cap_estimator": "plane_contour_ransac_v1",
+        "cap_base_m": [
+          0.20831314786654104,
+          0.28547973840618623,
+          0.13423362602778105
+        ],
+        "marker_base_m": [
+          0.026668189091965826,
+          0.2996503496554964,
+          0.012233626027781047
+        ],
+        "samples": [
+          {
+            "cap_base_m": [
+              0.20832247706391988,
+              0.2855201520068096,
+              0.13423362602778094
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.03083845342242378,
+                0.06651675625811367,
+                0.21203307050956732
+              ],
+              "reconstructed_diameter_mm": 25.98725417654797,
+              "radial_error_p90_mm": 0.7132983742055861,
+              "all_outline_radial_error_p90_mm": 4.399878451155101,
+              "maximum_inlier_angular_gap_deg": 53.201935119518595,
+              "ransac_inliers": 100,
+              "outline_points": 120,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824080441751709,
+            "joints": {
+              "shoulder_pan_joint": 0.6190155744552612,
+              "shoulder_lift_joint": -1.3455053579858323,
+              "elbow_joint": 0.9519274870501917,
+              "wrist_1_joint": -1.1780284208110352,
+              "wrist_2_joint": -1.5703118483172815,
+              "wrist_3_joint": -0.2925451437579554
+            },
+            "cap_ellipse_axes_px": [
+              69.3700180053711,
+              87.5125503540039
+            ],
+            "cap_axis_ratio": 0.7926865086751211,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.20820408574542312,
+              0.28552315861768435,
+              0.13423362602778108
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030788623955558397,
+                0.06644081325659613,
+                0.21199263040191005
+              ],
+              "reconstructed_diameter_mm": 26.078370824294726,
+              "radial_error_p90_mm": 0.6591489812476675,
+              "all_outline_radial_error_p90_mm": 4.0791156020259285,
+              "maximum_inlier_angular_gap_deg": 50.693049535678,
+              "ransac_inliers": 99,
+              "outline_points": 123,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824080508466309,
+            "joints": {
+              "shoulder_pan_joint": 0.6190479397773743,
+              "shoulder_lift_joint": -1.3454547238400956,
+              "elbow_joint": 0.9519980589496058,
+              "wrist_1_joint": -1.178016023044922,
+              "wrist_2_joint": -1.5703161398517054,
+              "wrist_3_joint": -0.29257327715028936
+            },
+            "cap_ellipse_axes_px": [
+              69.43902587890625,
+              86.84159851074219
+            ],
+            "cap_axis_ratio": 0.7996055700231812,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.20819808644425808,
+              0.2855941532884051,
+              0.13423362602778102
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030803573085060418,
+                0.06636538453317209,
+                0.21203498308389543
+              ],
+              "reconstructed_diameter_mm": 26.17087411029502,
+              "radial_error_p90_mm": 0.7378744971705594,
+              "all_outline_radial_error_p90_mm": 3.790763472675976,
+              "maximum_inlier_angular_gap_deg": 53.02936243399949,
+              "ransac_inliers": 96,
+              "outline_points": 125,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824080575180908,
+            "joints": {
+              "shoulder_pan_joint": 0.6189790964126587,
+              "shoulder_lift_joint": -1.345505343084671,
+              "elbow_joint": 0.9519017378436487,
+              "wrist_1_joint": -1.1780415040305634,
+              "wrist_2_joint": -1.5702880064593714,
+              "wrist_3_joint": -0.29252368608583623
+            },
+            "cap_ellipse_axes_px": [
+              69.39546203613281,
+              87.1237564086914
+            ],
+            "cap_axis_ratio": 0.7965159549664456,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.2082269861150136,
+              0.2855105833280394,
+              0.134233626027781
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030788696601837043,
+                0.06647260862294216,
+                0.21202290600091092
+              ],
+              "reconstructed_diameter_mm": 26.043487729770625,
+              "radial_error_p90_mm": 0.6821977894784365,
+              "all_outline_radial_error_p90_mm": 3.7217050770915696,
+              "maximum_inlier_angular_gap_deg": 53.93542485907354,
+              "ransac_inliers": 91,
+              "outline_points": 121,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824080641895508,
+            "joints": {
+              "shoulder_pan_joint": 0.619019091129303,
+              "shoulder_lift_joint": -1.3455265325358887,
+              "elbow_joint": 0.9519689718829554,
+              "wrist_1_joint": -1.177987889652588,
+              "wrist_2_joint": -1.5702617804156702,
+              "wrist_3_joint": -0.2925775686847132
+            },
+            "cap_ellipse_axes_px": [
+              69.69828796386719,
+              87.41632843017578
+            ],
+            "cap_axis_ratio": 0.7973142914545883,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.2083518900343997,
+              0.28543636176365383,
+              0.13423362602778105
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030803438787017176,
+                0.0666254793619307,
+                0.21203685436609016
+              ],
+              "reconstructed_diameter_mm": 25.896417825304972,
+              "radial_error_p90_mm": 0.5702138149636392,
+              "all_outline_radial_error_p90_mm": 4.67521105273634,
+              "maximum_inlier_angular_gap_deg": 60.13751757814877,
+              "ransac_inliers": 83,
+              "outline_points": 112,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824080675252930,
+            "joints": {
+              "shoulder_pan_joint": 0.619015634059906,
+              "shoulder_lift_joint": -1.3455220472863694,
+              "elbow_joint": 0.9519274870501917,
+              "wrist_1_joint": -1.1779669982245942,
+              "wrist_2_joint": -1.5702245871173304,
+              "wrist_3_joint": -0.29260141054262334
+            },
+            "cap_ellipse_axes_px": [
+              69.75167083740234,
+              87.78915405273438
+            ],
+            "cap_axis_ratio": 0.7945363136259744,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.20817423655224754,
+              0.28560090332590765,
+              0.13423362602778105
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030815687986942508,
+                0.06637304981141127,
+                0.2120366408058406
+              ],
+              "reconstructed_diameter_mm": 26.205071545791835,
+              "radial_error_p90_mm": 0.7593174310072369,
+              "all_outline_radial_error_p90_mm": 4.128292514082445,
+              "maximum_inlier_angular_gap_deg": 50.54210010385882,
+              "ransac_inliers": 95,
+              "outline_points": 118,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824080708610107,
+            "joints": {
+              "shoulder_pan_joint": 0.6190850734710693,
+              "shoulder_lift_joint": -1.34552654743705,
+              "elbow_joint": 0.9519107977496546,
+              "wrist_1_joint": -1.1779953104308625,
+              "wrist_2_joint": -1.5703237692462366,
+              "wrist_3_joint": -0.2925494352923792
+            },
+            "cap_ellipse_axes_px": [
+              69.61869049072266,
+              87.39707946777344
+            ],
+            "cap_axis_ratio": 0.7965791410271743,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.20830246730263197,
+              0.28543814864796013,
+              0.1342336260277811
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030773896839284193,
+                0.06654596326789823,
+                0.21204533223262906
+              ],
+              "reconstructed_diameter_mm": 26.020015168883788,
+              "radial_error_p90_mm": 0.6732535528901605,
+              "all_outline_radial_error_p90_mm": 4.3781611703143275,
+              "maximum_inlier_angular_gap_deg": 51.86660245556642,
+              "ransac_inliers": 90,
+              "outline_points": 111,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824080741967529,
+            "joints": {
+              "shoulder_pan_joint": 0.6189917922019958,
+              "shoulder_lift_joint": -1.345562295322754,
+              "elbow_joint": 0.9519527594195765,
+              "wrist_1_joint": -1.178008423452713,
+              "wrist_2_joint": -1.5703161398517054,
+              "wrist_3_joint": -0.29258662859071904
+            },
+            "cap_ellipse_axes_px": [
+              69.624755859375,
+              87.82211303710938
+            ],
+            "cap_axis_ratio": 0.7927929931491736,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.2084304721785783,
+              0.28539380395255853,
+              0.134233626027781
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.03083302884041461,
+                0.06670657847332943,
+                0.21203327418194493
+              ],
+              "reconstructed_diameter_mm": 25.785902601502777,
+              "radial_error_p90_mm": 0.5107009362272781,
+              "all_outline_radial_error_p90_mm": 4.681094505308124,
+              "maximum_inlier_angular_gap_deg": 65.46512169224935,
+              "ransac_inliers": 85,
+              "outline_points": 114,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824080775324951,
+            "joints": {
+              "shoulder_pan_joint": 0.6190436482429504,
+              "shoulder_lift_joint": -1.3455143880895157,
+              "elbow_joint": 0.9519436995135706,
+              "wrist_1_joint": -1.1779593390277405,
+              "wrist_2_joint": -1.5702837149249476,
+              "wrist_3_joint": -0.2925327459918421
+            },
+            "cap_ellipse_axes_px": [
+              69.9190444946289,
+              87.74266815185547
+            ],
+            "cap_axis_ratio": 0.7968648089618227,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.20850712780928127,
+              0.2853600966975808,
+              0.13423362602778105
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.03083124642126668,
+                0.06675704714785076,
+                0.21205527008123715
+              ],
+              "reconstructed_diameter_mm": 25.77674126513805,
+              "radial_error_p90_mm": 0.5164853314324478,
+              "all_outline_radial_error_p90_mm": 4.707796416247579,
+              "maximum_inlier_angular_gap_deg": 67.29854521833,
+              "ransac_inliers": 83,
+              "outline_points": 109,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824080842039795,
+            "joints": {
+              "shoulder_pan_joint": 0.6190071702003479,
+              "shoulder_lift_joint": -1.3455401074937363,
+              "elbow_joint": 0.9519246260272425,
+              "wrist_1_joint": -1.1780246955207367,
+              "wrist_2_joint": -1.5703118483172815,
+              "wrist_3_joint": -0.2926061789142054
+            },
+            "cap_ellipse_axes_px": [
+              69.88798522949219,
+              88.15613555908203
+            ],
+            "cap_axis_ratio": 0.7927750551480722,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.2083231053989289,
+              0.2855055124396061,
+              0.13423362602778102
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.03083431798259291,
+                0.066535607412865,
+                0.21202455242350365
+              ],
+              "reconstructed_diameter_mm": 26.026406223517426,
+              "radial_error_p90_mm": 0.6475389634227933,
+              "all_outline_radial_error_p90_mm": 4.266575650298371,
+              "maximum_inlier_angular_gap_deg": 56.19895662589971,
+              "ransac_inliers": 87,
+              "outline_points": 115,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824080875397461,
+            "joints": {
+              "shoulder_pan_joint": 0.6189994812011719,
+              "shoulder_lift_joint": -1.3455008429339905,
+              "elbow_joint": 0.9519479910479944,
+              "wrist_1_joint": -1.1780115228942414,
+              "wrist_2_joint": -1.570275608693258,
+              "wrist_3_joint": -0.2925518194781702
+            },
+            "cap_ellipse_axes_px": [
+              69.60090637207031,
+              88.0090103149414
+            ],
+            "cap_axis_ratio": 0.7908384166916836,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.20818023807512462,
+              0.2855961139783844,
+              0.13423362602778108
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030801035303456778,
+                0.06636438588848911,
+                0.21205014810261033
+              ],
+              "reconstructed_diameter_mm": 26.224758049066693,
+              "radial_error_p90_mm": 0.7506148589064183,
+              "all_outline_radial_error_p90_mm": 4.449287420099925,
+              "maximum_inlier_angular_gap_deg": 52.51008718147568,
+              "ransac_inliers": 101,
+              "outline_points": 124,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824080908754883,
+            "joints": {
+              "shoulder_pan_joint": 0.619015634059906,
+              "shoulder_lift_joint": -1.345542923813202,
+              "elbow_joint": 0.9518817106830042,
+              "wrist_1_joint": -1.1780041319182892,
+              "wrist_2_joint": -1.5702880064593714,
+              "wrist_3_joint": -0.29252368608583623
+            },
+            "cap_ellipse_axes_px": [
+              69.0687255859375,
+              88.38074493408203
+            ],
+            "cap_axis_ratio": 0.7814906475098369,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.2081011819486858,
+              0.28561203556874715,
+              0.13423362602778108
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030771265573977136,
+                0.0662954845549308,
+                0.2120191019532608
+              ],
+              "reconstructed_diameter_mm": 26.351821766238764,
+              "radial_error_p90_mm": 0.8979280349505009,
+              "all_outline_radial_error_p90_mm": 3.8160589140919567,
+              "maximum_inlier_angular_gap_deg": 51.489979794414644,
+              "ransac_inliers": 96,
+              "outline_points": 122,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824080975469727,
+            "joints": {
+              "shoulder_pan_joint": 0.619011402130127,
+              "shoulder_lift_joint": -1.345479966407158,
+              "elbow_joint": 0.9519065062152308,
+              "wrist_1_joint": -1.1779997509768982,
+              "wrist_2_joint": -1.5702865759478968,
+              "wrist_3_joint": -0.2925651709185999
+            },
+            "cap_ellipse_axes_px": [
+              69.45032501220703,
+              87.38198852539062
+            ],
+            "cap_axis_ratio": 0.7947899353655338,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.20841129433157862,
+              0.2853905835061291,
+              0.13423362602778108
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030794983371242618,
+                0.06667701675196136,
+                0.2120393823921154
+              ],
+              "reconstructed_diameter_mm": 25.889090519347313,
+              "radial_error_p90_mm": 0.5698650955048786,
+              "all_outline_radial_error_p90_mm": 4.600057078164974,
+              "maximum_inlier_angular_gap_deg": 55.12120580359056,
+              "ransac_inliers": 85,
+              "outline_points": 113,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824081008827148,
+            "joints": {
+              "shoulder_pan_joint": 0.619023323059082,
+              "shoulder_lift_joint": -1.345500872736313,
+              "elbow_joint": 0.9519198576556605,
+              "wrist_1_joint": -1.1780160528472443,
+              "wrist_2_joint": -1.5702922979937952,
+              "wrist_3_joint": -0.2925451437579554
+            },
+            "cap_ellipse_axes_px": [
+              69.7902603149414,
+              88.38397979736328
+            ],
+            "cap_axis_ratio": 0.7896256818820397,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.2082150047355516,
+              0.28559562976363273,
+              0.13423362602778102
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030830002019697808,
+                0.06640803198216196,
+                0.2120385308048942
+              ],
+              "reconstructed_diameter_mm": 26.16982380266702,
+              "radial_error_p90_mm": 0.7419990712358142,
+              "all_outline_radial_error_p90_mm": 4.179268601186073,
+              "maximum_inlier_angular_gap_deg": 54.05779395711801,
+              "ransac_inliers": 91,
+              "outline_points": 119,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824081042184814,
+            "joints": {
+              "shoulder_pan_joint": 0.6190478801727295,
+              "shoulder_lift_joint": -1.3455474835685273,
+              "elbow_joint": 0.9519394079791468,
+              "wrist_1_joint": -1.1780247551253815,
+              "wrist_2_joint": -1.570279900227682,
+              "wrist_3_joint": -0.29252797762026006
+            },
+            "cap_ellipse_axes_px": [
+              69.61088562011719,
+              87.55567169189453
+            ],
+            "cap_axis_ratio": 0.7950471314419877,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.20837781324415292,
+              0.2854561458075736,
+              0.13423362602778102
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.03082933643541272,
+                0.06659372835900614,
+                0.21204129903509344
+              ],
+              "reconstructed_diameter_mm": 25.983649478837613,
+              "radial_error_p90_mm": 0.662846717014801,
+              "all_outline_radial_error_p90_mm": 4.51921168686483,
+              "maximum_inlier_angular_gap_deg": 54.77714441388027,
+              "ransac_inliers": 93,
+              "outline_points": 118,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824081075542236,
+            "joints": {
+              "shoulder_pan_joint": 0.6190308332443237,
+              "shoulder_lift_joint": -1.3455175918391724,
+              "elbow_joint": 0.9519246260272425,
+              "wrist_1_joint": -1.178020403986313,
+              "wrist_2_joint": -1.5703490416156214,
+              "wrist_3_joint": -0.2925685087787073
+            },
+            "cap_ellipse_axes_px": [
+              69.41648864746094,
+              88.55175018310547
+            ],
+            "cap_axis_ratio": 0.7839087144401208,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.20829396122166693,
+              0.285516029471233,
+              0.1342336260277811
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030818042503158533,
+                0.06648706877493031,
+                0.21203917656373192
+              ],
+              "reconstructed_diameter_mm": 26.08481143576142,
+              "radial_error_p90_mm": 0.6446033888528009,
+              "all_outline_radial_error_p90_mm": 4.158723293859096,
+              "maximum_inlier_angular_gap_deg": 52.05565416694661,
+              "ransac_inliers": 93,
+              "outline_points": 116,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824081142257080,
+            "joints": {
+              "shoulder_pan_joint": 0.6189952492713928,
+              "shoulder_lift_joint": -1.3455175918391724,
+              "elbow_joint": 0.9519136587726038,
+              "wrist_1_joint": -1.1780159932425995,
+              "wrist_2_joint": -1.5703209082232874,
+              "wrist_3_joint": -0.2925494352923792
+            },
+            "cap_ellipse_axes_px": [
+              69.63517761230469,
+              87.8279037475586
+            ],
+            "cap_axis_ratio": 0.7928593834193655,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.2083749875673014,
+              0.2854558641300112,
+              0.134233626027781
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.03080680907961096,
+                0.06659382208360531,
+                0.2120637281454469
+              ],
+              "reconstructed_diameter_mm": 26.051321123206318,
+              "radial_error_p90_mm": 0.6931490313160954,
+              "all_outline_radial_error_p90_mm": 4.661615688272159,
+              "maximum_inlier_angular_gap_deg": 54.808418215739266,
+              "ransac_inliers": 95,
+              "outline_points": 124,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824081208972168,
+            "joints": {
+              "shoulder_pan_joint": 0.619011402130127,
+              "shoulder_lift_joint": -1.3455683600953598,
+              "elbow_joint": 0.9519150892840784,
+              "wrist_1_joint": -1.1780611735633393,
+              "wrist_2_joint": -1.5703042189227503,
+              "wrist_3_joint": -0.2925494352923792
+            },
+            "cap_ellipse_axes_px": [
+              69.49352264404297,
+              88.35260772705078
+            ],
+            "cap_axis_ratio": 0.7865474990702085,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.2083392168872879,
+              0.28541873421483144,
+              0.13423362602778108
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030781022730126215,
+                0.06660013994432744,
+                0.2120444194470898
+              ],
+              "reconstructed_diameter_mm": 26.001388798325856,
+              "radial_error_p90_mm": 0.7295231989731127,
+              "all_outline_radial_error_p90_mm": 3.8958142893175967,
+              "maximum_inlier_angular_gap_deg": 56.689272831835815,
+              "ransac_inliers": 94,
+              "outline_points": 115,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824081242329590,
+            "joints": {
+              "shoulder_pan_joint": 0.6190037131309509,
+              "shoulder_lift_joint": -1.3455355328372498,
+              "elbow_joint": 0.9519227186786097,
+              "wrist_1_joint": -1.1779833895019074,
+              "wrist_2_joint": -1.5702889601336878,
+              "wrist_3_joint": -0.29255658784975225
+            },
+            "cap_ellipse_axes_px": [
+              69.40596771240234,
+              87.61582946777344
+            ],
+            "cap_axis_ratio": 0.7921624224071406,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.2082215108255347,
+              0.2855210895555481,
+              0.13423362602778097
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030766794066033373,
+                0.0664559597379282,
+                0.21204909789223886
+              ],
+              "reconstructed_diameter_mm": 26.188213702324266,
+              "radial_error_p90_mm": 0.7679808397915842,
+              "all_outline_radial_error_p90_mm": 4.39071195486966,
+              "maximum_inlier_angular_gap_deg": 54.205168751174895,
+              "ransac_inliers": 93,
+              "outline_points": 119,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824081275687012,
+            "joints": {
+              "shoulder_pan_joint": 0.6190360188484192,
+              "shoulder_lift_joint": -1.3455384534648438,
+              "elbow_joint": 0.9518983999835413,
+              "wrist_1_joint": -1.178020403986313,
+              "wrist_2_joint": -1.5702713171588343,
+              "wrist_3_joint": -0.29257327715028936
+            },
+            "cap_ellipse_axes_px": [
+              69.55696868896484,
+              88.50363159179688
+            ],
+            "cap_axis_ratio": 0.7859221981961231,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.20833301268574,
+              0.2854163282744339,
+              0.13423362602778102
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.03078688503330794,
+                0.06660900987856064,
+                0.2120147633450375
+              ],
+              "reconstructed_diameter_mm": 25.990727631262597,
+              "radial_error_p90_mm": 0.5669107235371481,
+              "all_outline_radial_error_p90_mm": 4.775597655431115,
+              "maximum_inlier_angular_gap_deg": 55.92243467561384,
+              "ransac_inliers": 84,
+              "outline_points": 111,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824081309044434,
+            "joints": {
+              "shoulder_pan_joint": 0.6190037131309509,
+              "shoulder_lift_joint": -1.3454816204360505,
+              "elbow_joint": 0.9519599119769495,
+              "wrist_1_joint": -1.1779711109450837,
+              "wrist_2_joint": -1.5702665487872522,
+              "wrist_3_joint": -0.2925685087787073
+            },
+            "cap_ellipse_axes_px": [
+              69.84329986572266,
+              88.50912475585938
+            ],
+            "cap_axis_ratio": 0.7891084682892989,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.20830417482054617,
+              0.28549750473443203,
+              0.13423362602778108
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030812775249372232,
+                0.066512890817002,
+                0.21205711039053313
+              ],
+              "reconstructed_diameter_mm": 26.123036421675682,
+              "radial_error_p90_mm": 0.6807656933528852,
+              "all_outline_radial_error_p90_mm": 4.408226169703345,
+              "maximum_inlier_angular_gap_deg": 54.40278449300993,
+              "ransac_inliers": 88,
+              "outline_points": 116,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824081342401855,
+            "joints": {
+              "shoulder_pan_joint": 0.6189756393432617,
+              "shoulder_lift_joint": -1.3455592852881928,
+              "elbow_joint": 0.9518893400775355,
+              "wrist_1_joint": -1.177975521688797,
+              "wrist_2_joint": -1.5702832380877894,
+              "wrist_3_joint": -0.2925370375262659
+            },
+            "cap_ellipse_axes_px": [
+              69.61432647705078,
+              88.22134399414062
+            ],
+            "cap_axis_ratio": 0.7890871225184956,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.20828929131186452,
+              0.28546049594539386,
+              0.134233626027781
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030778932292908234,
+                0.06652015142248487,
+                0.2120252170986446
+              ],
+              "reconstructed_diameter_mm": 26.139839848359024,
+              "radial_error_p90_mm": 0.6786073677364217,
+              "all_outline_radial_error_p90_mm": 3.9776693207441203,
+              "maximum_inlier_angular_gap_deg": 56.279176066748526,
+              "ransac_inliers": 89,
+              "outline_points": 111,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824081375759521,
+            "joints": {
+              "shoulder_pan_joint": 0.6189910173416138,
+              "shoulder_lift_joint": -1.345480055814125,
+              "elbow_joint": 0.9519198576556605,
+              "wrist_1_joint": -1.1779996913722535,
+              "wrist_2_joint": -1.5703190008746546,
+              "wrist_3_joint": -0.2926061789142054
+            },
+            "cap_ellipse_axes_px": [
+              69.56013488769531,
+              87.97758483886719
+            ],
+            "cap_axis_ratio": 0.790657472753954,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.20825269725744647,
+              0.28555194490395813,
+              0.13423362602778108
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030827813215348776,
+                0.06643045313155213,
+                0.2120372532415955
+              ],
+              "reconstructed_diameter_mm": 26.208515203451466,
+              "radial_error_p90_mm": 0.7239597473271049,
+              "all_outline_radial_error_p90_mm": 3.8825140720850797,
+              "maximum_inlier_angular_gap_deg": 54.725443022995,
+              "ransac_inliers": 94,
+              "outline_points": 119,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824081409116943,
+            "joints": {
+              "shoulder_pan_joint": 0.6189544796943665,
+              "shoulder_lift_joint": -1.3455474835685273,
+              "elbow_joint": 0.9519408384906214,
+              "wrist_1_joint": -1.1779996913722535,
+              "wrist_2_joint": -1.5702922979937952,
+              "wrist_3_joint": -0.2925022284137171
+            },
+            "cap_ellipse_axes_px": [
+              69.85897827148438,
+              87.90293884277344
+            ],
+            "cap_axis_ratio": 0.7947285857693202,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.2082688178404482,
+              0.28545420920966913,
+              0.13423362602778102
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030778591470646266,
+                0.06652421101063569,
+                0.2120160511531988
+              ],
+              "reconstructed_diameter_mm": 26.089915691545432,
+              "radial_error_p90_mm": 0.6802868813983051,
+              "all_outline_radial_error_p90_mm": 4.346608228040765,
+              "maximum_inlier_angular_gap_deg": 51.908644792110564,
+              "ransac_inliers": 92,
+              "outline_points": 117,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824081442474365,
+            "joints": {
+              "shoulder_pan_joint": 0.619019091129303,
+              "shoulder_lift_joint": -1.3455053728869935,
+              "elbow_joint": 0.9519808928119105,
+              "wrist_1_joint": -1.1779921513846894,
+              "wrist_2_joint": -1.5703166166888636,
+              "wrist_3_joint": -0.29254132906068975
+            },
+            "cap_ellipse_axes_px": [
+              69.53707122802734,
+              88.09906005859375
+            ],
+            "cap_axis_ratio": 0.7893054838698503,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.20845351616502794,
+              0.28537922880915684,
+              0.13423362602778097
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.03080791785732287,
+                0.06670812745977836,
+                0.21207691731526487
+              ],
+              "reconstructed_diameter_mm": 25.891284301240077,
+              "radial_error_p90_mm": 0.5256783303374726,
+              "all_outline_radial_error_p90_mm": 4.627000267984042,
+              "maximum_inlier_angular_gap_deg": 65.53973541206352,
+              "ransac_inliers": 83,
+              "outline_points": 111,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824081475831787,
+            "joints": {
+              "shoulder_pan_joint": 0.6190071702003479,
+              "shoulder_lift_joint": -1.3455980581096192,
+              "elbow_joint": 0.9519065062152308,
+              "wrist_1_joint": -1.1780159634402771,
+              "wrist_2_joint": -1.5702922979937952,
+              "wrist_3_joint": -0.2925823370562952
+            },
+            "cap_ellipse_axes_px": [
+              70.01026153564453,
+              88.577880859375
+            ],
+            "cap_axis_ratio": 0.7903808587020934,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.20835993273048475,
+              0.28547518841058195,
+              0.13423362602778113
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030820664321004235,
+                0.06657360892301771,
+                0.21206490009667556
+              ],
+              "reconstructed_diameter_mm": 26.04138052592489,
+              "radial_error_p90_mm": 0.6905005938999339,
+              "all_outline_radial_error_p90_mm": 4.402323966774273,
+              "maximum_inlier_angular_gap_deg": 55.531815673488545,
+              "ransac_inliers": 92,
+              "outline_points": 120,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824081509189209,
+            "joints": {
+              "shoulder_pan_joint": 0.6190113425254822,
+              "shoulder_lift_joint": -1.345570908193924,
+              "elbow_joint": 0.9518983999835413,
+              "wrist_1_joint": -1.1780204635909577,
+              "wrist_2_joint": -1.5702999273883265,
+              "wrist_3_joint": -0.2925685087787073
+            },
+            "cap_ellipse_axes_px": [
+              69.4375991821289,
+              88.10808563232422
+            ],
+            "cap_axis_ratio": 0.7880956518779967,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.20836846017655045,
+              0.2854076583041056,
+              0.13423362602778105
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030777301323585485,
+                0.06660801929444975,
+                0.21206020572717102
+              ],
+              "reconstructed_diameter_mm": 25.99457546525025,
+              "radial_error_p90_mm": 0.7066693047813288,
+              "all_outline_radial_error_p90_mm": 4.138797307311948,
+              "maximum_inlier_angular_gap_deg": 53.48711820190127,
+              "ransac_inliers": 90,
+              "outline_points": 117,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824081575904297,
+            "joints": {
+              "shoulder_pan_joint": 0.618970513343811,
+              "shoulder_lift_joint": -1.3455590170672913,
+              "elbow_joint": 0.9519065062152308,
+              "wrist_1_joint": -1.178016023044922,
+              "wrist_2_joint": -1.570306126271383,
+              "wrist_3_joint": -0.29252320924867803
+            },
+            "cap_ellipse_axes_px": [
+              69.56839752197266,
+              87.74942779541016
+            ],
+            "cap_axis_ratio": 0.792807420740942,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.20838571526810362,
+              0.28548428840179046,
+              0.1342336260277811
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030845722966290234,
+                0.06660099409202143,
+                0.21204135852976166
+              ],
+              "reconstructed_diameter_mm": 25.975876213746517,
+              "radial_error_p90_mm": 0.6582999129808329,
+              "all_outline_radial_error_p90_mm": 4.482354671282829,
+              "maximum_inlier_angular_gap_deg": 56.6674336073927,
+              "ransac_inliers": 90,
+              "outline_points": 121,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824081609261719,
+            "joints": {
+              "shoulder_pan_joint": 0.619040310382843,
+              "shoulder_lift_joint": -1.3455067735961457,
+              "elbow_joint": 0.9519107977496546,
+              "wrist_1_joint": -1.1780284208110352,
+              "wrist_2_joint": -1.5702956358539026,
+              "wrist_3_joint": -0.29252797762026006
+            },
+            "cap_ellipse_axes_px": [
+              69.45276641845703,
+              88.28390502929688
+            ],
+            "cap_axis_ratio": 0.7866979422286456,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.20823575170932085,
+              0.2854953208175597,
+              0.13423362602778105
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030762521576928506,
+                0.0664904016732998,
+                0.2120479779869502
+              ],
+              "reconstructed_diameter_mm": 26.134003542239927,
+              "radial_error_p90_mm": 0.7319971332478761,
+              "all_outline_radial_error_p90_mm": 3.945910248246596,
+              "maximum_inlier_angular_gap_deg": 56.373837851633475,
+              "ransac_inliers": 91,
+              "outline_points": 109,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824081675976563,
+            "joints": {
+              "shoulder_pan_joint": 0.6190275549888611,
+              "shoulder_lift_joint": -1.3455471408418198,
+              "elbow_joint": 0.9519107977496546,
+              "wrist_1_joint": -1.1780011516860505,
+              "wrist_2_joint": -1.5702474753009241,
+              "wrist_3_joint": -0.29258996645082647
+            },
+            "cap_ellipse_axes_px": [
+              69.67522430419922,
+              87.80288696289062
+            ],
+            "cap_axis_ratio": 0.7935413824564452,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          },
+          {
+            "cap_base_m": [
+              0.20832212091253588,
+              0.28541194563334477,
+              0.134233626027781
+            ],
+            "marker_base_m": [
+              0.026668189091965826,
+              0.2996503496554964,
+              0.012233626027781047
+            ],
+            "size_only_cap_base_m": null,
+            "reconstructed_cap": {
+              "camera_centre_m": [
+                0.030782058125154443,
+                0.06658712112401328,
+                0.21202164612991753
+              ],
+              "reconstructed_diameter_mm": 26.002935618313796,
+              "radial_error_p90_mm": 0.7159604636577167,
+              "all_outline_radial_error_p90_mm": 4.450258259197261,
+              "maximum_inlier_angular_gap_deg": 56.710557079307335,
+              "ransac_inliers": 87,
+              "outline_points": 116,
+              "method": "known-height plane + contour circle RANSAC",
+              "assumed_height_above_marker_m": 0.122
+            },
+            "image_stamp_ns": 1794824081709333984,
+            "joints": {
+              "shoulder_pan_joint": 0.6189910173416138,
+              "shoulder_lift_joint": -1.3455265325358887,
+              "elbow_joint": 0.9519932905780237,
+              "wrist_1_joint": -1.1779877108386536,
+              "wrist_2_joint": -1.5703042189227503,
+              "wrist_3_joint": -0.2925608793841761
+            },
+            "cap_ellipse_axes_px": [
+              69.76956176757812,
+              88.20417022705078
+            ],
+            "cap_axis_ratio": 0.7910007155895328,
+            "marker_corners_px": [],
+            "marker_position_source": "preflight_fixed_plane",
+            "marker_pose_candidates": []
+          }
+        ],
+        "created_unix": 1794824081.76218,
+        "skipped_reasons": {
+          "Waiting for joints covering the image timestamp": 10,
+          "Image/joint timing differs by more than 5 ms": 114
+        },
+        "candidate_sha256": "e44abda926bb90e7fb4f998b007b7a0942c43edbf98a5288b54bdd6593fa048c",
+        "tcp_sha256": "59bba63af532aa10158247d50614d468edb52c3d4200faddf6b8193c83b842f6",
+        "model_sha256": "4f36289a0d701acf6b28e57cfc061a5d90a48eb4c4e2995ce83c39c09bd5d414",
+        "cap_peak_to_peak_mm": [
+          0.40594586059547466,
+          0.25193887116636837,
+          1.942890293094024e-13
+        ],
+        "marker_peak_to_peak_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "scene_shift_m": [
+        0.0007815270024448262,
+        -0.0007116191261284932,
+        0.0
+      ],
+      "aligned": true
+    },
+    {
+      "action": "pick",
+      "measured_tool_m": [
+        0.20315781965904212,
+        0.2990893440351321,
+        0.2790224976198655
+      ],
+      "time": 1794824094.433392
+    },
+    {
+      "action": "grip",
+      "time": 1794824094.4845304,
+      "verified": false
+    },
+    {
+      "action": "lift",
+      "measured_tool_m": [
+        0.2035226817192916,
+        0.2987137481823625,
+        0.3729848400727984
+      ],
+      "time": 1794824109.3433747
+    },
+    {
+      "action": "above_place",
+      "measured_tool_m": [
+        0.021891267869718015,
+        0.31011652776072507,
+        0.374016632418574
+      ],
+      "time": 1794824129.5508437
+    },
+    {
+      "action": "place",
+      "measured_tool_m": [
+        0.020252082347090857,
+        0.31031662203779264,
+        0.29508899463429006
+      ],
+      "time": 1794824139.6544406
+    },
+    {
+      "action": "release",
+      "time": 1794824139.7055109,
+      "verified": false
+    },
+    {
+      "action": "retreat",
+      "measured_tool_m": [
+        0.020665462721559804,
+        0.3101451567266303,
+        0.37289081311417926
+      ],
+      "time": 1794824152.79516
+    }
+  ]
+}

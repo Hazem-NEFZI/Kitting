@@ -1,0 +1,50 @@
+{
+  "robot_motion": false,
+  "losses": 4,
+  "recoveries": 4,
+  "final_state": "TRACKING",
+  "passed": true,
+  "events": [
+    {
+      "elapsed_s": 0.02031074900060048,
+      "state": "ACQUIRING"
+    },
+    {
+      "elapsed_s": 0.16644139900017763,
+      "state": "TRACKING"
+    },
+    {
+      "elapsed_s": 2.5913659899997583,
+      "state": "LOST"
+    },
+    {
+      "elapsed_s": 5.593495862000054,
+      "state": "TRACKING"
+    },
+    {
+      "elapsed_s": 8.128923690999727,
+      "state": "LOST"
+    },
+    {
+      "elapsed_s": 10.430381500000294,
+      "state": "TRACKING"
+    },
+    {
+      "elapsed_s": 20.73787850900044,
+      "state": "LOST"
+    },
+    {
+      "elapsed_s": 22.83945051000046,
+      "state": "TRACKING"
+    },
+    {
+      "elapsed_s": 25.908276527000453,
+      "state": "LOST"
+    },
+    {
+      "elapsed_s": 27.275882848000037,
+      "state": "TRACKING"
+    }
+  ],
+  "limitation": "Stationary visibility test only. No search motion or controller recovery is validated."
+}

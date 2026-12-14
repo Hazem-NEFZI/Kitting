@@ -1,0 +1,282 @@
+{
+  "operation": "plan",
+  "completed": true,
+  "seconds": 1.585747260000062,
+  "preceding_phases": [
+    {
+      "name": "rpc",
+      "started_monotonic_s": 7250.673235894,
+      "service": "/move_group/get_parameters",
+      "attempt": 1,
+      "seconds": 0.0012839529999837396,
+      "scope": "before_operation"
+    },
+    {
+      "name": "rpc",
+      "started_monotonic_s": 7250.675903511,
+      "service": "/robot_state_publisher/get_parameters",
+      "attempt": 1,
+      "seconds": 0.0008418879997407203,
+      "scope": "before_operation"
+    },
+    {
+      "name": "rpc",
+      "started_monotonic_s": 7250.679864731,
+      "service": "/move_group/get_parameters",
+      "attempt": 1,
+      "seconds": 0.0016045430002122885,
+      "scope": "before_operation"
+    },
+    {
+      "name": "discover_model",
+      "started_monotonic_s": 7250.672342958,
+      "seconds": 0.010131054999874323,
+      "scope": "before_operation"
+    },
+    {
+      "name": "calibration",
+      "started_monotonic_s": 7250.682482792,
+      "seconds": 0.10996996199992282,
+      "scope": "before_operation"
+    },
+    {
+      "name": "rpc",
+      "started_monotonic_s": 7250.804661466,
+      "service": "/controller_manager/list_controllers",
+      "attempt": 1,
+      "seconds": 0.002117373000146472,
+      "scope": "before_operation"
+    },
+    {
+      "name": "rpc",
+      "started_monotonic_s": 7250.807938113,
+      "service": "/move_group/get_parameters",
+      "attempt": 1,
+      "seconds": 0.0009277130002374179,
+      "scope": "before_operation"
+    },
+    {
+      "name": "calibration",
+      "started_monotonic_s": 7251.054322101,
+      "seconds": 0.076188856999579,
+      "scope": "before_operation"
+    },
+    {
+      "name": "readiness",
+      "started_monotonic_s": 7250.792464805,
+      "seconds": 0.33807660499951453,
+      "scope": "before_operation"
+    },
+    {
+      "name": "measurement",
+      "started_monotonic_s": 7251.130555208,
+      "seconds": 0.10050632200000109,
+      "scope": "before_operation"
+    },
+    {
+      "name": "measurement",
+      "started_monotonic_s": 7251.431179582,
+      "seconds": 0.10059311099939805,
+      "scope": "before_operation"
+    },
+    {
+      "name": "stationary",
+      "started_monotonic_s": 7251.130550908,
+      "seconds": 0.40123710699936055,
+      "scope": "before_operation"
+    },
+    {
+      "name": "rpc",
+      "started_monotonic_s": 7251.572908748,
+      "service": "/get_planning_scene",
+      "attempt": 1,
+      "seconds": 0.0036426779997782432,
+      "scope": "before_operation"
+    },
+    {
+      "name": "scene_snapshot",
+      "started_monotonic_s": 7251.544367645,
+      "seconds": 0.03322826199928386,
+      "scope": "before_operation"
+    },
+    {
+      "name": "rpc",
+      "started_monotonic_s": 7251.579121975,
+      "service": "/get_planning_scene",
+      "attempt": 1,
+      "seconds": 0.002270271999805118,
+      "scope": "before_operation"
+    },
+    {
+      "name": "scene_snapshot",
+      "started_monotonic_s": 7251.578465436,
+      "seconds": 0.003926182999748562,
+      "scope": "before_operation"
+    }
+  ],
+  "phases": [
+    {
+      "name": "rpc",
+      "started_monotonic_s": 7251.585679207,
+      "service": "/move_group/get_parameters",
+      "attempt": 1,
+      "seconds": 0.0009683759999461472
+    },
+    {
+      "name": "rpc",
+      "started_monotonic_s": 7251.587572239,
+      "service": "/robot_state_publisher/get_parameters",
+      "attempt": 1,
+      "seconds": 0.0007858529997974983
+    },
+    {
+      "name": "rpc",
+      "started_monotonic_s": 7251.619918991,
+      "service": "/move_group/get_parameters",
+      "attempt": 1,
+      "seconds": 0.0034208520000902354
+    },
+    {
+      "name": "discover_model",
+      "started_monotonic_s": 7251.584813591,
+      "seconds": 0.04049587200006499
+    },
+    {
+      "name": "measurement",
+      "started_monotonic_s": 7251.625340182,
+      "seconds": 0.10043293199942127
+    },
+    {
+      "name": "measurement",
+      "started_monotonic_s": 7251.925793974,
+      "seconds": 0.10047025699986989
+    },
+    {
+      "name": "stationary",
+      "started_monotonic_s": 7251.625326778,
+      "seconds": 0.4009489249992839
+    },
+    {
+      "name": "rpc",
+      "started_monotonic_s": 7252.02734906,
+      "service": "/compute_fk",
+      "attempt": 1,
+      "seconds": 0.0009407070001543616
+    },
+    {
+      "name": "fk",
+      "started_monotonic_s": 7252.026284332,
+      "seconds": 0.002452223000545928
+    },
+    {
+      "name": "rpc",
+      "started_monotonic_s": 7252.029825744,
+      "service": "/check_state_validity",
+      "attempt": 1,
+      "seconds": 0.0007802430000083405
+    },
+    {
+      "name": "rpc",
+      "started_monotonic_s": 7252.031468807,
+      "service": "/get_planning_scene",
+      "attempt": 1,
+      "seconds": 0.002290407000145933
+    },
+    {
+      "name": "scene_snapshot",
+      "started_monotonic_s": 7252.030938975,
+      "seconds": 0.003844609999759996
+    },
+    {
+      "name": "scene_hash",
+      "started_monotonic_s": 7252.030934154,
+      "seconds": 0.004058638000060455
+    },
+    {
+      "name": "planner",
+      "started_monotonic_s": 7252.042838269,
+      "service": "/compute_cartesian_path",
+      "attempt": 1,
+      "seconds": 0.03843591300028493
+    },
+    {
+      "name": "dynamics_fit",
+      "started_monotonic_s": 7252.082795772,
+      "seconds": 0.02582461800011515
+    },
+    {
+      "name": "collision_check",
+      "started_monotonic_s": 7252.110702007,
+      "samples": 200,
+      "seconds": 0.1365417469996828
+    },
+    {
+      "name": "path_validation",
+      "started_monotonic_s": 7252.108662998,
+      "seconds": 0.1386120690003736
+    },
+    {
+      "name": "rpc",
+      "started_monotonic_s": 7252.248283423,
+      "service": "/compute_fk",
+      "attempt": 1,
+      "seconds": 0.001074927999979991
+    },
+    {
+      "name": "fk",
+      "started_monotonic_s": 7252.247427909,
+      "seconds": 0.0023697830001765396
+    },
+    {
+      "name": "rpc",
+      "started_monotonic_s": 7252.250444403,
+      "service": "/get_planning_scene",
+      "attempt": 1,
+      "seconds": 0.002541492000091239
+    },
+    {
+      "name": "scene_snapshot",
+      "started_monotonic_s": 7252.249826783,
+      "seconds": 0.004325412000071083
+    },
+    {
+      "name": "scene_hash",
+      "started_monotonic_s": 7252.249822822,
+      "seconds": 0.004558761000225786
+    },
+    {
+      "name": "measurement",
+      "started_monotonic_s": 7252.254389499,
+      "seconds": 0.10057929300000978
+    },
+    {
+      "name": "rpc",
+      "started_monotonic_s": 7252.355895078,
+      "service": "/controller_manager/list_controllers",
+      "attempt": 1,
+      "seconds": 0.0014611920005336287
+    },
+    {
+      "name": "rpc",
+      "started_monotonic_s": 7252.358284905,
+      "service": "/move_group/get_parameters",
+      "attempt": 1,
+      "seconds": 0.0007742810003037448
+    },
+    {
+      "name": "calibration",
+      "started_monotonic_s": 7252.562202429,
+      "seconds": 0.09831813700020575
+    },
+    {
+      "name": "readiness",
+      "started_monotonic_s": 7252.354996416,
+      "seconds": 0.3055652459997873
+    },
+    {
+      "name": "display",
+      "started_monotonic_s": 7252.667417752,
+      "seconds": 0.5005182260001675
+    }
+  ]
+}

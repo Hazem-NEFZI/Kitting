@@ -1,0 +1,141 @@
+One-click lying cycle implementation status — 2026-12-14
+
+Requested behavior: Start mission searches and localizes the bottle and marker,
+adapts taught pickup/place geometry, picks, transfers, releases, retreats and
+returns to the saved search-start Home without per-stage button presses.
+
+STATUS: NOT IMPLEMENTED AS AN ENABLED PHYSICAL FULL-CYCLE EXECUTOR.
+Do not treat adapted target generation or endpoint IK as execution approval.
+
+LATEST RESULT: the ~4.2 mm shoulder overlap is resolved in a new 6 mm capward
+grasp/placement proposal. The original taught grasp is preserved. With the
+measured finger/cap candidate geometry, exact saved carry calibration and a
+fixed world bottle, real isolated FCL accepts the corrected release. MoveIt
+computes 100% of the retreat; 104 interpolated samples pass on both checks.
+This is ready for supervised physical review, not full-cycle enablement.
+
+Completed:
+- Object-relative pickup target adaptation using cap position and directed axis.
+- Marker-relative placement position/yaw from 20 known-height corner fits.
+- Original taught Home joint counts retained.
+- Separate kinematic-description and complete-planner model fingerprints.
+- Original successful teaching backup preserved; candidate recipe separate.
+- Automatic search handoff writes adapted proposals, still returns validation pause.
+- Fixed duplicate world-bottle bookkeeping on detach/release.
+
+Verified in isolated MoveIt (domain 98, localhost only, no hardware driver):
+- Exactly one world bottle after release; reattachment removes its world copy.
+- Adaptively retimed transport checked twice with real FCL, 221 samples/pass.
+- Recorded release remains invalid: gripper proxy / released bottle collision
+  depth 38.171566 mm. This is a conservative-model intersection, not proof
+  of physical collision; it must not be silently waived.
+
+Remaining before complete-cycle enablement:
+- Physically review the measured finger/cap candidate and bounded capward grasp
+  correction. The recorded-layout corrected release/retreat now passes offline;
+  install/review the exact geometry and plan afresh before any physical move.
+- Validate cap/finger clearance after adapting to a different bottle location/yaw.
+- Implement the complete cycle state machine, per-transition live planning,
+  pre-descent reobservation, conservative payload transitions, cancellation,
+  stop-on-fault behavior, and durable step/holding-state logging.
+- Handle command-only gripper operation explicitly: no measured width or
+  grip/release feedback is currently available. Successful SetIO is not proof
+  of physical grasp/release. Do not silently mark fingers empty.
+- The original Place pose was a release-clearance pose; modeled settling onto
+  the 46 mm rigid cover and supported-release behavior need validation.
+- Preserve/review the destination collision model when the marker box moves.
+
+Artifacts:
+  tp_data/vision/lying_bottle/recipe_candidate.json
+  tp_data/vision/search/adapted_lying_trial.json
+The current adapted trial is historical-only geometry, not fresh authorization.
+The teaching store remains sequence_execution_enabled=false.
+
+Isolated evidence:
+  /tmp/ur-kitting-scene-offline-2jdd65xo/report.json
+
+Manufacturer-based finger candidate (not applied to physical scene):
+  tp_data/vision/search/gripper_finger_candidate.json
+  Source: https://github.com/OnRobot/onrobot-ros2/blob/main/onrobot_2fg7/urdf/onrobot_2fg7_macro.xacro
+  Stock inward silicone primitives, supplied 37 mm opening, 35 mm transverse
+  breadth, and existing TCP. Yaw/TCP-to-base alignment remain assumptions.
+  Candidate isolated release collision depth: 6.410581 mm (still invalid).
+  Keep environment_verified=false; do not activate by copying this JSON.
+  More accurate fingers alone do not certify the coarse cylindrical bottle
+  envelope at the cap/shoulder transition or the physical release corridor.
+  Latest isolated evidence: /tmp/ur-kitting-scene-offline-iq566hmp/report.json
+
+Software validation:
+  Vision package suite: 467 passed before the final two recipe tests and
+  five candidate tests; focused suite after those additions: 64 passed.
+  Cartesian package suite: 71 passed.
+  No physical robot movement, gripper commands or live-domain scene changes
+  were sent by the assistant during this implementation work.
+
+Follow-up component isolation — 2026-12-14:
+- Extended the isolated integration diagnostic to test each assembly component
+  separately, retaining the bottle and ACM and restoring the complete candidate
+  in a finally block. Reduced diagnostic scenes are never execution approvals.
+- Real FCL identifies right silicone tip / bottle overlap of 6.410581 mm and
+  left silicone tip / bottle overlap of 4.601452 mm. Body, both stems, camera
+  and bridge individually report no collision at this recorded release state.
+- This localizes the unverified candidate failure; it does not establish that
+  the physical tips collide or that either model can safely be shrunk.
+- Focused recipe/candidate/teaching/automatic-handoff tests rerun: 64 passed.
+- Isolated integration completed without hardware driver, arm or gripper calls:
+  /tmp/ur-kitting-scene-offline-wtpya07c/report.json
+- Full-cycle execution remains disabled. Its state machine is still pending;
+  resolving geometry alone does not implement one-click execution.
+
+Measured-model correction — 2026-12-14:
+- Added bottle_profile.py: separate 26 mm diameter / 25 mm long cap from the
+  40 mm diameter / 128 mm total bottle. Preserve the observed axis and centre,
+  the 2 mm padding, and full body diameter for the unmeasured shoulder.
+  No guessed taper, reduced construction margin or collision allowance.
+- Added build_measured() in gripper_candidate.py: mounted-tool body and two
+  separate fingers using the existing measurements. Enclose differing prior
+  finger reports with 45 mm length, 35 mm breadth and 11 mm closing thickness;
+  retain the 37 mm nominal opening. The 7 mm earlier thickness is covered by
+  the larger 11 mm bound. The actual opening and mount alignment remain
+  unverified. Camera and bracket components are preserved.
+- Saved separate review artifacts (not applied to physical MoveIt):
+  tp_data/vision/search/gripper_measured_candidate.json
+  tp_data/vision/lying_bottle/bottle_profile_candidate.json
+- Real FCL using BOTH corrected candidates still rejects the recorded release:
+  4.186442 mm bottle / assembly overlap. Retreat is not checked from an invalid
+  start state and is not labeled valid. This is unresolved clearance under
+  the stated dimensions, padding and registration, not proof of actual contact.
+- Evidence: /tmp/ur-kitting-scene-offline-otwreliw/report.json
+- New measured-gripper and bottle-profile tests: 12 passed. Combined vision
+  and Cartesian suites after the correction: 552 passed (one xacro warning).
+- Existing teaching points, active calibration, task enablement flags and the
+  live collision scene have not been changed by this correction.
+- ur_vision_tp symlink build passed after the geometry changes.
+
+Capward clearance resolution — 2026-12-14 (supersedes the unchanged-grasp block):
+- The saved TCP is about 7.6 mm behind the modeled cap face. With the supplied
+  finger breadth, the padded finger extends into the full-width shoulder.
+- grasp_clearance.py computes a capward separating plane with >=1 mm model
+  clearance, rounds outward to 1 mm and rejects corrections above 10 mm.
+  It requires >=10 mm nominal finger/cap axial overlap. For this calibration
+  the correction is 6 mm along the bottle's bottom-to-cap axis.
+- This changes proposed robot TCP targets, not the world bottle or dimensions.
+  The carry offset is transformed oppositely so placement remains identical.
+  Hover/pregrasp/grasp/lift/preplace/place/retreat proposals move consistently;
+  original teaching, Home pose and Home joint revolution counts are preserved.
+- Automatic search handoff now includes the correction and proposed tool-model
+  hash in the non-executable adapted trial. Reapplying a correction rejects.
+- Exact saved carry calibration was used for final isolated release evidence;
+  the earlier deliberate 25 micrometre support-test penetration is not reused.
+- Corrected release: valid. Corrected Cartesian retreat: fraction 1.0, with
+  104 samples independently collision checked on each of two passes. No ACM
+  relaxation, geometry shrink, arm movement or gripper commands.
+- Permanent evidence (source hashes included):
+  tp_data/vision/lying_bottle/capward_clearance_validation.json
+- Saved correction and historical preview (not authorization):
+  tp_data/vision/lying_bottle/capward_grasp_correction.json
+  tp_data/vision/search/adapted_lying_trial_capward_preview.json
+- Latest isolated run: /tmp/ur-kitting-scene-offline-0iocaby3/report.json
+- Full vision + Cartesian suites after integration: 560 passed, one existing
+  xacro warning. Full physical cycle remains unimplemented/disabled; command-only
+  grip verification, supported settling/release and live-scene handling remain.

@@ -1,0 +1,445 @@
+{
+  "move_group_node_count": 1,
+  "description_parameter_queries_passed": 12,
+  "installed_geometry_and_contract_checked": true,
+  "scene_setup_cli_no_motion": {
+    "success": true,
+    "environment_verified": false
+  },
+  "search_centre": {
+    "joints_rad": [
+      1.5707963267948966,
+      -2.0943951023931953,
+      0.6983062337229312,
+      -0.5235987755982988,
+      -1.5707963267948966,
+      1.5707963267948966
+    ],
+    "valid": true,
+    "contacts": []
+  },
+  "grid_checks": [
+    {
+      "joints_rad": [
+        0.0,
+        -2.0943951023931953,
+        0.6983062337229312,
+        -0.5235987755982988,
+        -1.5707963267948966,
+        1.5707963267948966
+      ],
+      "valid": true,
+      "contacts": []
+    },
+    {
+      "joints_rad": [
+        0.2617993877991494,
+        -2.0943951023931953,
+        0.6983062337229312,
+        -0.5235987755982988,
+        -1.5707963267948966,
+        1.5707963267948966
+      ],
+      "valid": true,
+      "contacts": []
+    },
+    {
+      "joints_rad": [
+        0.5235987755982988,
+        -2.0943951023931953,
+        0.6983062337229312,
+        -0.5235987755982988,
+        -1.5707963267948966,
+        1.5707963267948966
+      ],
+      "valid": true,
+      "contacts": []
+    },
+    {
+      "joints_rad": [
+        0.7853981633974483,
+        -2.0943951023931953,
+        0.6983062337229312,
+        -0.5235987755982988,
+        -1.5707963267948966,
+        1.5707963267948966
+      ],
+      "valid": true,
+      "contacts": []
+    },
+    {
+      "joints_rad": [
+        1.0471975511965976,
+        -2.0943951023931953,
+        0.6983062337229312,
+        -0.5235987755982988,
+        -1.5707963267948966,
+        1.5707963267948966
+      ],
+      "valid": true,
+      "contacts": []
+    },
+    {
+      "joints_rad": [
+        1.3089969389957472,
+        -2.0943951023931953,
+        0.6983062337229312,
+        -0.5235987755982988,
+        -1.5707963267948966,
+        1.5707963267948966
+      ],
+      "valid": true,
+      "contacts": []
+    },
+    {
+      "joints_rad": [
+        1.5707963267948966,
+        -2.0943951023931953,
+        0.6983062337229312,
+        -0.5235987755982988,
+        -1.5707963267948966,
+        1.5707963267948966
+      ],
+      "valid": true,
+      "contacts": []
+    },
+    {
+      "joints_rad": [
+        1.8325957145940461,
+        -2.0943951023931953,
+        0.6983062337229312,
+        -0.5235987755982988,
+        -1.5707963267948966,
+        1.5707963267948966
+      ],
+      "valid": true,
+      "contacts": []
+    },
+    {
+      "joints_rad": [
+        2.0943951023931953,
+        -2.0943951023931953,
+        0.6983062337229312,
+        -0.5235987755982988,
+        -1.5707963267948966,
+        1.5707963267948966
+      ],
+      "valid": true,
+      "contacts": []
+    },
+    {
+      "joints_rad": [
+        2.356194490192345,
+        -2.0943951023931953,
+        0.6983062337229312,
+        -0.5235987755982988,
+        -1.5707963267948966,
+        1.5707963267948966
+      ],
+      "valid": true,
+      "contacts": []
+    },
+    {
+      "joints_rad": [
+        2.6179938779914944,
+        -2.0943951023931953,
+        0.6983062337229312,
+        -0.5235987755982988,
+        -1.5707963267948966,
+        1.5707963267948966
+      ],
+      "valid": true,
+      "contacts": []
+    },
+    {
+      "joints_rad": [
+        2.8797932657906435,
+        -2.0943951023931953,
+        0.6983062337229312,
+        -0.5235987755982988,
+        -1.5707963267948966,
+        1.5707963267948966
+      ],
+      "valid": true,
+      "contacts": []
+    },
+    {
+      "joints_rad": [
+        3.141592653589793,
+        -2.0943951023931953,
+        0.6983062337229312,
+        -0.5235987755982988,
+        -1.5707963267948966,
+        1.5707963267948966
+      ],
+      "valid": true,
+      "contacts": []
+    }
+  ],
+  "deliberate_table_collision": {
+    "joints_rad": [
+      1.5707963267948966,
+      0.0,
+      0.0,
+      -1.5707963267948966,
+      -1.5707963267948966,
+      0.0
+    ],
+    "valid": false,
+    "contacts": [
+      {
+        "first": "table_search_envelope",
+        "second": "tool_search_assembly",
+        "depth_m": 0.22780586289222363
+      }
+    ]
+  },
+  "recovery_start": {
+    "joints_rad": [
+      1.464204,
+      -2.049399,
+      0.163936,
+      -1.267118,
+      -0.989518,
+      0.20044
+    ],
+    "valid": true,
+    "contacts": []
+  },
+  "recovery_plan": {
+    "success": true,
+    "trajectory_points": 69,
+    "collision_samples_checked": 340,
+    "collision_validation_elapsed_s": 0.1418768400008048,
+    "duration_s": 7.94256946,
+    "speed_scale": 0.04
+  },
+  "constrained_sweep_plan": {
+    "success": true,
+    "trajectory_points": 29,
+    "collision_samples_checked": 75,
+    "collision_validation_elapsed_s": 0.03184970999973302,
+    "duration_s": 3.206457551,
+    "speed_scale": 0.04
+  },
+  "robot_driver_started": false,
+  "motion_or_gripper_requests_sent": false,
+  "domain_id": 98,
+  "supported_first_lift": {
+    "initial_contact_depth_mm": [
+      0.024999967058596265
+    ],
+    "path_fraction": 1.0,
+    "first_pass_samples": 24,
+    "second_pass_samples": 24,
+    "deep_contact_rejected": true,
+    "other_contact_rejected": true,
+    "attachment_roundtrip_verified": true,
+    "destination_fraction": 1.0,
+    "destination_strict_samples": [
+      202,
+      202
+    ],
+    "adaptive_timing": {
+      "start_time_s": 26.291206677,
+      "slowdown_ratio": 4.0,
+      "duration_s": 74.332581387
+    },
+    "adaptive_strict_samples": [
+      221,
+      221
+    ],
+    "release_single_object_verified": true,
+    "release_valid": false,
+    "release_contacts": [
+      {
+        "first": "teaching_held_bottle",
+        "second": "tool_search_assembly",
+        "depth_mm": 38.209664243510964
+      }
+    ],
+    "candidate_release_valid": false,
+    "candidate_release_contacts": [
+      {
+        "first": "teaching_held_bottle",
+        "second": "tool_search_assembly",
+        "depth_mm": 6.386147757026699
+      }
+    ],
+    "candidate_physical_review_required": true,
+    "candidate_component_diagnostics": [
+      {
+        "component": "2fg7_body_candidate",
+        "valid": true,
+        "contacts": []
+      },
+      {
+        "component": "right_silicone_tip_candidate",
+        "valid": false,
+        "contacts": [
+          {
+            "first": "teaching_held_bottle",
+            "second": "tool_search_assembly",
+            "depth_mm": 6.386147757026695
+          }
+        ]
+      },
+      {
+        "component": "right_finger_stem_candidate",
+        "valid": true,
+        "contacts": []
+      },
+      {
+        "component": "left_silicone_tip_candidate",
+        "valid": false,
+        "contacts": [
+          {
+            "first": "teaching_held_bottle",
+            "second": "tool_search_assembly",
+            "depth_mm": 4.627406377511492
+          }
+        ]
+      },
+      {
+        "component": "left_finger_stem_candidate",
+        "valid": true,
+        "contacts": []
+      },
+      {
+        "component": "d435_with_local_connector_reserve",
+        "valid": true,
+        "contacts": []
+      },
+      {
+        "component": "mount_bridge_proxy",
+        "valid": true,
+        "contacts": []
+      }
+    ],
+    "measured_finger_cap_release_valid": false,
+    "measured_finger_cap_contacts": [
+      {
+        "first": "teaching_held_bottle",
+        "second": "tool_search_assembly",
+        "depth_mm": 4.145426867810395
+      }
+    ],
+    "measured_retreat_samples": null,
+    "capward_correction": {
+      "schema": 1,
+      "kind": "capward_grasp_correction_proposal",
+      "shift_m": 0.006,
+      "delta_tool_m": [
+        -0.00599999914220176,
+        2.799225943260682e-06,
+        -1.567773029716446e-06
+      ],
+      "clearance_m": 0.001,
+      "minimum_nominal_cap_overlap_m": 0.0190645572403639,
+      "carry_geometry": {
+        "schema": 1,
+        "centre_tool_m": [
+          0.062428833632239125,
+          0.0008525649276170047,
+          0.14652914606497677
+        ],
+        "quaternion_tool_xyzw": [
+          -0.0003299350491809665,
+          -0.7071990801007448,
+          0.0,
+          0.7070143932392916
+        ],
+        "height_m": 0.132,
+        "radius_m": 0.022,
+        "support_z_base_m": 0.0,
+        "nominal_radius_m": 0.02,
+        "nominal_centre_base_m": [
+          0.2299144011704158,
+          0.29562433871974536,
+          0.019999999999999997
+        ],
+        "source": "observed_axis_and_recorded_supported_grasp",
+        "calibrated_at_unix_s": 1797246580.2262468,
+        "measured_support_plane": {
+          "source": "reviewed_table_plus_measured_marker_support",
+          "marker_z_base_m": 0.006,
+          "original_marker_z_base_m": 0.010835030525562658,
+          "observations": 20,
+          "max_reprojection_rms_px": 1.051680569693573,
+          "fit_limit_px": 1.5
+        },
+        "calibration_tool_pose": {
+          "translation_m": [
+            0.22945808901299475,
+            0.23315354109812006,
+            0.16851303015739522
+          ],
+          "quaternion_xyzw": [
+            0.705054377201762,
+            0.7091532236128609,
+            9.455349630695479e-06,
+            -0.00017475331037778195
+          ]
+        },
+        "support_contact_policy": {
+          "schema": 1,
+          "max_depth_m": 0.0001,
+          "axis": "base_link_positive_z"
+        }
+      },
+      "robot_motion": false,
+      "sequence_execution_enabled": false,
+      "original_teaching_unchanged": true,
+      "collision_validation_required": true,
+      "physical_review_required": true
+    },
+    "corrected_release_valid": true,
+    "corrected_release_pose": {
+      "translation_m": [
+        -0.03154331064367461,
+        0.23278605738996955,
+        0.2224735743901974
+      ],
+      "quaternion_xyzw": [
+        0.7049281080961332,
+        0.709278695056162,
+        -0.00010315614073221634,
+        -0.0002907133383008915
+      ]
+    },
+    "corrected_retreat_pose": {
+      "translation_m": [
+        -0.03152863387056853,
+        0.23278870375832963,
+        0.2999176634083125
+      ],
+      "quaternion_xyzw": [
+        0.7049310802406841,
+        0.7092757467904327,
+        -0.00012226769823704575,
+        -0.0002686562604849717
+      ]
+    },
+    "corrected_retreat_fraction": 1.0,
+    "corrected_retreat_samples": [
+      104,
+      104
+    ],
+    "release_teaching_sha256": "cf0a580f9220293e4438d01118f0b2e34a98912f39a6fe8421d2e47690cb9139",
+    "full_cycle_validated": false,
+    "robot_motion": false
+  },
+  "source_files_sha256": {
+    "src/ur_vision_tp/ur_vision_tp/grasp_clearance.py": "b22be98a9c50255fc5ba683aad07c26e827f1b681eed470085c88a44b0a2bbee",
+    "src/ur_vision_tp/ur_vision_tp/gripper_candidate.py": "c763e9f203d983e506067b677002a66646aad14ec5d3f66e79229d5969bd7a2e",
+    "src/ur_vision_tp/ur_vision_tp/bottle_profile.py": "5d9387a6020f384dfb43f8f1f42ec38fd4fee2ae1556a01ea85dd71bee95e79d",
+    "src/ur_vision_tp/test/offline_support_lift.py": "7a07bf1f7ee4ce656017b5dd48c9002222ed4b52450de9aa59aa56c1083c6e37",
+    "tp_data/vision/lying_bottle/teaching.json": "cf0a580f9220293e4438d01118f0b2e34a98912f39a6fe8421d2e47690cb9139",
+    "tp_data/vision/search/generated_scene.json": "38b50b0c163dd9ba8485f3fafe5a649f0d184d1da90da14cd59f305fa02ab339",
+    "src/ur_vision_tp/config/lying_bottle_task.json": "1b66e4948a1636af3dae39eef0ecc3045a039487abcc4f1c161c7e399c798dd1",
+    "src/ur_vision_tp/config/grasp_tcp.json": "59bba63af532aa10158247d50614d468edb52c3d4200faddf6b8193c83b842f6"
+  },
+  "scope": "Isolated release and retreat at recorded layout; no full cycle or physical clearance approval",
+  "full_cycle_validated": false,
+  "physical_execution_authorized": false
+}

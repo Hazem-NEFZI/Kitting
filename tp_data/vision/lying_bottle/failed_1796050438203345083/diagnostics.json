@@ -1,0 +1,200 @@
+{
+  "robot_motion": false,
+  "grasp_authorized": false,
+  "rejection_counts": {
+    "Waiting for joints covering the image timestamp": 1,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 1.99', 'Horizontal marker reprojection error exceeds 1.5 px: 1.99']": 19,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.03', 'Horizontal marker reprojection error exceeds 1.5 px: 2.03']": 29,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.06', 'Horizontal marker reprojection error exceeds 1.5 px: 2.06']": 15,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 1.98', 'Horizontal marker reprojection error exceeds 1.5 px: 1.98']": 15,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.07', 'Horizontal marker reprojection error exceeds 1.5 px: 2.07']": 16,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.04', 'Horizontal marker reprojection error exceeds 1.5 px: 2.04']": 34,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.01', 'Horizontal marker reprojection error exceeds 1.5 px: 2.01']": 30,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 1.96', 'Horizontal marker reprojection error exceeds 1.5 px: 1.96']": 7,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 1.97', 'Horizontal marker reprojection error exceeds 1.5 px: 1.97']": 12,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.05', 'Horizontal marker reprojection error exceeds 1.5 px: 2.05']": 21,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.02', 'Horizontal marker reprojection error exceeds 1.5 px: 2.02']": 34,
+    "Image/joint timing differs by more than 5 ms": 1,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.13', 'Horizontal marker reprojection error exceeds 1.5 px: 2.13']": 1,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.00', 'Horizontal marker reprojection error exceeds 1.5 px: 2.00']": 25,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.08', 'Horizontal marker reprojection error exceeds 1.5 px: 2.08']": 7,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 1.93', 'Horizontal marker reprojection error exceeds 1.5 px: 1.93']": 3,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.11', 'Horizontal marker reprojection error exceeds 1.5 px: 2.11']": 2,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 1.80', 'Horizontal marker reprojection error exceeds 1.5 px: 1.80']": 1,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 1.94', 'Horizontal marker reprojection error exceeds 1.5 px: 1.94']": 4,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.12', 'Horizontal marker reprojection error exceeds 1.5 px: 2.12']": 3,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.10', 'Horizontal marker reprojection error exceeds 1.5 px: 2.10']": 2,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.09', 'Horizontal marker reprojection error exceeds 1.5 px: 2.09']": 7,
+    "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 1.90', 'Horizontal marker reprojection error exceeds 1.5 px: 1.90']": 1
+  },
+  "last_decoded_ids": [
+    0
+  ],
+  "image_file": "image.png",
+  "evidence": {
+    "image_stamp_ns": 1796050438162052979,
+    "joints": {
+      "shoulder_pan_joint": 1.3652265071868896,
+      "shoulder_lift_joint": -1.936932226220602,
+      "elbow_joint": 1.3409069220172327,
+      "wrist_1_joint": -0.9579753440669556,
+      "wrist_2_joint": -1.6085241476642054,
+      "wrist_3_joint": 1.3070627450942993
+    },
+    "calibration": {
+      "width": 640,
+      "height": 480,
+      "frame_id": "camera_color_optical_frame",
+      "distortion_model": "plumb_bob",
+      "k": [
+        603.71875,
+        0.0,
+        329.0629577636719,
+        0.0,
+        603.6610107421875,
+        243.52255249023438,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "d": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "T_base_camera": [
+      [
+        0.996913048023878,
+        0.020145135542849333,
+        0.07588509862747647,
+        -0.1186017292361124
+      ],
+      [
+        0.02286789711342015,
+        -0.9991191977697861,
+        -0.03518363155601353,
+        0.25879128647415905
+      ],
+      [
+        0.0751094798367797,
+        0.036810354002909614,
+        -0.9964956416747789,
+        0.3680596824401783
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "markers": [
+      {
+        "id": 0,
+        "detector_profile": "standard",
+        "corners_px": [
+          [
+            361.4769592285156,
+            195.42095947265625
+          ],
+          [
+            492.48394775390625,
+            199.74044799804688
+          ],
+          [
+            490.61541748046875,
+            324.52410888671875
+          ],
+          [
+            361.4235534667969,
+            325.5022277832031
+          ]
+        ],
+        "pose_candidates": [
+          {
+            "translation_m": [
+              0.05921726282691264,
+              0.011317017609856457,
+              0.37121171244960777
+            ],
+            "rvec_rad": [
+              -3.036014377189648,
+              -4.590998515206924e-05,
+              0.24881061723665934
+            ],
+            "T_camera_marker": [
+              [
+                0.9866873486209936,
+                -0.0077504043716600446,
+                -0.1624438589277832,
+                0.05921726282691264
+              ],
+              [
+                0.007810351405472663,
+                -0.9954528751290403,
+                0.09493456592964601,
+                0.011317017609856457
+              ],
+              [
+                -0.1624409876915208,
+                -0.09493947877149435,
+                -0.9821402246565407,
+                0.37121171244960777
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "reprojection_point_rms_px": 2.4294941638406575
+          },
+          {
+            "translation_m": [
+              0.059214490275420605,
+              0.010289291777177516,
+              0.37110742435650695
+            ],
+            "rvec_rad": [
+              2.978175251491644,
+              0.030397668308958764,
+              -0.24034094451624882
+            ],
+            "T_camera_marker": [
+              [
+                0.9869307815783833,
+                0.032464852741679845,
+                -0.15784063389869502,
+                0.059214490275420605
+              ],
+              [
+                0.00785532095099534,
+                -0.9880238817226377,
+                -0.15410095093310788,
+                0.010289291777177516
+              ],
+              [
+                -0.1609531804775466,
+                0.1508470831080015,
+                -0.975366203644544,
+                0.37110742435650695
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "reprojection_point_rms_px": 2.8526019826298015
+          }
+        ],
+        "pose_status": "positive_depth_candidates"
+      }
+    ]
+  }
+}

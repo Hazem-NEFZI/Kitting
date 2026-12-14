@@ -1,0 +1,120 @@
+{
+  "outcome": "targets_remembered",
+  "failure": null,
+  "events": [
+    {
+      "phase": "recovery",
+      "time_unix_s": 1796736496.7898889,
+      "joints": {
+        "shoulder_pan_joint": 1.5711549520492554,
+        "shoulder_lift_joint": -2.0944467983641566,
+        "elbow_joint": 0.6979706923114222,
+        "wrist_1_joint": -0.523625449543335,
+        "wrist_2_joint": -1.5706608931170862,
+        "wrist_3_joint": 1.5702893733978271
+      }
+    },
+    {
+      "phase": "sweep",
+      "view_index": 1,
+      "time_unix_s": 1796736505.1356096,
+      "joints": {
+        "shoulder_pan_joint": 1.3091429471969604,
+        "shoulder_lift_joint": -2.0943509540953578,
+        "elbow_joint": 0.6982982794391077,
+        "wrist_1_joint": -0.5233345788768311,
+        "wrist_2_joint": -1.5706341902362269,
+        "wrist_3_joint": 1.5706965923309326
+      }
+    }
+  ],
+  "detection_progress": {
+    "confirmation": "READY",
+    "confirmed_roles": [
+      "marker",
+      "bottle"
+    ],
+    "sample_counts": {
+      "marker": 20,
+      "bottle": 20
+    },
+    "marker_seen": true,
+    "bottle_seen": false,
+    "rejection_counts": {
+      "Marker 0 not decoded; visible IDs: []": 6,
+      "No unambiguous upright/lying bottle candidate": 6
+    }
+  },
+  "total_visits": 2,
+  "dropped_oldest_events": 0,
+  "gripper_io_sent": false,
+  "search_only": true,
+  "scene_validation": {
+    "scene_hash": "3e9b6bb906620bf0efea4f1001bd4ee2f43a56eb4e6bc2a58d2ba80c83091243",
+    "scene_contract_schema": 1,
+    "table_object_ids": [
+      "table_search_envelope"
+    ],
+    "tool_attachment_ids": [
+      "tool_search_assembly"
+    ],
+    "scene_contract_sha256": "2075b7511764e8f9d48a4bc083e24aed7adcaa5db096f7f2aa9503068b161a31"
+  },
+  "raster": {
+    "schema": 1,
+    "kind": "base_only_search_v1",
+    "centre_joints_rad": {
+      "shoulder_pan_joint": 1.5707963267948966,
+      "shoulder_lift_joint": -2.0943951023931953,
+      "elbow_joint": 0.6983062337229312,
+      "wrist_1_joint": -0.5235987755982988,
+      "wrist_2_joint": -1.5707963267948966,
+      "wrist_3_joint": 1.5707963267948966
+    },
+    "axes_rad": {
+      "shoulder_pan_joint": [
+        0.0,
+        0.26179938779914935,
+        0.5235987755982989,
+        0.7853981633974483,
+        1.0471975511965979,
+        1.3089969389957472,
+        1.5707963267948966,
+        1.832595714594046,
+        2.0943951023931953,
+        2.356194490192345,
+        2.617993877991494,
+        2.879793265790644,
+        3.141592653589793
+      ],
+      "wrist_2_joint": [
+        -1.5707963267948966
+      ],
+      "wrist_3_joint": [
+        1.5707963267948966
+      ]
+    },
+    "order_slow_to_fast": [
+      "shoulder_pan_joint",
+      "wrist_2_joint",
+      "wrist_3_joint"
+    ],
+    "half_ranges_deg": {
+      "shoulder_pan_joint": 90.0,
+      "wrist_2_joint": 0.0,
+      "wrist_3_joint": 0.0
+    },
+    "step_deg": 15.0,
+    "target_count": 13,
+    "robot_motion": false,
+    "validated_motion_path": false,
+    "limitations": [
+      "This compact specification is not a trajectory or an executable plan.",
+      "Recovery, centre-to-first-view and every transition require collision-checked planning.",
+      "Wrist3 revolution count is preserved without angle wrapping.",
+      "Observed objects can end the search early; complete raster coverage is not guaranteed."
+    ]
+  },
+  "configured_scene_collision_checks": true,
+  "execution_backend": "moveit"
+}

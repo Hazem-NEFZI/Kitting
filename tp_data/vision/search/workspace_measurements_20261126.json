@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "recorded_date": "2026-11-26",
+  "source": "User measurements and supplied assembly photographs",
+  "units": "mm",
+  "status": "Partial measurements; not a positioned or verified collision scene",
+  "robot_motion_authorized_by_this_file": false,
+  "table": {
+    "width_mm": 700.0,
+    "depth_mm": 700.0,
+    "thickness_mm": 50.0,
+    "thickness_original_text": "User clarified: 50 mm",
+    "pose_in_base_link": null,
+    "base_centre_to_adjacent_edges_mm": [90.0, 350.0],
+    "base_location_description": "90 mm inward along the length dimension from the referenced table edge; centred across the 700 mm width.",
+    "table_axes_orientation_in_base_link": null,
+    "robot_mounting": "User reports robot fixed directly on top of table"
+  },
+  "ambiguous_robot_base_measurement": {
+    "reported_distance_mm": 98.0,
+    "reference_and_direction": null,
+    "note": "User clarified this describes height from tabletop toward a rotating joint, not distance to a table edge. Final numeric text was garbled as Ç;_. Do not add this value to the robot base-frame transform; joint offsets are already represented by the calibrated robot model."
+  },
+  "gripper": {
+    "reported_height_mm": 150.0,
+    "height_reference_and_finger_inclusion": "User confirms the reported 150 mm overall gripper height includes fingers; exact upper measurement reference still to be matched to flange/mount geometry",
+    "reported_body_width_mm": 90.0,
+    "body_depth_mm": 60.0,
+    "maximum_finger_opening_mm": 37.0,
+    "finger_length_mm": 45.0,
+    "complete_assembly_envelope_including_camera_mount_connectors": null,
+    "note": "Reported external height is distinct from the previously saved TCP translation of 152.72 mm. Neither value is replaced by this record."
+  },
+  "environment": {
+    "obstacles_on_table_reported": true,
+    "obstacle_poses_and_dimensions": null,
+    "rear_work_area_reported_obstacle_free": true,
+    "requested_operating_mode": "User offers to clear the table or choose a clear area; actual recovery/search swept volume must be cleared before experiments",
+    "rear_area_definition_in_base_link": null,
+    "transition_and_swept_volume_clearance_verified": false
+  }
+}

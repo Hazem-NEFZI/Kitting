@@ -1,0 +1,25 @@
+diff --git a/ur_moveit_config/launch/ur_moveit.launch.py b/ur_moveit_config/launch/ur_moveit.launch.py
+index af4d94c..2e8cb42 100644
+--- a/ur_moveit_config/launch/ur_moveit.launch.py
++++ b/ur_moveit_config/launch/ur_moveit.launch.py
+@@ -204,6 +204,8 @@ def launch_setup(context, *args, **kwargs):
+         "publish_geometry_updates": True,
+         "publish_state_updates": True,
+         "publish_transforms_updates": True,
++        "joint_state_topic": "/joint_states",
++        "monitor_dynamics": False,
+     }
+ 
+     warehouse_ros_config = {
+diff --git a/ur_moveit_config/config/joint_state_monitor.yaml b/ur_moveit_config/config/joint_state_monitor.yaml
+new file mode 100644
+--- /dev/null
++++ b/ur_moveit_config/config/joint_state_monitor.yaml
+@@ -0,0 +1,7 @@
++/**:
++  ros__parameters:
++    joint_state_topic: /joint_states
++    attached_collision_object_topic: /move_group/attached_collision_object
++    publish_planning_scene_topic: /move_group/publish_planning_scene
++    monitored_planning_scene_topic: /move_group/monitored_planning_scene
++    wait_for_initial_state_timeout: 10.0

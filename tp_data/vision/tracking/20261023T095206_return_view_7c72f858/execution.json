@@ -1,0 +1,15 @@
+{
+  "status": "stopped",
+  "robot_motion": true,
+  "candidate": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/handeye/calibration_20261020T142658/candidate.json",
+  "desired_view": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/desired_views/20261023T092431_stationary.json",
+  "samples": [],
+  "feedback_diagnostics": {
+    "updates": 1,
+    "waiting_for_joint_coverage": 5,
+    "rejected_pose": 0,
+    "estimator_wait": 18
+  },
+  "feedback_last_reason": "",
+  "method": "RGB PBVS with measured-joint motion compensation; no MoveIt"
+}

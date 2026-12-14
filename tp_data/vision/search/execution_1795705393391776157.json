@@ -1,0 +1,264 @@
+{
+  "outcome": "stopped",
+  "failure": "KeyboardInterrupt",
+  "events": [
+    {
+      "phase": "recovery",
+      "time_unix_s": 1795705121.4283414,
+      "joints": {
+        "shoulder_pan_joint": 1.5712507963180542,
+        "shoulder_lift_joint": -1.5705262791637615,
+        "elbow_joint": 1.5703371206866663,
+        "wrist_1_joint": -1.5708753071227015,
+        "wrist_2_joint": -1.5704482237445276,
+        "wrist_3_joint": 0.00014560222916770726
+      }
+    },
+    {
+      "phase": "sweep",
+      "view_index": 1,
+      "time_unix_s": 1795705152.642076,
+      "joints": {
+        "shoulder_pan_joint": 1.4838200807571411,
+        "shoulder_lift_joint": -1.5711881122984828,
+        "elbow_joint": 1.571054760609762,
+        "wrist_1_joint": -1.571235796014303,
+        "wrist_2_joint": -1.5709551016436976,
+        "wrist_3_joint": -0.00033647218813115387
+      }
+    },
+    {
+      "phase": "sweep",
+      "view_index": 2,
+      "time_unix_s": 1795705183.7760673,
+      "joints": {
+        "shoulder_pan_joint": 1.396364688873291,
+        "shoulder_lift_joint": -1.5710402927794398,
+        "elbow_joint": 1.57086688676943,
+        "wrist_1_joint": -1.571134706536764,
+        "wrist_2_joint": -1.5711382071124476,
+        "wrist_3_joint": 0.00013356209092307836
+      }
+    },
+    {
+      "phase": "sweep",
+      "view_index": 3,
+      "time_unix_s": 1795705214.3815217,
+      "joints": {
+        "shoulder_pan_joint": 1.3092716932296753,
+        "shoulder_lift_joint": -1.5708347759642542,
+        "elbow_joint": 1.570751969014303,
+        "wrist_1_joint": -1.5706399244121094,
+        "wrist_2_joint": -1.570721451436178,
+        "wrist_3_joint": -0.00047332445253545075
+      }
+    },
+    {
+      "phase": "sweep",
+      "view_index": 4,
+      "time_unix_s": 1795705245.582747,
+      "joints": {
+        "shoulder_pan_joint": 1.2219010591506958,
+        "shoulder_lift_joint": -1.5708753071227015,
+        "elbow_joint": 1.5710857550250452,
+        "wrist_1_joint": -1.5703818959048768,
+        "wrist_2_joint": -1.5710809866534632,
+        "wrist_3_joint": -0.0003221670733850601
+      }
+    },
+    {
+      "phase": "sweep",
+      "view_index": 5,
+      "time_unix_s": 1795705276.7773924,
+      "joints": {
+        "shoulder_pan_joint": 1.1347932815551758,
+        "shoulder_lift_joint": -1.570675436862377,
+        "elbow_joint": 1.5703862349139612,
+        "wrist_1_joint": -1.5703684319199347,
+        "wrist_2_joint": -1.5710809866534632,
+        "wrist_3_joint": 0.00019774437532760203
+      }
+    },
+    {
+      "phase": "sweep",
+      "view_index": 6,
+      "time_unix_s": 1795705308.0800416,
+      "joints": {
+        "shoulder_pan_joint": 1.0475581884384155,
+        "shoulder_lift_joint": -1.5710278950133265,
+        "elbow_joint": 1.5711267630206507,
+        "wrist_1_joint": -1.5711208782591761,
+        "wrist_2_joint": -1.570911709462301,
+        "wrist_3_joint": 0.000472241168608889
+      }
+    },
+    {
+      "phase": "sweep",
+      "view_index": 7,
+      "time_unix_s": 1795705339.3835313,
+      "joints": {
+        "shoulder_pan_joint": 0.9600672125816345,
+        "shoulder_lift_joint": -1.5705934746695966,
+        "elbow_joint": 1.5706465880023401,
+        "wrist_1_joint": -1.570892950097555,
+        "wrist_2_joint": -1.5709441343890589,
+        "wrist_3_joint": 7.38859162083827e-05
+      }
+    },
+    {
+      "phase": "sweep",
+      "view_index": 8,
+      "time_unix_s": 1795705370.1882808,
+      "joints": {
+        "shoulder_pan_joint": 0.873083770275116,
+        "shoulder_lift_joint": -1.5707785462185093,
+        "elbow_joint": 1.5706647078143519,
+        "wrist_1_joint": -1.5708962879576625,
+        "wrist_2_joint": -1.5705416838275355,
+        "wrist_3_joint": 0.0002578885469119996
+      }
+    }
+  ],
+  "total_visits": 9,
+  "dropped_oldest_events": 0,
+  "gripper_io_sent": false,
+  "search_only": true,
+  "scene_validation": {
+    "scene_hash": "e92c3d362f09253787bd9f58f8f958660d7492a67dd88ae09c5084829327a989",
+    "scene_contract_schema": 1,
+    "table_object_ids": [
+      "table_search_envelope"
+    ],
+    "tool_attachment_ids": [
+      "tool_search_assembly"
+    ],
+    "scene_contract_sha256": "8aee7131cdc41857da954df9cc0a8ffa5fe23b734bae8edb946cb210145f696b"
+  },
+  "raster": {
+    "schema": 1,
+    "kind": "three_joint_serpentine_raster_v1",
+    "centre_joints_rad": {
+      "shoulder_pan_joint": 1.5707963267948966,
+      "shoulder_lift_joint": -1.5707963267948966,
+      "elbow_joint": 1.5707963267948966,
+      "wrist_1_joint": -1.5707963267948966,
+      "wrist_2_joint": -1.5707963267948966,
+      "wrist_3_joint": 0.0
+    },
+    "axes_rad": {
+      "shoulder_pan_joint": [
+        0.0,
+        0.08726646259971638,
+        0.17453292519943298,
+        0.26179938779914935,
+        0.34906585039886595,
+        0.43633231299858233,
+        0.5235987755982989,
+        0.6108652381980153,
+        0.6981317007977318,
+        0.7853981633974483,
+        0.8726646259971648,
+        0.9599310885968813,
+        1.0471975511965979,
+        1.1344640137963142,
+        1.2217304763960306,
+        1.3089969389957472,
+        1.3962634015954636,
+        1.4835298641951802,
+        1.5707963267948966,
+        1.658062789394613,
+        1.7453292519943295,
+        1.832595714594046,
+        1.9198621771937625,
+        2.007128639793479,
+        2.0943951023931953,
+        2.181661564992912,
+        2.2689280275926285,
+        2.356194490192345,
+        2.443460952792061,
+        2.5307274153917776,
+        2.617993877991494,
+        2.705260340591211,
+        2.792526803190927,
+        2.879793265790644,
+        2.9670597283903604,
+        3.0543261909900767,
+        3.141592653589793
+      ],
+      "wrist_2_joint": [
+        -1.9634954084936207,
+        -1.9198621771937625,
+        -1.832595714594046,
+        -1.7453292519943295,
+        -1.658062789394613,
+        -1.5707963267948966,
+        -1.4835298641951802,
+        -1.3962634015954636,
+        -1.3089969389957472,
+        -1.2217304763960306,
+        -1.1780972450961724
+      ],
+      "wrist_3_joint": [
+        -1.5707963267948966,
+        -1.4835298641951802,
+        -1.3962634015954636,
+        -1.3089969389957472,
+        -1.2217304763960306,
+        -1.1344640137963142,
+        -1.0471975511965976,
+        -0.9599310885968813,
+        -0.8726646259971648,
+        -0.7853981633974483,
+        -0.6981317007977318,
+        -0.6108652381980153,
+        -0.5235987755982988,
+        -0.4363323129985824,
+        -0.3490658503988659,
+        -0.2617993877991494,
+        -0.17453292519943295,
+        -0.08726646259971647,
+        0.0,
+        0.08726646259971647,
+        0.17453292519943295,
+        0.2617993877991494,
+        0.3490658503988659,
+        0.4363323129985824,
+        0.5235987755982988,
+        0.6108652381980153,
+        0.6981317007977318,
+        0.7853981633974483,
+        0.8726646259971648,
+        0.9599310885968813,
+        1.0471975511965976,
+        1.1344640137963142,
+        1.2217304763960306,
+        1.3089969389957472,
+        1.3962634015954636,
+        1.4835298641951802,
+        1.5707963267948966
+      ]
+    },
+    "order_slow_to_fast": [
+      "shoulder_pan_joint",
+      "wrist_2_joint",
+      "wrist_3_joint"
+    ],
+    "half_ranges_deg": {
+      "shoulder_pan_joint": 90.0,
+      "wrist_2_joint": 22.5,
+      "wrist_3_joint": 90.0
+    },
+    "step_deg": 5.0,
+    "target_count": 15059,
+    "robot_motion": false,
+    "validated_motion_path": false,
+    "limitations": [
+      "This compact specification is not a trajectory or an executable plan.",
+      "Recovery, centre-to-first-view and every transition require collision-checked planning.",
+      "Wrist3 revolution count is preserved without angle wrapping.",
+      "Observed objects can end the search early; complete raster coverage is not guaranteed."
+    ]
+  },
+  "configured_scene_collision_checks": true,
+  "execution_backend": "moveit"
+}

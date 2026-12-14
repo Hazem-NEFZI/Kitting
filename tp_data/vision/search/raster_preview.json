@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "kind": "three_joint_serpentine_raster_v1",
+  "centre_joints_rad": {
+    "shoulder_pan_joint": 1.5707963267948966,
+    "shoulder_lift_joint": -2.0943951023931953,
+    "elbow_joint": 0.6983062337229312,
+    "wrist_1_joint": -0.5235987755982988,
+    "wrist_2_joint": -1.5707963267948966,
+    "wrist_3_joint": 1.5707963267948966
+  },
+  "axes_rad": {
+    "shoulder_pan_joint": [
+      0.0,
+      0.26179938779914935,
+      0.5235987755982989,
+      0.7853981633974483,
+      1.0471975511965979,
+      1.3089969389957472,
+      1.5707963267948966,
+      1.832595714594046,
+      2.0943951023931953,
+      2.356194490192345,
+      2.617993877991494,
+      2.879793265790644,
+      3.141592653589793
+    ],
+    "wrist_2_joint": [
+      -1.9634954084936207,
+      -1.832595714594046,
+      -1.5707963267948966,
+      -1.3089969389957472,
+      -1.1780972450961724
+    ],
+    "wrist_3_joint": [
+      0.0,
+      0.26179938779914935,
+      0.5235987755982989,
+      0.7853981633974483,
+      1.0471975511965979,
+      1.3089969389957472,
+      1.5707963267948966,
+      1.832595714594046,
+      2.0943951023931953,
+      2.356194490192345,
+      2.617993877991494,
+      2.879793265790644,
+      3.141592653589793
+    ]
+  },
+  "order_slow_to_fast": [
+    "shoulder_pan_joint",
+    "wrist_2_joint",
+    "wrist_3_joint"
+  ],
+  "half_ranges_deg": {
+    "shoulder_pan_joint": 90.0,
+    "wrist_2_joint": 22.5,
+    "wrist_3_joint": 90.0
+  },
+  "step_deg": 15.0,
+  "target_count": 845,
+  "robot_motion": false,
+  "validated_motion_path": false,
+  "limitations": [
+    "This compact specification is not a trajectory or an executable plan.",
+    "Recovery, centre-to-first-view and every transition require collision-checked planning.",
+    "Wrist3 revolution count is preserved without angle wrapping.",
+    "Observed objects can end the search early; complete raster coverage is not guaranteed."
+  ],
+  "centre_view": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/search/views/table_centre_pendant_20261130.json",
+  "candidate_sha256": "e44abda926bb90e7fb4f998b007b7a0942c43edbf98a5288b54bdd6593fa048c",
+  "model_sha256": "4f36289a0d701acf6b28e57cfc061a5d90a48eb4c4e2995ce83c39c09bd5d414",
+  "first_target_joints_rad": {
+    "shoulder_pan_joint": 0.0,
+    "shoulder_lift_joint": -2.0943951023931953,
+    "elbow_joint": 0.6983062337229312,
+    "wrist_1_joint": -0.5235987755982988,
+    "wrist_2_joint": -1.9634954084936207,
+    "wrist_3_joint": 0.0
+  }
+}

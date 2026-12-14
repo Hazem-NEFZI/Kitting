@@ -1,0 +1,323 @@
+{
+  "schema": 1,
+  "recipe_id": "786acf4d6d70a18ec86cb206b67e52e9cf0daf620524f860c50728eb97e1f90a",
+  "planner_model_sha256": "68dfd466854f85ccb6eba81054436cf919db0ef65b380fa96f604abc002f4fac",
+  "targets": {
+    "hover": {
+      "translation_m": [
+        0.19523731088085583,
+        0.24588472843232267,
+        0.28347590941087414
+      ],
+      "quaternion_xyzw": [
+        0.714843040565949,
+        0.69928491523914,
+        -2.641095681527548e-06,
+        -0.00018618926457356988
+      ]
+    },
+    "grasp": {
+      "translation_m": [
+        0.1940504946412006,
+        0.24100011890851106,
+        0.16852640638803684
+      ],
+      "quaternion_xyzw": [
+        0.7148264603914315,
+        0.6993018589812547,
+        4.226152806629536e-05,
+        -0.00019940807882771973
+      ]
+    },
+    "lift": {
+      "translation_m": [
+        0.19401681005369234,
+        0.24100815650630597,
+        0.2784892386018964
+      ],
+      "quaternion_xyzw": [
+        0.7148024600005881,
+        0.6993263856625116,
+        -2.183268978914341e-05,
+        -0.0002213970401962846
+      ]
+    },
+    "preplace": {
+      "translation_m": [
+        0.02795124006291266,
+        0.23320099468646793,
+        0.2784775468508186
+      ],
+      "quaternion_xyzw": [
+        0.7072151084068141,
+        0.7069984000736409,
+        -3.998736346245637e-05,
+        -0.00022613151220465233
+      ]
+    },
+    "place": {
+      "translation_m": [
+        0.027885713905745298,
+        0.23314199744942493,
+        0.22247357439019746
+      ],
+      "quaternion_xyzw": [
+        0.7071441052921431,
+        0.7070693878221146,
+        -0.00010224594637146254,
+        -0.00029103470735871887
+      ]
+    },
+    "retreat": {
+      "translation_m": [
+        0.02790040695318447,
+        0.2331445519143892,
+        0.2999176634083125
+      ],
+      "quaternion_xyzw": [
+        0.7071470681965399,
+        0.7070664302704958,
+        -0.00012142643049350959,
+        -0.00026903754070307576
+      ]
+    },
+    "pregrasp": {
+      "translation_m": [
+        0.1940504946412006,
+        0.24100011890851106,
+        0.19852640638803684
+      ],
+      "quaternion_xyzw": [
+        0.7148264603914315,
+        0.6993018589812547,
+        4.226152806629536e-05,
+        -0.00019940807882771973
+      ]
+    },
+    "home": {
+      "translation_m": [
+        -0.12583785094624778,
+        0.0326795260426826,
+        0.5147913317727418
+      ],
+      "quaternion_xyzw": [
+        -0.680781102923655,
+        0.7118255763970501,
+        0.11546263273116224,
+        0.12849054102091778
+      ]
+    }
+  },
+  "home_joints_rad": {
+    "shoulder_pan_joint": 1.5705046653747559,
+    "shoulder_lift_joint": -2.0942446194090785,
+    "elbow_joint": 0.6986377874957483,
+    "wrist_1_joint": -0.5239368242076416,
+    "wrist_2_joint": -1.570505444203512,
+    "wrist_3_joint": 1.5712811946868896
+  },
+  "stage_order": [
+    "hover",
+    "pregrasp",
+    "grasp",
+    "close",
+    "lift",
+    "preplace",
+    "place",
+    "open",
+    "retreat",
+    "home"
+  ],
+  "robot_motion": false,
+  "sequence_execution_enabled": false,
+  "collision_validation": "required for every live transition",
+  "pending": [
+    "Validate adapted grasp and finger clearance",
+    "Validate collision-checked supported release and retreat",
+    "Define supervised command-only grip/release failure policy",
+    "Physically inspect the bounded capward correction recorded in this trial",
+    "Install and review the exact proposed finger/cap geometry before live planning"
+  ],
+  "historical_only": true,
+  "observation_created_at_unix_s": 1797258900.5695553,
+  "marker_fit": {
+    "observations": 20,
+    "max_reprojection_rms_px": 0.5515718539133714
+  },
+  "uncorrected_targets": {
+    "hover": {
+      "translation_m": [
+        0.19536651918728545,
+        0.2518833370387251,
+        0.28347588212970753
+      ],
+      "quaternion_xyzw": [
+        0.7148430405659492,
+        0.69928491523914,
+        -2.6410956815275485e-06,
+        -0.0001861892645735699
+      ]
+    },
+    "grasp": {
+      "translation_m": [
+        0.19417941862750002,
+        0.24699873361409488,
+        0.16852687512059247
+      ],
+      "quaternion_xyzw": [
+        0.7148264603914316,
+        0.6993018589812547,
+        4.2261528066295356e-05,
+        -0.00019940807882771975
+      ]
+    },
+    "lift": {
+      "translation_m": [
+        0.19414532221524922,
+        0.24700678006621893,
+        0.2784893424730236
+      ],
+      "quaternion_xyzw": [
+        0.7148024600005881,
+        0.6993263856625115,
+        -2.1832689789143397e-05,
+        -0.00022139704019628458
+      ]
+    },
+    "preplace": {
+      "translation_m": [
+        0.027950279375401607,
+        0.23920099460954503,
+        0.278477559270724
+      ],
+      "quaternion_xyzw": [
+        0.7072151084068141,
+        0.706998400073641,
+        -3.998736346245637e-05,
+        -0.00022613151220465236
+      ]
+    },
+    "place": {
+      "translation_m": [
+        0.027883548252421144,
+        0.23914199705848185,
+        0.22247360992352716
+      ],
+      "quaternion_xyzw": [
+        0.7071441052921431,
+        0.7070693878221145,
+        -0.00010224594637146254,
+        -0.0002910347073587188
+      ]
+    },
+    "retreat": {
+      "translation_m": [
+        0.027898291443165545,
+        0.23914455153322983,
+        0.2999173495139714
+      ],
+      "quaternion_xyzw": [
+        0.7071470681965399,
+        0.7070664302704958,
+        -0.0001214264304935096,
+        -0.00026903754070307576
+      ]
+    },
+    "pregrasp": {
+      "translation_m": [
+        0.19417941862750002,
+        0.24699873361409488,
+        0.19852687512059247
+      ],
+      "quaternion_xyzw": [
+        0.7148264603914316,
+        0.6993018589812547,
+        4.2261528066295356e-05,
+        -0.00019940807882771975
+      ]
+    },
+    "home": {
+      "translation_m": [
+        -0.12583785094624778,
+        0.0326795260426826,
+        0.5147913317727418
+      ],
+      "quaternion_xyzw": [
+        -0.680781102923655,
+        0.7118255763970501,
+        0.11546263273116224,
+        0.12849054102091778
+      ]
+    }
+  },
+  "clearance_correction": {
+    "schema": 1,
+    "kind": "capward_grasp_correction_proposal",
+    "shift_m": 0.006,
+    "delta_tool_m": [
+      -0.00599999914220176,
+      2.799225943260682e-06,
+      -1.567773029716446e-06
+    ],
+    "clearance_m": 0.001,
+    "minimum_nominal_cap_overlap_m": 0.0190645572403639,
+    "carry_geometry": {
+      "schema": 1,
+      "centre_tool_m": [
+        0.062428833632239125,
+        0.0008525649276170047,
+        0.14652914606497677
+      ],
+      "quaternion_tool_xyzw": [
+        -0.0003299350491809665,
+        -0.7071990801007448,
+        0.0,
+        0.7070143932392916
+      ],
+      "height_m": 0.132,
+      "radius_m": 0.022,
+      "support_z_base_m": 0.0,
+      "nominal_radius_m": 0.02,
+      "nominal_centre_base_m": [
+        0.2299144011704158,
+        0.29562433871974536,
+        0.019999999999999997
+      ],
+      "source": "observed_axis_and_recorded_supported_grasp",
+      "calibrated_at_unix_s": 1797246580.2262468,
+      "measured_support_plane": {
+        "source": "reviewed_table_plus_measured_marker_support",
+        "marker_z_base_m": 0.006,
+        "original_marker_z_base_m": 0.010835030525562658,
+        "observations": 20,
+        "max_reprojection_rms_px": 1.051680569693573,
+        "fit_limit_px": 1.5
+      },
+      "calibration_tool_pose": {
+        "translation_m": [
+          0.22945808901299475,
+          0.23315354109812006,
+          0.16851303015739522
+        ],
+        "quaternion_xyzw": [
+          0.705054377201762,
+          0.7091532236128609,
+          9.455349630695479e-06,
+          -0.00017475331037778195
+        ]
+      },
+      "support_contact_policy": {
+        "schema": 1,
+        "max_depth_m": 0.0001,
+        "axis": "base_link_positive_z"
+      }
+    },
+    "robot_motion": false,
+    "sequence_execution_enabled": false,
+    "original_teaching_unchanged": true,
+    "collision_validation_required": true,
+    "physical_review_required": true,
+    "proposed_tool_model_sha256": "1190c8d280d8236167c918d0932e7f8f6cdebd43e4c1f5778c832419b5fe1e63"
+  },
+  "offline_clearance_evidence": "tp_data/vision/lying_bottle/capward_clearance_validation.json"
+}

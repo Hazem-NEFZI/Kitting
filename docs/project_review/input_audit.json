@@ -1,0 +1,504 @@
+{
+  "schema": 1,
+  "scope": "Supplied inputs only; source review and exported-data checks",
+  "matlab_rerun": false,
+  "real_camera_validated": false,
+  "project_brief": {
+    "path": "/home/hazem-nefzi/Downloads/Project-3A.pdf",
+    "sha256": "84411ca35ac20f7cd01b5e23c68335ff2a86496c55d154439046688c965ea8a8",
+    "pages": 2,
+    "text_characters": 3434,
+    "text_sha256": "a4d09e8543a4d7b4c55b06467f65e1c1c66c6cbb8efa8e1ad9d23bdde720114d"
+  },
+  "archives": {
+    "Personal_Project": {
+      "path": "/home/hazem-nefzi/Downloads/Personal_Project.zip",
+      "sha256": "6fb6973f9cbff9053deb77a65f620f5aa7b41058c5869a0aca0b69129c399d3e",
+      "files": {
+        "Personal_Project/code/VisionLock_IBVS.m": {
+          "bytes": 17988,
+          "sha256": "feacfa1f4518668c75abcc8690d50de90d69b471462eb04e6c056dea53a45221",
+          "source_lines": 389
+        },
+        "Personal_Project/Results/challenge.csv": {
+          "bytes": 28420,
+          "sha256": "eab67077a1c4af49e46966a0a10bf49b1294c58b80a874a870f45e1e619d9ab5",
+          "csv": {
+            "rows": 501,
+            "first": {
+              "time_s": "0.00000",
+              "image_rms_px": "251.099946",
+              "position_error_m": "0.6224147",
+              "orientation_error_deg": "20.034648",
+              "visible_features": "6",
+              "translation_speed_fraction": "1.000000",
+              "rotation_speed_fraction": "0.738395"
+            },
+            "last": {
+              "time_s": "10.00000",
+              "image_rms_px": "0.032635",
+              "position_error_m": "0.0009486",
+              "orientation_error_deg": "0.049736",
+              "visible_features": "6",
+              "translation_speed_fraction": "0.005575",
+              "rotation_speed_fraction": "0.003296"
+            },
+            "time_strictly_increasing": true,
+            "first_below_px_s": {
+              "1": 3.16,
+              "0.1": 7.64,
+              "0.01": 9.24
+            },
+            "visible_feature_counts": [
+              5,
+              6
+            ],
+            "first_below_1px_at_or_after_4_2_s": 6.42
+          }
+        },
+        "Personal_Project/Results/challenge.png": {
+          "bytes": 512746,
+          "sha256": "cf6168d21d6baefa547afd5f1f65c12e7c2168631d0b8fd8189fe8fcf09f5923"
+        },
+        "Personal_Project/Results/comparison.png": {
+          "bytes": 164230,
+          "sha256": "86cac3fed3b5e74e4eae57db3856699f1bc647d5a5b786b21e906f746b563110"
+        },
+        "Personal_Project/Results/moving.csv": {
+          "bytes": 28420,
+          "sha256": "1f0a5e7e9c23f1aafe83268bdf9e757a8cfe79628c42b97dcb5db394fa765d51",
+          "csv": {
+            "rows": 501,
+            "first": {
+              "time_s": "0.00000",
+              "image_rms_px": "251.099946",
+              "position_error_m": "0.6224147",
+              "orientation_error_deg": "20.034648",
+              "visible_features": "6",
+              "translation_speed_fraction": "1.000000",
+              "rotation_speed_fraction": "0.738395"
+            },
+            "last": {
+              "time_s": "10.00000",
+              "image_rms_px": "0.032635",
+              "position_error_m": "0.0009486",
+              "orientation_error_deg": "0.049735",
+              "visible_features": "6",
+              "translation_speed_fraction": "0.005575",
+              "rotation_speed_fraction": "0.003296"
+            },
+            "time_strictly_increasing": true,
+            "first_below_px_s": {
+              "1": 3.16,
+              "0.1": 7.64,
+              "0.01": 9.24
+            },
+            "visible_feature_counts": [
+              6
+            ],
+            "first_below_1px_at_or_after_4_2_s": 6.42
+          }
+        },
+        "Personal_Project/Results/moving.png": {
+          "bytes": 512692,
+          "sha256": "b2d2e103f8a6475f2defe80fbb9507b809d0b801d8f2c8b3fc3bd15a998e8d10"
+        },
+        "Personal_Project/Results/static.csv": {
+          "bytes": 28332,
+          "sha256": "854c48448c7a70dff873256d36e44044b4e7aa58a4fa10e001a320ac906305df",
+          "csv": {
+            "rows": 501,
+            "first": {
+              "time_s": "0.00000",
+              "image_rms_px": "251.099946",
+              "position_error_m": "0.6224147",
+              "orientation_error_deg": "20.034648",
+              "visible_features": "6",
+              "translation_speed_fraction": "1.000000",
+              "rotation_speed_fraction": "0.738395"
+            },
+            "last": {
+              "time_s": "10.00000",
+              "image_rms_px": "0.032897",
+              "position_error_m": "0.0009468",
+              "orientation_error_deg": "0.049751",
+              "visible_features": "6",
+              "translation_speed_fraction": "0.005587",
+              "rotation_speed_fraction": "0.003302"
+            },
+            "time_strictly_increasing": true,
+            "first_below_px_s": {
+              "1": 3.16,
+              "0.1": 4.48,
+              "0.01": null
+            },
+            "visible_feature_counts": [
+              6
+            ],
+            "first_below_1px_at_or_after_4_2_s": 4.2
+          }
+        },
+        "Personal_Project/Results/static.png": {
+          "bytes": 503719,
+          "sha256": "f3375e2624faa18b6db5939d2184f506ade99393ec6af17161f116b42f04a7ae"
+        },
+        "Personal_Project/VisionLock_Report_Hazem_Nefzi.pdf": {
+          "bytes": 1383824,
+          "sha256": "1cb47717673d69e7e1cc8b0424c8695bebcfe09f9a62a6e12b9196d99cb4f470",
+          "pdf": {
+            "pages": 9,
+            "text_characters": 19173,
+            "text_sha256": "cafc34edfa4aaf110b85679ad1f3974f69c3b8ef44c53b92bb5f32f7f1525f4c"
+          }
+        }
+      }
+    },
+    "TP2": {
+      "path": "/home/hazem-nefzi/Downloads/TP2.zip",
+      "sha256": "286189dae121dfffdf60e34b9913f6c497d54dff26dc2be9cba2c0dbf711a0f2",
+      "files": {
+        "TP2/conjdualq.m": {
+          "bytes": 139,
+          "sha256": "e7a2afe02e6599195e2ed973ee11e327abc1896cf4c162b4cde8b4524a1b247b",
+          "source_lines": 4
+        },
+        "TP2/conjdualqsimple.m": {
+          "bytes": 153,
+          "sha256": "afc08b2d9729f43dcaccdc29d50f25b5a3e1ee7e5cd8431003e5c8f2d3032902",
+          "source_lines": 4
+        },
+        "TP2/conjq.m": {
+          "bytes": 115,
+          "sha256": "04ee6d364320e88de84db346f3cbb6b60f41e4f859fe5ba5697359c6dbb2411a",
+          "source_lines": 4
+        },
+        "TP2/dualq2uthetaRt.m": {
+          "bytes": 477,
+          "sha256": "75f793789b9f6d2099a111379a7b1942a22247e6c6ce6612dd411d119cd32277",
+          "source_lines": 23
+        },
+        "TP2/fkm.m": {
+          "bytes": 1320,
+          "sha256": "65e56cd1625aa9103e56f4868cf65b16b04d41bfd5fe66fca94b26642e5617d2",
+          "source_lines": 63
+        },
+        "TP2/fkm_visual.m": {
+          "bytes": 2218,
+          "sha256": "060812f2823bae3bac8be56c29f2aa0997d923975668e36f8d7966574fc9a928",
+          "source_lines": 97
+        },
+        "TP2/jacobian.m": {
+          "bytes": 3065,
+          "sha256": "5da7bd63246b2aa4f2900a66f75b4edb7a7a1009dbdce63e304342eaa2569b47",
+          "source_lines": 122
+        },
+        "TP2/muldualpq.m": {
+          "bytes": 208,
+          "sha256": "e501cca13f34d12176dc5415ad1e514e5b91c50289119b7a241723e0a0c814c9",
+          "source_lines": 10
+        },
+        "TP2/mulpq.m": {
+          "bytes": 189,
+          "sha256": "a318a607962e27eeceabb3ed88bebfa839e38a2c6e9430f32d35c1ac0ea3141b",
+          "source_lines": 10
+        },
+        "TP2/plot_kuka_robot.m": {
+          "bytes": 1269,
+          "sha256": "bed5ece33f45205e4cef3b2479de5046170960f7aea441ff43c692d1617f9d4a",
+          "source_lines": 35
+        },
+        "TP2/plot_pose.m": {
+          "bytes": 618,
+          "sha256": "22b58ce272b8f3179d8c998324102e48594ab353f995f75e6d11dcc6888c8d99",
+          "source_lines": 21
+        },
+        "TP2/screw2dq.m": {
+          "bytes": 321,
+          "sha256": "13360c2fa07d70ebc2e3e80508d71bed4501ebeed2cbdb00558eb1fc97fa1c71",
+          "source_lines": 9
+        },
+        "TP2/Servoing3DPose_Kuka_RobotTP.m": {
+          "bytes": 2230,
+          "sha256": "cceac7e37bf673ea8a11a6d448ba6f6b38ffc0107bac5e684e2c67d366d11745",
+          "source_lines": 64
+        },
+        "TP2/ServoingJoint_Kuka_RobotTP.m": {
+          "bytes": 1599,
+          "sha256": "03b82d701a491d88320d274d2ad870918b7af1312d67994f6a492ed790178cb4",
+          "source_lines": 39
+        },
+        "TP2/skew.m": {
+          "bytes": 141,
+          "sha256": "b04e4832c40459ef746ca0eef2e24021e7223427e6d3965066c42bd34427573a",
+          "source_lines": 6
+        },
+        "TP2/TP2_Report_Hazem_Nefzi.pdf": {
+          "bytes": 381062,
+          "sha256": "22b1f6d7fc731f9279d3e52411194ad28d9446b8d62e0b29111ab712197a621a",
+          "pdf": {
+            "pages": 13,
+            "text_characters": 27692,
+            "text_sha256": "95a9003759e309dfd8665e8dedf4dc42c36571d2652c27f78bbd1702539ebba9"
+          }
+        },
+        "TP2/uthetat2dq.m": {
+          "bytes": 227,
+          "sha256": "a56f48c9b3cd4d8e9f6903fb8e204c550bbfc695a325e1b23b9e6553bccecc77",
+          "source_lines": 8
+        }
+      }
+    },
+    "TP3": {
+      "path": "/home/hazem-nefzi/Downloads/TP3.zip",
+      "sha256": "792bd90b8fbc04aa1e458f54519c87a8ea92f8c0513bf5fd78cc96103b6446e1",
+      "files": {
+        "TP3/conjq.m": {
+          "bytes": 52,
+          "sha256": "534aeafd2b44165621bf973c9446c19948dcdee5d5090263bcceda02b868d095",
+          "source_lines": 3
+        },
+        "TP3/dualq2uthetaRt.m": {
+          "bytes": 434,
+          "sha256": "7233c6ba8dfc948f7003d2177d0886dc45bcf6c6582d974e293480fc4eff0bd1",
+          "source_lines": 22
+        },
+        "TP3/mulpq.m": {
+          "bytes": 138,
+          "sha256": "e73d8fb4069c46550b84868e6bb230447b0e4f0075c2232b6625e5e684be4f65",
+          "source_lines": 9
+        },
+        "TP3/plot_camera.m": {
+          "bytes": 1077,
+          "sha256": "3a3db96c3dc02bfe185a4a2808ac3f8ceab6b5bab6ff4acee92d84b4be709cb8",
+          "source_lines": 47
+        },
+        "TP3/plot_plane.m": {
+          "bytes": 198,
+          "sha256": "e35a9ba6810856aa54e05be379e3f36aecaabde0d5a0c0299d91b41527b3886b",
+          "source_lines": 7
+        },
+        "TP3/plot_triangle.m": {
+          "bytes": 176,
+          "sha256": "a93a2974a3f9772e73085dec6c4232d4944d13b5e8c8b85a7361d7e182188cec",
+          "source_lines": 7
+        },
+        "TP3/results_camera/camera_data.mat": {
+          "bytes": 869,
+          "sha256": "0d4214569f8d5d0e7638c9b65d3fc1134d8f84d8e1c1ac0029f8c70d6cb25024"
+        },
+        "TP3/results_camera/camera_results.csv": {
+          "bytes": 331,
+          "sha256": "deb2a1e547292c4dde0ffa7f4985b4e1be1ade85a6b1a576f5e39895f94ce629",
+          "csv": {
+            "rows": 9,
+            "first": {
+              "Point": "1",
+              "X_camera_m": "-0.2",
+              "Y_camera_m": "-0.2",
+              "Depth_m": "0.8",
+              "u_px": "312",
+              "v_px": "312",
+              "Visible": "1"
+            },
+            "last": {
+              "Point": "9",
+              "X_camera_m": "0.2",
+              "Y_camera_m": "0.2",
+              "Depth_m": "0.8",
+              "u_px": "712",
+              "v_px": "712",
+              "Visible": "1"
+            }
+          }
+        },
+        "TP3/results_camera/fig_camera_simulation.fig": {
+          "bytes": 60289,
+          "sha256": "bcb26c6821932ac51deb9bcec6570167251247de535b0f4ed3fdb5b1c02a80db"
+        },
+        "TP3/results_camera/fig_camera_simulation.png": {
+          "bytes": 252756,
+          "sha256": "e042d4e7004305b9b3687eaaddaebe210bd7b8d3cee7ccc63246c9853e96d05f"
+        },
+        "TP3/SimulatedCameraTP.m": {
+          "bytes": 2975,
+          "sha256": "259628d3de4f341f587f41dfcade1764c8addab65e887061dd0fb2ea4c2a0f82",
+          "source_lines": 74
+        },
+        "TP3/TP3_Report_Hazem_Nefzi.pdf": {
+          "bytes": 292174,
+          "sha256": "eb5ba96db5e4fec8b85739e234d7a622fbb0095371626e8fcaa8b8e69d76a82f",
+          "pdf": {
+            "pages": 9,
+            "text_characters": 19216,
+            "text_sha256": "db55445a61a923c573a1d7e95a85c1dba7083bbb51728773787bf2b945fda844"
+          }
+        },
+        "TP3/uthetat2dq.m": {
+          "bytes": 219,
+          "sha256": "3dca6fb5d09ef4e8bee8c184a9e0266fbff84fd59d83869700312648df0de006",
+          "source_lines": 8
+        }
+      }
+    },
+    "TP4": {
+      "path": "/home/hazem-nefzi/Downloads/TP4.zip",
+      "sha256": "a396d21c0b56b829a912e87af9fe36484455fc4c58dd2dc70490d758c30f04d0",
+      "files": {
+        "TP4/conjdualq.m": {
+          "bytes": 123,
+          "sha256": "cf42be80ae84e259c4592842ab48670c13df26fd25de9955740ff0fb4028d418",
+          "source_lines": 4
+        },
+        "TP4/conjdualqsimple.m": {
+          "bytes": 120,
+          "sha256": "6b990a5ba81b11d9dbfe8487e08097ddfd7c92cb76e307fbedd38182c9e011c9",
+          "source_lines": 4
+        },
+        "TP4/conjq.m": {
+          "bytes": 52,
+          "sha256": "534aeafd2b44165621bf973c9446c19948dcdee5d5090263bcceda02b868d095",
+          "source_lines": 3
+        },
+        "TP4/dualq2uthetaRt.m": {
+          "bytes": 387,
+          "sha256": "462a52fd0932cc448c0e15dcae3d4f070a69e0b5e839ba5c35aca8d72d572706",
+          "source_lines": 22
+        },
+        "TP4/ImageBasedServoPointsTP.m": {
+          "bytes": 6943,
+          "sha256": "5e2ac8ea2ba960ceb232e7b9553f8b2de247635d5fe7a46cdd529f15e7354e1c",
+          "source_lines": 170
+        },
+        "TP4/muldualpq.m": {
+          "bytes": 149,
+          "sha256": "e650a6116326fe5dedbcb8dbbeb423f95aa3439e0d3f0e54fa61d19aa3039ec9",
+          "source_lines": 9
+        },
+        "TP4/mulpq.m": {
+          "bytes": 138,
+          "sha256": "e73d8fb4069c46550b84868e6bb230447b0e4f0075c2232b6625e5e684be4f65",
+          "source_lines": 9
+        },
+        "TP4/plot_camera.m": {
+          "bytes": 1029,
+          "sha256": "8ec49baf3e4f6a3bc14bc99d32b0b758363fdf03f106967618bd9fac93e4c9f3",
+          "source_lines": 46
+        },
+        "TP4/plot_image.m": {
+          "bytes": 792,
+          "sha256": "1395949c931fb2961ebbcc45a5de76e30c4a7515d337fd7eb7946ad4115cad92",
+          "source_lines": 13
+        },
+        "TP4/plot_pattern.m": {
+          "bytes": 630,
+          "sha256": "b9742ddc67ad5da5d5e39d74731489cd2ae3359c764e42cb38b78468d14bf50b",
+          "source_lines": 18
+        },
+        "TP4/plot_plane.m": {
+          "bytes": 198,
+          "sha256": "e35a9ba6810856aa54e05be379e3f36aecaabde0d5a0c0299d91b41527b3886b",
+          "source_lines": 7
+        },
+        "TP4/plot_pose.m": {
+          "bytes": 585,
+          "sha256": "6cfb0dbb3dabf403759517501486862eefa73037668529f3a603f8ca74fe357c",
+          "source_lines": 20
+        },
+        "TP4/plot_triangle.m": {
+          "bytes": 176,
+          "sha256": "a93a2974a3f9772e73085dec6c4232d4944d13b5e8c8b85a7361d7e182188cec",
+          "source_lines": 7
+        },
+        "TP4/put_pattern.m": {
+          "bytes": 390,
+          "sha256": "224176ee2e5bf0ac1a6d24b7f61702ad0847ac50c669a8ac9d151469134708fa",
+          "source_lines": 19
+        },
+        "TP4/results/fig_ibvs_errors.fig": {
+          "bytes": 156994,
+          "sha256": "6c65f2957563a06293bb5f9c00ecefb90507c0d9730618bf3eb5e0f9e1715095"
+        },
+        "TP4/results/fig_ibvs_errors.png": {
+          "bytes": 204649,
+          "sha256": "aaf5a5c2bd3397d944e7cdcb910144e73a257c8670e4882f0007d96dd20f7539"
+        },
+        "TP4/results/fig_ibvs_final.fig": {
+          "bytes": 137252,
+          "sha256": "cb532356bfff0c4c5ff869bd9640b561f2dce026e2b5f89e52ad33ff841d1c9b"
+        },
+        "TP4/results/fig_ibvs_final.png": {
+          "bytes": 252244,
+          "sha256": "70748ac39f14042ec6dc1819958bf3b4be23ef9ae1b0782d68c55e02ff94e005"
+        },
+        "TP4/results/fig_ibvs_initial.png": {
+          "bytes": 244658,
+          "sha256": "3865832bd746d461fd28eb969b61065f8400356ae4a1e411bf8a1bdab1103f48"
+        },
+        "TP4/results/ibvs_data.mat": {
+          "bytes": 89012,
+          "sha256": "58d66b060a7f8860bfcd1f2566807f6a1ac56698c7c2862a8dcbf03720eecc6b"
+        },
+        "TP4/results/ibvs_errors.csv": {
+          "bytes": 95236,
+          "sha256": "1d9619636760811d69a555bddcdb8fb80ee302c5a174d6ce8e047680391a474a",
+          "csv": {
+            "rows": 501,
+            "first": {
+              "Time_s": "0",
+              "ex1": "0.361645030369053",
+              "ey1": "-0.273998170346211",
+              "ex2": "0.294718632166677",
+              "ey2": "-0.273998170346211",
+              "ex3": "0.33011075602104",
+              "ey3": "-0.22111309140906",
+              "ex4": "0.379341092296234",
+              "ey4": "-0.22111309140906",
+              "Pixel_RMS": "239.741689119468"
+            },
+            "last": {
+              "Time_s": "10",
+              "ex1": "1.10719787282942e-07",
+              "ey1": "-6.06688344007011e-08",
+              "ex2": "9.25124744866057e-08",
+              "ey2": "-6.20397763440028e-08",
+              "ex3": "9.54287444621116e-08",
+              "ey3": "-4.54453889797701e-08",
+              "ex4": "1.07735923154939e-07",
+              "ey4": "-4.67487323296822e-08",
+              "Pixel_RMS": "6.53063380152075e-05"
+            },
+            "time_strictly_increasing": true,
+            "first_below_px_s": {
+              "1": 3.68,
+              "0.1": 5.2,
+              "0.01": 6.7
+            }
+          }
+        },
+        "TP4/results/ibvs_summary.txt": {
+          "bytes": 159,
+          "sha256": "e3f138b2862b1929935086d132da863b4d5acb3ef786bfaabc6ca8b97c9cec85"
+        },
+        "TP4/skew.m": {
+          "bytes": 101,
+          "sha256": "fab7b1ac16adc8821649bc9b99f468ff006e271fd4502be7d341585d676f9aa3",
+          "source_lines": 5
+        },
+        "TP4/TP4_Report_Hazem_Nefzi.pdf": {
+          "bytes": 755258,
+          "sha256": "9f0fdbad3f679b852d90f941d963c0e193e820a01a865b06fb46b3e612b620cc",
+          "pdf": {
+            "pages": 12,
+            "text_characters": 29056,
+            "text_sha256": "62224f8db3e3329633681af3ab2f4d7ec88efd99c4544094d966dd0442984c3f"
+          }
+        },
+        "TP4/uthetat2dq.m": {
+          "bytes": 212,
+          "sha256": "b175e794875d1d7fc078dbe7f9d55f8902816891a77ecb678f9e695ec2f9f6a6",
+          "source_lines": 8
+        }
+      }
+    }
+  }
+}

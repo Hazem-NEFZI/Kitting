@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "robot_motion": false,
+  "purpose": "Desired camera view for guarded PBVS return and preview",
+  "capture_directory": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/captures/20261023T092324_capture_16265893",
+  "image_sha256": "768b119c18beb9c565fe8f7d4a91695b8dbaba906ecf1a8d852aa8b71def48ba",
+  "image_stamp_ns": 1792747404335979980,
+  "calibration": {
+    "width": 640,
+    "height": 480,
+    "frame_id": "camera_color_optical_frame",
+    "distortion_model": "plumb_bob",
+    "k": [
+      603.71875,
+      0.0,
+      329.0629577636719,
+      0.0,
+      603.6610107421875,
+      243.52255249023438,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "d": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "marker_id": 0,
+  "marker_side_m": 0.079,
+  "dictionary": "DICT_4X4_50",
+  "candidate_sha256": "e44abda926bb90e7fb4f998b007b7a0942c43edbf98a5288b54bdd6593fa048c",
+  "corners_px": [
+    [
+      329.5214080810547,
+      277.0319061279297
+    ],
+    [
+      219.57970428466797,
+      299.2615509033203
+    ],
+    [
+      197.02202987670898,
+      188.81102752685547
+    ],
+    [
+      312.646484375,
+      169.9980010986328
+    ]
+  ],
+  "pose_candidates": [
+    {
+      "translation_m": [
+        -0.04397766814507789,
+        -0.005839350347383404,
+        0.4183489794891761
+      ],
+      "rvec_rad": [
+        0.24798995274285907,
+        2.9570210910231656,
+        0.4090096733526582
+      ],
+      "T_camera_marker": [
+        [
+          -0.9757062711793345,
+          0.14269876677034762,
+          0.16623577937237524,
+          -0.04397766814507789
+        ],
+        [
+          0.1824646197512688,
+          0.9492756789726813,
+          0.2560905071453826,
+          -0.005839350347383404
+        ],
+        [
+          -0.1212597827820254,
+          0.2802012620834823,
+          -0.9522517092693926,
+          0.4183489794891761
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reprojection_point_rms_px": 0.5366241701031135
+    },
+    {
+      "translation_m": [
+        -0.04438488178998205,
+        -0.007568770798623073,
+        0.4176508585464099
+      ],
+      "rvec_rad": [
+        0.2937801196681297,
+        3.0509420114744894,
+        -0.3475764038402889
+      ],
+      "T_camera_marker": [
+        [
+          -0.9802561185348889,
+          0.1946462130697291,
+          0.034796462643888026,
+          -0.04438488178998205
+        ],
+        [
+          0.1818316782806703,
+          0.956502227576523,
+          -0.2281243726890765,
+          -0.007568770798623073
+        ],
+        [
+          -0.07768643928349842,
+          -0.21729321291463174,
+          -0.973010008567583,
+          0.4176508585464099
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reprojection_point_rms_px": 2.524202182078588
+    }
+  ],
+  "selected_branch": 0,
+  "pose_selection": "Lowest reprojection RMS from median stationary corners; alternatives retained",
+  "reference_estimation": {
+    "source_report": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/tracking/20261023T092431_preview_a2b98cd9/tracking.json",
+    "method": "Median corners from stationary preview windows; RMS outlier rejection",
+    "samples": 9,
+    "inliers": 8,
+    "joint_span_max_rad": 9.703636169433594e-05,
+    "source_snapshot": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/desired_views/20261023T092324.json",
+    "independent_validation_required": true
+  }
+}

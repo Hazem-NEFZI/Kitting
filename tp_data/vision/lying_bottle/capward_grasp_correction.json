@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "kind": "capward_grasp_correction_proposal",
+  "shift_m": 0.006,
+  "delta_tool_m": [
+    -0.00599999914220176,
+    2.799225943260682e-06,
+    -1.567773029716446e-06
+  ],
+  "clearance_m": 0.001,
+  "minimum_nominal_cap_overlap_m": 0.0190645572403639,
+  "carry_geometry": {
+    "schema": 1,
+    "centre_tool_m": [
+      0.062428833632239125,
+      0.0008525649276170047,
+      0.14652914606497677
+    ],
+    "quaternion_tool_xyzw": [
+      -0.0003299350491809665,
+      -0.7071990801007448,
+      0.0,
+      0.7070143932392916
+    ],
+    "height_m": 0.132,
+    "radius_m": 0.022,
+    "support_z_base_m": 0.0,
+    "nominal_radius_m": 0.02,
+    "nominal_centre_base_m": [
+      0.2299144011704158,
+      0.29562433871974536,
+      0.019999999999999997
+    ],
+    "source": "observed_axis_and_recorded_supported_grasp",
+    "calibrated_at_unix_s": 1797246580.2262468,
+    "measured_support_plane": {
+      "source": "reviewed_table_plus_measured_marker_support",
+      "marker_z_base_m": 0.006,
+      "original_marker_z_base_m": 0.010835030525562658,
+      "observations": 20,
+      "max_reprojection_rms_px": 1.051680569693573,
+      "fit_limit_px": 1.5
+    },
+    "calibration_tool_pose": {
+      "translation_m": [
+        0.22945808901299475,
+        0.23315354109812006,
+        0.16851303015739522
+      ],
+      "quaternion_xyzw": [
+        0.705054377201762,
+        0.7091532236128609,
+        9.455349630695479e-06,
+        -0.00017475331037778195
+      ]
+    },
+    "support_contact_policy": {
+      "schema": 1,
+      "max_depth_m": 0.0001,
+      "axis": "base_link_positive_z"
+    }
+  },
+  "robot_motion": false,
+  "sequence_execution_enabled": false,
+  "original_teaching_unchanged": true,
+  "collision_validation_required": true,
+  "physical_review_required": true
+}

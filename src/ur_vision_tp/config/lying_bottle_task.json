@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "body_diameter_mm": 40,
+  "length_mm": 128,
+  "cap_diameter_mm": 26,
+  "cap_length_mm": 25,
+  "marker_support_mm": 6,
+  "placement_support_height_mm": 46,
+  "placement_surface": "rigid_flat_cover",
+  "box_outside_mm": [
+    113,
+    113
+  ],
+  "box_wall_mm": 6,
+  "box_rim_height_mm": 46,
+  "finger_thickness_mm": 7,
+  "gripper_max_opening_mm": 37,
+  "grasp_physically_validated": false,
+  "finger_clearance_physically_validated": false,
+  "source": "User measurements and flat-cover confirmation, 2026-11-30",
+  "hover_jaw_axis": "y",
+  "hover_alignment_note": "User requested +90 degrees about tool approach from x_reversed hover on 2026-12-08; requires supervised hover confirmation, not grasp validation.",
+  "hover_offset_base_mm": [
+    0,
+    0,
+    0
+  ],
+  "hover_offset_note": "User cancelled the +5 mm trial; no positional correction applied."
+}

@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "clearance_m": 0.06,
+  "candidate_sha256": "e44abda926bb90e7fb4f998b007b7a0942c43edbf98a5288b54bdd6593fa048c",
+  "tcp_sha256": "59bba63af532aa10158247d50614d468edb52c3d4200faddf6b8193c83b842f6",
+  "model_sha256": "4f36289a0d701acf6b28e57cfc061a5d90a48eb4c4e2995ce83c39c09bd5d414",
+  "geometry_method": "marker_plane_cap_ray_128mm_bottle_6mm_support_v1",
+  "horizontal_plane": true,
+  "T_base_tool_orientation": [
+    [
+      0.019303971097750196,
+      -0.9991596990715118,
+      0.036155946276981064,
+      0.0
+    ],
+    [
+      -0.9993560658634405,
+      -0.02037648973270633,
+      -0.029533917588413946,
+      0.0
+    ],
+    [
+      0.030245831478131684,
+      -0.03556254233740364,
+      -0.9989096532022791,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "pick_offset_m": [
+    -0.0064571148505498666,
+    0.012234217894488864,
+    0.14365841094668913
+  ],
+  "pick_reference_scan": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/kitting/horizontal_teaching_scene_1794318213257760877.json",
+  "place_offset_m": [
+    -0.005443301847116999,
+    0.011776914544832928,
+    0.281719983484703
+  ],
+  "place_reference_scan": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/kitting/horizontal_teaching_scene_1794318213257760877.json"
+}

@@ -1,0 +1,8 @@
+{
+  "role": "new_position_test_same_session",
+  "detector_sha256": "a555dda423885e16f78677069130aecd23eaceb3054c2a19bdbd90798bad86f2",
+  "report": "/home/hazem-nefzi/ros2_tp_ws/tp_data/vision/captures/20261110T080740_capture_b69b6467/20261110T080803_bottle_detection_75587352/detections.json",
+  "candidate_count": 1,
+  "robot_motion": false,
+  "limitation": "Single image, same session; insufficient to estimate general detection accuracy."
+}

@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "workflow": "lying_bottle_to_upright_geometry_v1",
+  "robot_motion": false,
+  "grasp_authorized": false,
+  "frame": "base_link",
+  "detection": "manual endpoints on synchronized RGB",
+  "cap_face_centre_base_m": [
+    -0.11602697780137433,
+    0.17085834238987763,
+    0.022338913940009975
+  ],
+  "bottom_face_centre_base_m": [
+    -0.11977298686802618,
+    0.2997753080284401,
+    0.022338913940009975
+  ],
+  "axis_midpoint_base_m": [
+    -0.11789998233470025,
+    0.23531682520915886,
+    0.022338913940009975
+  ],
+  "bottom_to_cap_axis_base": [
+    0.029045274186576073,
+    -0.9995780970226522,
+    0.0
+  ],
+  "reconstructed_length_mm": 128.97137904737522,
+  "measured_body_diameter_mm": 40.0,
+  "measured_length_mm": 128.0,
+  "marker_support_mm": 6.0,
+  "upright_object_rotation_axis_base": [
+    -0.9995780970226522,
+    -0.029045274186576073,
+    0.0
+  ],
+  "upright_object_rotation_angle_deg": 90.0,
+  "final_object_axis_base": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "limitations": [
+    "Assumes level cylindrical body on unchanged horizontal table.",
+    "Manual endpoint selection; no automatic lying-bottle detector.",
+    "Roll around bottle axis is unobserved; this is not a full 6D pose.",
+    "Object rotation is not a wrist command or collision-checked path.",
+    "No grasp point, gripper clearance, IK or upright placement validated.",
+    "Diagnostic marker fit; metric geometry and finger clearance remain unvalidated for execution."
+  ],
+  "evidence": {
+    "image_stamp_ns": 1796050739426195801,
+    "joints": {
+      "shoulder_pan_joint": 1.3652338981628418,
+      "shoulder_lift_joint": -1.936965127984518,
+      "elbow_joint": 1.3409350554095667,
+      "wrist_1_joint": -0.9579629463008423,
+      "wrist_2_joint": -1.6084745565997522,
+      "wrist_3_joint": 1.307053565979004
+    },
+    "calibration": {
+      "width": 640,
+      "height": 480,
+      "frame_id": "camera_color_optical_frame",
+      "distortion_model": "plumb_bob",
+      "k": [
+        603.71875,
+        0.0,
+        329.0629577636719,
+        0.0,
+        603.6610107421875,
+        243.52255249023438,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "d": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "T_base_camera": [
+      [
+        0.9969164870655176,
+        0.020162126016890023,
+        0.07583539075805816,
+        -0.11861197612756837
+      ],
+      [
+        0.022882750697959378,
+        -0.9991190139226073,
+        -0.035179194686799475,
+        0.25878271283300996
+      ],
+      [
+        0.07505929347817868,
+        0.03680604152575712,
+        -0.9964995824232749,
+        0.36805863998157257
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "marker_base_m": [
+      -0.03134840333321679,
+      0.2366936634441773,
+      0.008338913940009974
+    ],
+    "marker_reprojection_rms_px": 1.7908673349560582,
+    "marker_fit_limit_px": 2.5,
+    "diagnostic_marker_fit": true,
+    "candidate_sha256": "e44abda926bb90e7fb4f998b007b7a0942c43edbf98a5288b54bdd6593fa048c"
+  },
+  "selected_endpoints_px": [
+    [
+      285,
+      374
+    ],
+    [
+      283,
+      149
+    ]
+  ],
+  "reprocessed_from": "tp_data/vision/lying_bottle/1796050758718178687/geometry.json",
+  "reprocessing_reason": "User confirmed actual marker support is 6 mm; original 0 mm was incorrect. Original timestamps retained; not a fresh observation."
+}

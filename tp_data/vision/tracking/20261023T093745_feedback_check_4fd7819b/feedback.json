@@ -1,0 +1,5092 @@
+{
+  "robot_motion": false,
+  "valid_updates": 300,
+  "max_valid_update_gap_ms": 50.78020600012678,
+  "stale_feedback_checks": 0,
+  "diagnostics": {
+    "updates": 301,
+    "waiting_for_joint_coverage": 3,
+    "rejected_pose": 0,
+    "estimator_wait": 9
+  },
+  "estimator": {
+    "frames": 9,
+    "latest_rms_px": 0.42006480760768655,
+    "median_rms_px": 0.6661589036758698,
+    "evaluations": 4
+  },
+  "received_pairs": 300,
+  "camera_stamp_gap_ms": {
+    "p50": 33.361084,
+    "p95": 33.362549,
+    "max": 33.362793
+  },
+  "processed_image_gap_ms": {
+    "p50": 33.361084,
+    "p95": 33.362549,
+    "max": 100.083741
+  },
+  "processing_ms": {
+    "p50": 8.727972500082615,
+    "p95": 10.185427750059262,
+    "max": 12.946359999887136
+  },
+  "last_reason": "",
+  "feedback_check_passed": true,
+  "events": [
+    {
+      "elapsed_s": 0.0288736400000289,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7347734256423224,
+        "median_rms_px": 0.7105420116868948,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255424024902,
+      "processing_ms": 8.64441299995633,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.056333560999974,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6998277415997073,
+        "median_rms_px": 0.6998277415997073,
+        "evaluations": 3
+      },
+      "image_stamp_ns": 1792748255457386230,
+      "processing_ms": 7.192658999883861,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.08569728799989207,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6682935770031552,
+        "median_rms_px": 0.69673670176344,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255490747314,
+      "processing_ms": 9.153847000106907,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.10599899599992568,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6682935770031552,
+        "median_rms_px": 0.69673670176344,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255490747314,
+      "processing_ms": 0.03352700014147558,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.13495512800000142,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.73986173882367,
+        "median_rms_px": 0.6963680891095178,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255524108643,
+      "processing_ms": 8.793561999937083,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.16523564099998111,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7350188984703571,
+        "median_rms_px": 0.697900430987616,
+        "evaluations": 5
+      },
+      "image_stamp_ns": 1792748255557469971,
+      "processing_ms": 10.141742999849157,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.19473749400003726,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7032163342839293,
+        "median_rms_px": 0.7025552730359336,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255590831055,
+      "processing_ms": 9.24272700012807,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.22423625100009303,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6619696462342753,
+        "median_rms_px": 0.7017689222757612,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255624192383,
+      "processing_ms": 9.270685000046797,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.25368986600005883,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6620395831414813,
+        "median_rms_px": 0.6828581254953341,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255657553711,
+      "processing_ms": 9.24541499989573,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.2740442780000194,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6620395831414813,
+        "median_rms_px": 0.6828581254953341,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255657553711,
+      "processing_ms": 0.014501000123345875,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.30296345100009603,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4301455205810713,
+        "median_rms_px": 0.6776975598648391,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255690914795,
+      "processing_ms": 8.722143000113647,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.33158495699990453,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7092735910824831,
+        "median_rms_px": 0.6782058432569548,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255724277344,
+      "processing_ms": 8.474671999920247,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.3602280539998901,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4205968129458108,
+        "median_rms_px": 0.6643077974848782,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255757639648,
+      "processing_ms": 8.48646600002212,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.38044858300008855,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4205968129458108,
+        "median_rms_px": 0.6643077974848782,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255757639648,
+      "processing_ms": 0.014983000028223614,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.4091754569999466,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7059953396116213,
+        "median_rms_px": 0.7029019951338971,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255791002197,
+      "processing_ms": 8.526886000026934,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.4384678020001047,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4187257295137115,
+        "median_rms_px": 0.6683882922639915,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255824364746,
+      "processing_ms": 9.193374999995285,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.46716174099992713,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.46579259578848076,
+        "median_rms_px": 0.6709819682859353,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255857727051,
+      "processing_ms": 8.520321000105469,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.4964960729998893,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8242296480065675,
+        "median_rms_px": 0.6698848555335678,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255891089600,
+      "processing_ms": 9.264326000220535,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.5167245479999565,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8242296480065675,
+        "median_rms_px": 0.6698848555335678,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255891089600,
+      "processing_ms": 0.015779000023030676,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.5460115640000822,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6941851628429329,
+        "median_rms_px": 0.6718731520476446,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255924451904,
+      "processing_ms": 9.099709000111034,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.5746376120000605,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3711367139708952,
+        "median_rms_px": 0.4671557830870211,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255957814453,
+      "processing_ms": 8.450488000107725,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.6034627900000942,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.44507555788212777,
+        "median_rms_px": 0.4674742591207804,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748255991177002,
+      "processing_ms": 8.632905000013125,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.6324468780001098,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7270744478972555,
+        "median_rms_px": 0.4668143210298503,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256024539551,
+      "processing_ms": 8.7776230000145,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.6617022180000731,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6766280031391109,
+        "median_rms_px": 0.6766280031391109,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256057902100,
+      "processing_ms": 9.054404999915278,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.6907018879999214,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6595074935269487,
+        "median_rms_px": 0.6595074935269487,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256091264404,
+      "processing_ms": 8.741605000068375,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.7195711689998916,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.674893761613161,
+        "median_rms_px": 0.6728825366280126,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256124626953,
+      "processing_ms": 8.682055999997829,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.7397028939999473,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.674893761613161,
+        "median_rms_px": 0.6728825366280126,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256124626953,
+      "processing_ms": 0.01319900002272334,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.7686057299999902,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.44955159968411734,
+        "median_rms_px": 0.6708961439886977,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256157989502,
+      "processing_ms": 8.643705999929807,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.7973224719999052,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6638061606944411,
+        "median_rms_px": 0.6638061606944411,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256191352051,
+      "processing_ms": 8.511517999977514,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.8262096240000574,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7171044133536638,
+        "median_rms_px": 0.6628042474718107,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256224714600,
+      "processing_ms": 8.62362399993799,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.8566173980000258,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6813806007198835,
+        "median_rms_px": 0.6618998191358642,
+        "evaluations": 5
+      },
+      "image_stamp_ns": 1792748256258077148,
+      "processing_ms": 10.215454000217505,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.885466309000094,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.42673601179998705,
+        "median_rms_px": 0.6604320673955176,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256291439697,
+      "processing_ms": 8.649679999962245,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.9056769979999899,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.42673601179998705,
+        "median_rms_px": 0.6604320673955176,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256291439697,
+      "processing_ms": 0.012915000070279348,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.9343636700000388,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7092969598188794,
+        "median_rms_px": 0.661356646236085,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256324802246,
+      "processing_ms": 8.52421499985212,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.9622224110000843,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7091904130495909,
+        "median_rms_px": 0.6612755723146533,
+        "evaluations": 3
+      },
+      "image_stamp_ns": 1792748256358164795,
+      "processing_ms": 7.660289999876113,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 0.9902002270000594,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6256395573269469,
+        "median_rms_px": 0.6614501113877561,
+        "evaluations": 3
+      },
+      "image_stamp_ns": 1792748256391527344,
+      "processing_ms": 7.770741000058479,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.0104097789999287,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6256395573269469,
+        "median_rms_px": 0.6614501113877561,
+        "evaluations": 3
+      },
+      "image_stamp_ns": 1792748256391527344,
+      "processing_ms": 0.014850999832560774,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.039282645999947,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4613009987631118,
+        "median_rms_px": 0.657248412869414,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256424889893,
+      "processing_ms": 8.674897999981113,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.0680377539999881,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.47010091364862194,
+        "median_rms_px": 0.6582625658098393,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256458252441,
+      "processing_ms": 8.568466000042463,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.09952629899999,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7965408887019562,
+        "median_rms_px": 0.6836164479346114,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256491615234,
+      "processing_ms": 11.309748000030595,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.1285685150000972,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6662514690269784,
+        "median_rms_px": 0.6662514690269784,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256524977783,
+      "processing_ms": 8.863784999903146,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.157874093999908,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6881071648952888,
+        "median_rms_px": 0.6657233920499507,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256558340332,
+      "processing_ms": 9.094753999988825,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.1780189710000286,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6881071648952888,
+        "median_rms_px": 0.6657233920499507,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256558340332,
+      "processing_ms": 0.013765999938186724,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.206842245999951,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6785353075301223,
+        "median_rms_px": 0.6785353075301223,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256591702881,
+      "processing_ms": 8.661953999990146,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.235799613999916,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4637718157461422,
+        "median_rms_px": 0.6694292676777299,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256625065674,
+      "processing_ms": 8.540755000012723,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.2645351310000024,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6463154943511359,
+        "median_rms_px": 0.6463154943511359,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256658428223,
+      "processing_ms": 8.503084000039962,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.293546478000053,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7735233047729153,
+        "median_rms_px": 0.6707957257927304,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256691790771,
+      "processing_ms": 8.931436000011672,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.3221998890001032,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7950076902992038,
+        "median_rms_px": 0.6814516853065056,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256725152100,
+      "processing_ms": 8.522715000026437,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.342401554999924,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7950076902992038,
+        "median_rms_px": 0.6814516853065056,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256725152100,
+      "processing_ms": 0.013211000123192207,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.3714917380000315,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6966213752681806,
+        "median_rms_px": 0.6834685836771517,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256758513428,
+      "processing_ms": 8.89052200000151,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.4001701209999737,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.44902855386175455,
+        "median_rms_px": 0.6832842000410473,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256791874756,
+      "processing_ms": 8.463472000130423,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.428959253999892,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.424185999539703,
+        "median_rms_px": 0.6898477964234928,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256825236084,
+      "processing_ms": 8.602999999993699,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.457773108000083,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.43442732665793005,
+        "median_rms_px": 0.6563193634194222,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256858597412,
+      "processing_ms": 8.575031999953353,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.486765111000068,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6330533163851348,
+        "median_rms_px": 0.6330533163851348,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256891958740,
+      "processing_ms": 8.820904000003793,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.5069892369999707,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6330533163851348,
+        "median_rms_px": 0.6330533163851348,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256891958740,
+      "processing_ms": 0.013373999991017627,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.5362217360000159,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.41843095405880865,
+        "median_rms_px": 0.6327059280627574,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256925320068,
+      "processing_ms": 9.053374000131953,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.5661051649999536,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7346861847916455,
+        "median_rms_px": 0.6319231063031063,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256958681396,
+      "processing_ms": 9.686156000043411,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.595902905999992,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.704685966984947,
+        "median_rms_px": 0.6333379055621724,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748256992042725,
+      "processing_ms": 9.614208999892071,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.624673281000014,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.41195072271379546,
+        "median_rms_px": 0.44766582918021525,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257025404053,
+      "processing_ms": 8.579226999927414,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.6534041150000576,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.44347921429564613,
+        "median_rms_px": 0.44347921429564613,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257058765381,
+      "processing_ms": 8.522771000116336,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.6736934099999417,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.44347921429564613,
+        "median_rms_px": 0.44347921429564613,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257058765381,
+      "processing_ms": 0.013570999954026775,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.702428646000044,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7052787897139999,
+        "median_rms_px": 0.4434665918935281,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257092126709,
+      "processing_ms": 8.602043000109916,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.7310542939999323,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7370511531709599,
+        "median_rms_px": 0.6306284121494706,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257125488037,
+      "processing_ms": 8.425772000009601,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.7512460279999686,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7370511531709599,
+        "median_rms_px": 0.6306284121494706,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257125488037,
+      "processing_ms": 0.032546000056754565,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.7802609259999826,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.44904156927958366,
+        "median_rms_px": 0.6312105865266645,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257158849365,
+      "processing_ms": 8.840057000043089,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.8092485919999035,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.44169654973256,
+        "median_rms_px": 0.4498851749641339,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257192210693,
+      "processing_ms": 8.780833999935567,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.8383248659999936,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4522322250209387,
+        "median_rms_px": 0.4522322250209387,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257225572021,
+      "processing_ms": 8.996094999929483,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.8675805269999728,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6415943768510791,
+        "median_rms_px": 0.4523671311006337,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257258933350,
+      "processing_ms": 9.055471000010584,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.8968929289999323,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4456659536791799,
+        "median_rms_px": 0.4500481782547686,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257292294678,
+      "processing_ms": 9.04336600001443,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.917069868999988,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4456659536791799,
+        "median_rms_px": 0.4500481782547686,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257292294678,
+      "processing_ms": 0.025733000029504183,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.9461768339999708,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7051108203008033,
+        "median_rms_px": 0.4532189557040371,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257325656006,
+      "processing_ms": 8.983814999965034,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 1.9759432299999844,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7141877544920467,
+        "median_rms_px": 0.6349541562418322,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257359017334,
+      "processing_ms": 9.56471200015585,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.005959002000054,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7410122004020123,
+        "median_rms_px": 0.6325383060996976,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257392378418,
+      "processing_ms": 9.78597199991782,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.035960337000006,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7370316151178323,
+        "median_rms_px": 0.6321731615365613,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257425739746,
+      "processing_ms": 9.7768170001018,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.0661980330000915,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6750777647938517,
+        "median_rms_px": 0.6750777647938517,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257459101074,
+      "processing_ms": 10.011371000018698,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.096474791999981,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7061921160493628,
+        "median_rms_px": 0.6841353626357333,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257492462402,
+      "processing_ms": 10.050667999848883,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.1262510639999164,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4311881776458297,
+        "median_rms_px": 0.6851518462037923,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257525823730,
+      "processing_ms": 9.566361999986839,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.1555013800000324,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6281090497596005,
+        "median_rms_px": 0.6855886388129211,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257559185059,
+      "processing_ms": 9.005499000068085,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.175592738999967,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6281090497596005,
+        "median_rms_px": 0.6855886388129211,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257559185059,
+      "processing_ms": 0.014227000065147877,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.2043847570000707,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4276577916191562,
+        "median_rms_px": 0.6878339985786871,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257592546387,
+      "processing_ms": 8.65966100013793,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.233307601999968,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6672564563318456,
+        "median_rms_px": 0.6731631263190776,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257625907715,
+      "processing_ms": 8.71569199989608,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.262472361999926,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6360635001586268,
+        "median_rms_px": 0.6685323488174941,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257659269043,
+      "processing_ms": 9.030617000007624,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.291874882000002,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6926695410945817,
+        "median_rms_px": 0.6705584677532509,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257692630371,
+      "processing_ms": 9.199696999985463,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.321201801999905,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6579445531639856,
+        "median_rms_px": 0.6579445531639856,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257725991455,
+      "processing_ms": 9.173443000008774,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.3414137160000337,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6579445531639856,
+        "median_rms_px": 0.6579445531639856,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257725991455,
+      "processing_ms": 0.014716000123371487,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.370065588999978,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4145734635576405,
+        "median_rms_px": 0.6413956167709449,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257759352539,
+      "processing_ms": 8.598278999897957,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.399145206999947,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7002101905721997,
+        "median_rms_px": 0.6431025570169066,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257792713867,
+      "processing_ms": 8.907480000061696,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.4285176630000933,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.46397018080235636,
+        "median_rms_px": 0.6405148283160971,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257826074951,
+      "processing_ms": 9.114781000107541,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.44872412299992,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.46397018080235636,
+        "median_rms_px": 0.6405148283160971,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257826074951,
+      "processing_ms": 0.014659000044048298,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.478266246999965,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.654630702663162,
+        "median_rms_px": 0.654630702663162,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257859436035,
+      "processing_ms": 9.30834800010416,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.5081296129999373,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4243549768818928,
+        "median_rms_px": 0.6515345098820512,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257892797119,
+      "processing_ms": 9.650930000134395,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.5367873180000515,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7291120507419743,
+        "median_rms_px": 0.6528908963598516,
+        "evaluations": 3
+      },
+      "image_stamp_ns": 1792748257926158203,
+      "processing_ms": 8.479606000037165,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.56683047599995,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.41688752524636796,
+        "median_rms_px": 0.657910655221644,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748257959519287,
+      "processing_ms": 9.785756000155743,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.595171980000032,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6921046682723817,
+        "median_rms_px": 0.6560417082488159,
+        "evaluations": 3
+      },
+      "image_stamp_ns": 1792748257992880371,
+      "processing_ms": 8.111240000062026,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.6257283899999493,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4309402601473194,
+        "median_rms_px": 0.4670126619111997,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258026241699,
+      "processing_ms": 10.361128999875291,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.6558636800000386,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6882136974513287,
+        "median_rms_px": 0.6574271354575968,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258059602783,
+      "processing_ms": 10.04923499999677,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.676123999000083,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6882136974513287,
+        "median_rms_px": 0.6574271354575968,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258059602783,
+      "processing_ms": 0.01606000000720087,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.7056281200000285,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.724321586176986,
+        "median_rms_px": 0.6558786904256199,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258092963867,
+      "processing_ms": 9.331570999847827,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.7360906989999876,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4100196762826353,
+        "median_rms_px": 0.658807202054146,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258126324951,
+      "processing_ms": 10.256582000010894,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.7664661530000103,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4274235569485421,
+        "median_rms_px": 0.43121740377915235,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258159686035,
+      "processing_ms": 10.175982999953703,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.7967292610001095,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.42239464336680177,
+        "median_rms_px": 0.4324000922114841,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258193047119,
+      "processing_ms": 10.037028999931863,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.8278227089999746,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7644173376132384,
+        "median_rms_px": 0.4327234046791068,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258226408203,
+      "processing_ms": 10.852318000161176,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.8581890479999856,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6605907696780617,
+        "median_rms_px": 0.6605907696780617,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258259769287,
+      "processing_ms": 10.142293000171776,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.8883270639998955,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6344758923806146,
+        "median_rms_px": 0.6344758923806146,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258293130371,
+      "processing_ms": 9.907131999852936,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.908524297999975,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6344758923806146,
+        "median_rms_px": 0.6344758923806146,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258293130371,
+      "processing_ms": 0.01572700011820416,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.9391074519999165,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.44513239484905703,
+        "median_rms_px": 0.6333805744873491,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258326491699,
+      "processing_ms": 10.370449999982156,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.969366900000068,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.45101199373190043,
+        "median_rms_px": 0.45101199373190043,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258359852783,
+      "processing_ms": 10.113579999824651,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 2.998132881999936,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7696001457572514,
+        "median_rms_px": 0.45135472596807286,
+        "evaluations": 3
+      },
+      "image_stamp_ns": 1792748258393213867,
+      "processing_ms": 8.583423000118273,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.028474246000087,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4448954464453983,
+        "median_rms_px": 0.45129397019211004,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258426574951,
+      "processing_ms": 10.14333899979647,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.0611720459999106,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7796713360210628,
+        "median_rms_px": 0.6328714823405044,
+        "evaluations": 5
+      },
+      "image_stamp_ns": 1792748258459936035,
+      "processing_ms": 12.47185600004741,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.0926249449998977,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6898640435712301,
+        "median_rms_px": 0.6551170485757571,
+        "evaluations": 5
+      },
+      "image_stamp_ns": 1792748258493297119,
+      "processing_ms": 11.286382999969646,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.121669729999894,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.685732589298181,
+        "median_rms_px": 0.6552728928971063,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258526658203,
+      "processing_ms": 8.837843000037537,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.1418519700000616,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.685732589298181,
+        "median_rms_px": 0.6552728928971063,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258526658203,
+      "processing_ms": 0.013864000038665836,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.1714642580000145,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6971347317100876,
+        "median_rms_px": 0.6869701825302482,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258560019287,
+      "processing_ms": 9.435123999992356,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.200563668000086,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7621887046557586,
+        "median_rms_px": 0.6899628439603585,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258593380371,
+      "processing_ms": 8.830495999973209,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.2295481880000807,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7700172868891224,
+        "median_rms_px": 0.691143422385859,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258626741455,
+      "processing_ms": 8.776779000072565,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.2584865329999957,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6671553972868063,
+        "median_rms_px": 0.6860865488987526,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258660102539,
+      "processing_ms": 8.805341999959637,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.2875828100000035,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6904994688165165,
+        "median_rms_px": 0.6868905528439234,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258693463623,
+      "processing_ms": 8.894407000070714,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.307696516000078,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6904994688165165,
+        "median_rms_px": 0.6868905528439234,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258693463623,
+      "processing_ms": 0.014077000059842248,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.3367720030000783,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6838724909439179,
+        "median_rms_px": 0.6838724909439179,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258726824707,
+      "processing_ms": 8.931199000016932,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.3657791000000543,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4605147837099106,
+        "median_rms_px": 0.6851191231357365,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258760186035,
+      "processing_ms": 8.728510000082679,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.395043190000024,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7050219346902336,
+        "median_rms_px": 0.6873690817232556,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258793547119,
+      "processing_ms": 8.736522999925,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.415211164000084,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7050219346902336,
+        "median_rms_px": 0.6873690817232556,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258793547119,
+      "processing_ms": 0.014448999991145683,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.4443225210000037,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.44848379034320923,
+        "median_rms_px": 0.6885823751019707,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258826908203,
+      "processing_ms": 8.841670999800044,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.473236505999921,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4659516672492217,
+        "median_rms_px": 0.6913363749355571,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258860269287,
+      "processing_ms": 8.742922000010367,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.5022051270000247,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.44214114732217047,
+        "median_rms_px": 0.6743158981493206,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258893630615,
+      "processing_ms": 8.809526000050028,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.5297369309998885,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6948403026120987,
+        "median_rms_px": 0.6731835275749638,
+        "evaluations": 3
+      },
+      "image_stamp_ns": 1792748258926991699,
+      "processing_ms": 7.323517000031643,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.549895632000016,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6948403026120987,
+        "median_rms_px": 0.6731835275749638,
+        "evaluations": 3
+      },
+      "image_stamp_ns": 1792748258926991699,
+      "processing_ms": 0.014358000044012442,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.578621233999911,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.699362864725839,
+        "median_rms_px": 0.6958295700657823,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258960352783,
+      "processing_ms": 8.591817000024093,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.6075570200000584,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4519465180140388,
+        "median_rms_px": 0.46708762157273964,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748258993713867,
+      "processing_ms": 8.725397000034718,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.6362446999999065,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4522752313092965,
+        "median_rms_px": 0.4620892417972647,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259027074951,
+      "processing_ms": 8.540550000134317,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.664822847000096,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.41112420359283985,
+        "median_rms_px": 0.45459284829288754,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259060436279,
+      "processing_ms": 8.377332000009119,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.685103659000106,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.41112420359283985,
+        "median_rms_px": 0.45459284829288754,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259060436279,
+      "processing_ms": 0.015519000044150744,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.7137135850000504,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6791217900177811,
+        "median_rms_px": 0.4542477796354188,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259093797363,
+      "processing_ms": 8.518278000110513,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.742936869999994,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7108226881999873,
+        "median_rms_px": 0.4687062644244271,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259127158447,
+      "processing_ms": 9.157613000070342,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.7717398400000093,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.40882486278093916,
+        "median_rms_px": 0.45415541430525946,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259160519531,
+      "processing_ms": 8.493975999954273,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.8004189880000467,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6196625038831307,
+        "median_rms_px": 0.6196625038831307,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259193880615,
+      "processing_ms": 8.556748999808406,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.829343545000029,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7008259033184645,
+        "median_rms_px": 0.620716433653127,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259227241943,
+      "processing_ms": 8.728686000040398,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.8580385879999994,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4422842936601839,
+        "median_rms_px": 0.4542775207882545,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259260603027,
+      "processing_ms": 8.6009459998877,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.878229229999988,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4422842936601839,
+        "median_rms_px": 0.4542775207882545,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259260603027,
+      "processing_ms": 0.014777000160393072,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.9077688909999324,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6750095616095677,
+        "median_rms_px": 0.6177301916645911,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259293964111,
+      "processing_ms": 9.36054600015268,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.9367060790000323,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7116261545252336,
+        "median_rms_px": 0.6693599838312616,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259327325195,
+      "processing_ms": 8.665973000006488,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.966209049000099,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.656368561733887,
+        "median_rms_px": 0.6633890259886777,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259360686279,
+      "processing_ms": 9.259576999966157,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 3.9864519650000148,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.656368561733887,
+        "median_rms_px": 0.6633890259886777,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259360686279,
+      "processing_ms": 0.014355000075738644,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.015193171999954,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4338967831442641,
+        "median_rms_px": 0.6622809562581603,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259394047607,
+      "processing_ms": 8.544674999939161,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.044100973000013,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.42781282614746985,
+        "median_rms_px": 0.6183017252795112,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259427408691,
+      "processing_ms": 8.629470999949262,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.0735086709998996,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4730074050099611,
+        "median_rms_px": 0.6156857955682675,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259460769775,
+      "processing_ms": 9.241506999842386,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.102781670000013,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7264658347829684,
+        "median_rms_px": 0.6624326414750911,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259494130859,
+      "processing_ms": 9.163733999912438,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.131756236000001,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6784404362402728,
+        "median_rms_px": 0.6623517207838476,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259527491943,
+      "processing_ms": 8.743642999888834,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.152027555999894,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6784404362402728,
+        "median_rms_px": 0.6623517207838476,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259527491943,
+      "processing_ms": 0.024097000050460338,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.18071027499991,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6398331370564225,
+        "median_rms_px": 0.6593269289515775,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259560853027,
+      "processing_ms": 8.43131200008429,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.209907274999978,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.43893325386696325,
+        "median_rms_px": 0.6455073456023168,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259594214111,
+      "processing_ms": 8.938955000076021,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.239573247999942,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6946107406357321,
+        "median_rms_px": 0.6446212390145165,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259627575195,
+      "processing_ms": 9.438226000156646,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.269357639999953,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4012448977663359,
+        "median_rms_px": 0.4735880043977305,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259660936523,
+      "processing_ms": 9.57581499983462,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.299567973999956,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.45136486363996564,
+        "median_rms_px": 0.47375843470054196,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259694297607,
+      "processing_ms": 9.87327699999696,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.319752783000013,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.45136486363996564,
+        "median_rms_px": 0.47375843470054196,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259694297607,
+      "processing_ms": 0.022221000108402222,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.349421535999909,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7188617943945137,
+        "median_rms_px": 0.6440747473024383,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259727658691,
+      "processing_ms": 9.47289800001272,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.379536959999996,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.48765097891963577,
+        "median_rms_px": 0.645594105897346,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259761019775,
+      "processing_ms": 9.991690000106246,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.410469995000085,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7046495797771399,
+        "median_rms_px": 0.6469558219149573,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259794380859,
+      "processing_ms": 10.589409999965937,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.4412240439999096,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6634164922987782,
+        "median_rms_px": 0.6475405961930767,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259827741943,
+      "processing_ms": 10.532228000101895,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.471398826000041,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4476500919059828,
+        "median_rms_px": 0.4893869542903883,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259861103027,
+      "processing_ms": 9.922648000156187,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.502195178999955,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4783863099617045,
+        "median_rms_px": 0.49017693862927975,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259894464111,
+      "processing_ms": 10.593408999966414,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.532607151000093,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4485348752982305,
+        "median_rms_px": 0.4787846783243935,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259927825195,
+      "processing_ms": 10.19536299986612,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.55283633199997,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4485348752982305,
+        "median_rms_px": 0.4787846783243935,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259927825195,
+      "processing_ms": 0.016635000065434724,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.5826115509999,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8369413120185581,
+        "median_rms_px": 0.49168231626960857,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259961186279,
+      "processing_ms": 9.537694000073316,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.613027523000028,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7732134648628399,
+        "median_rms_px": 0.6633775756573188,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748259994547363,
+      "processing_ms": 10.182116000123642,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.643369842000084,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4149676534287104,
+        "median_rms_px": 0.49113899912879894,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260027908447,
+      "processing_ms": 10.1757180000277,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.675630387999945,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6914767735362715,
+        "median_rms_px": 0.6598329883064942,
+        "evaluations": 5
+      },
+      "image_stamp_ns": 1792748260061269531,
+      "processing_ms": 12.142101000108596,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.705921130999968,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4324599139378169,
+        "median_rms_px": 0.479044433991136,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260094630615,
+      "processing_ms": 10.204225000052247,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.736830017000102,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6532370444695531,
+        "median_rms_px": 0.47863164085602655,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260127991699,
+      "processing_ms": 10.745420999910493,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.767823748999945,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7212080968956013,
+        "median_rms_px": 0.6487369014558997,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260161352783,
+      "processing_ms": 10.70810199985317,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.797527550000041,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.44269741032201915,
+        "median_rms_px": 0.6464631146622214,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260194713867,
+      "processing_ms": 9.558505999848421,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.81767439500004,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.44269741032201915,
+        "median_rms_px": 0.6464631146622214,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260194713867,
+      "processing_ms": 0.01421299998582981,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.847323579999966,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6570178311041126,
+        "median_rms_px": 0.6570178311041126,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260228074951,
+      "processing_ms": 9.454556000036973,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.876641882000058,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6306032774049524,
+        "median_rms_px": 0.6431028679802301,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260261436035,
+      "processing_ms": 9.199748000128238,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.904517212999963,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7091411562899161,
+        "median_rms_px": 0.6433970495533522,
+        "evaluations": 3
+      },
+      "image_stamp_ns": 1792748260294797119,
+      "processing_ms": 7.652548000123716,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.933670656999993,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4058419949247266,
+        "median_rms_px": 0.6460798066181466,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260328158203,
+      "processing_ms": 8.974069000032614,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.963279974999978,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4102519012753298,
+        "median_rms_px": 0.6379615526596819,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260361519287,
+      "processing_ms": 9.457890000021507,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 4.992690313999901,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6540323676078643,
+        "median_rms_px": 0.645864083943091,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260394880371,
+      "processing_ms": 9.234921999905055,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.020583488000057,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7511839716966607,
+        "median_rms_px": 0.6520055505262704,
+        "evaluations": 3
+      },
+      "image_stamp_ns": 1792748260428241455,
+      "processing_ms": 7.711999999855834,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.040794289999894,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7511839716966607,
+        "median_rms_px": 0.6520055505262704,
+        "evaluations": 3
+      },
+      "image_stamp_ns": 1792748260428241455,
+      "processing_ms": 0.014309999869510648,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.070600452000008,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4210011426799715,
+        "median_rms_px": 0.6355523324106898,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260461602539,
+      "processing_ms": 9.584654000036608,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.100495954000053,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.641549544973648,
+        "median_rms_px": 0.641549544973648,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260494963623,
+      "processing_ms": 9.691819999943618,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.130416980000064,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7094201544602574,
+        "median_rms_px": 0.6425689570674115,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260528324707,
+      "processing_ms": 9.705166999992798,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.1597014789999776,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7901801608660174,
+        "median_rms_px": 0.6533108787805498,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260561685791,
+      "processing_ms": 9.071901000197613,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.189219025000057,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.43043594829315507,
+        "median_rms_px": 0.6456869175057505,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260595046875,
+      "processing_ms": 9.310419000030379,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.209335796000005,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.43043594829315507,
+        "median_rms_px": 0.6456869175057505,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260595046875,
+      "processing_ms": 0.014613000075769378,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.238476895000076,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.428738286667152,
+        "median_rms_px": 0.6476032938720185,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260628407959,
+      "processing_ms": 9.0043830000468,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.267759482999963,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.611384817562409,
+        "median_rms_px": 0.6424977393866285,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260661768799,
+      "processing_ms": 9.07109800004946,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.297861593000107,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4020233218694752,
+        "median_rms_px": 0.6180983552642928,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260695129883,
+      "processing_ms": 9.841290999929697,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.3256397319999,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7432474205918977,
+        "median_rms_px": 0.6190393591067533,
+        "evaluations": 3
+      },
+      "image_stamp_ns": 1792748260728491211,
+      "processing_ms": 7.540476000031049,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.355095914000003,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.70228465909153,
+        "median_rms_px": 0.6448393008067285,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260761852783,
+      "processing_ms": 9.224723000215818,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.375340287999961,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.70228465909153,
+        "median_rms_px": 0.6448393008067285,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260761852783,
+      "processing_ms": 0.013318999890543637,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.4041333959999065,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4518578968574946,
+        "median_rms_px": 0.6179051842961226,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260795214111,
+      "processing_ms": 8.607999000105337,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.432813739000039,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6769788199427269,
+        "median_rms_px": 0.6166767121007686,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260828575439,
+      "processing_ms": 8.477910000010525,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.461607175999916,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.8112006232384843,
+        "median_rms_px": 0.6179374538305467,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260861936768,
+      "processing_ms": 8.525226999836377,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.490259186000003,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6011314382465371,
+        "median_rms_px": 0.6144528011249043,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260895298096,
+      "processing_ms": 8.524715000021388,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.510454472999982,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6011314382465371,
+        "median_rms_px": 0.6144528011249043,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260895298096,
+      "processing_ms": 0.012939000043843407,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.539273329000025,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6744280902179682,
+        "median_rms_px": 0.6658688247442442,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260928659424,
+      "processing_ms": 8.635646999891833,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.568073100999982,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.454107799345305,
+        "median_rms_px": 0.6704818910118682,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260962020752,
+      "processing_ms": 8.596249000220268,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.597446163000086,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.45747176177465904,
+        "median_rms_px": 0.6671937884288582,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748260995382080,
+      "processing_ms": 9.198800999911327,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.626204247000032,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6240569830783539,
+        "median_rms_px": 0.6240569830783539,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261028743408,
+      "processing_ms": 8.517511000036393,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.6556312570000955,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7441179870953787,
+        "median_rms_px": 0.623496232481683,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261062104736,
+      "processing_ms": 9.233755999957793,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.675706334000097,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7441179870953787,
+        "median_rms_px": 0.623496232481683,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261062104736,
+      "processing_ms": 0.013440999964586808,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.7043900690000555,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7375238282732205,
+        "median_rms_px": 0.6651156636061859,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261095466064,
+      "processing_ms": 8.528186999910758,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.7333953289999045,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6595277003591471,
+        "median_rms_px": 0.6595277003591471,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261128827393,
+      "processing_ms": 8.809524000071178,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.763664870999946,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4562252496701931,
+        "median_rms_px": 0.6248890830749136,
+        "evaluations": 5
+      },
+      "image_stamp_ns": 1792748261162188965,
+      "processing_ms": 10.115751999819622,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.792377878000025,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4083972187612108,
+        "median_rms_px": 0.628052005343151,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261195550293,
+      "processing_ms": 8.548707000045397,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.812588154999958,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4083972187612108,
+        "median_rms_px": 0.628052005343151,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261195550293,
+      "processing_ms": 0.01402900011271413,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.841410291000102,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3942375698976585,
+        "median_rms_px": 0.4576867448053336,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261228911621,
+      "processing_ms": 8.616237000069304,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.8702451120000205,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7065330815583671,
+        "median_rms_px": 0.6317168593149866,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261262272949,
+      "processing_ms": 8.52950100011185,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.899108907000027,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7273901584353168,
+        "median_rms_px": 0.6688037900754011,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261295634277,
+      "processing_ms": 8.673505999922781,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.927822240000069,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6590247648894096,
+        "median_rms_px": 0.6691679538585188,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261328995605,
+      "processing_ms": 8.608215999856839,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.956986910000069,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7054948191421683,
+        "median_rms_px": 0.6693696134669781,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261362356934,
+      "processing_ms": 8.912495000004128,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 5.9771733869999935,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7054948191421683,
+        "median_rms_px": 0.6693696134669781,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261362356934,
+      "processing_ms": 0.01362299985885329,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.006056178000108,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6957857976262912,
+        "median_rms_px": 0.6681704437668599,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261395718262,
+      "processing_ms": 8.79741600010675,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.035102339000105,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4311334467974546,
+        "median_rms_px": 0.6636283055724788,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261429079590,
+      "processing_ms": 8.870087000104832,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.063907229000051,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7073347375538825,
+        "median_rms_px": 0.6997345638650577,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261462440918,
+      "processing_ms": 8.663507000164827,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.0840859350000756,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7073347375538825,
+        "median_rms_px": 0.6997345638650577,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261462440918,
+      "processing_ms": 0.014790000022912864,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.1131236829999125,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.3903465284631018,
+        "median_rms_px": 0.7024740506636116,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261495802246,
+      "processing_ms": 8.872893000216209,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.141976125999918,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.471504963621248,
+        "median_rms_px": 0.6972279965663846,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261529163574,
+      "processing_ms": 8.600520999834771,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.170837551999966,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.41442141790340564,
+        "median_rms_px": 0.6656759003951114,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261562524902,
+      "processing_ms": 8.690895000199816,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.199770416000092,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7149239466015691,
+        "median_rms_px": 0.6663255100862039,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261595886230,
+      "processing_ms": 8.654048999915176,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.2286303870000665,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7230351063416223,
+        "median_rms_px": 0.704081116357019,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261629247559,
+      "processing_ms": 8.59239700002945,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.248824329999934,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7230351063416223,
+        "median_rms_px": 0.704081116357019,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261629247559,
+      "processing_ms": 0.01414300004398683,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.2776982699999735,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.44801255150288183,
+        "median_rms_px": 0.47841560006792955,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261662608887,
+      "processing_ms": 8.677871999907438,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.306577594999908,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.45390974412057816,
+        "median_rms_px": 0.45390974412057816,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261695970459,
+      "processing_ms": 8.72743500008255,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.3356335729999955,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4293708979801989,
+        "median_rms_px": 0.45382567361795667,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261729331299,
+      "processing_ms": 8.845523999980287,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.355703980000044,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4293708979801989,
+        "median_rms_px": 0.45382567361795667,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261729331299,
+      "processing_ms": 0.013365000086196233,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.384632583999974,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7206474920502994,
+        "median_rms_px": 0.45413908917723367,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261762692383,
+      "processing_ms": 8.721601999923223,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.414897138000015,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6737027986625262,
+        "median_rms_px": 0.4751690137904583,
+        "evaluations": 5
+      },
+      "image_stamp_ns": 1792748261796053467,
+      "processing_ms": 10.069937000025675,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.4442707809998865,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4505843585570064,
+        "median_rms_px": 0.45371188760436204,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261829414551,
+      "processing_ms": 9.055841999952463,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.473244631999933,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.40496962861014313,
+        "median_rms_px": 0.45369496283987315,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261862775391,
+      "processing_ms": 8.7544230000276,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.5020374240000365,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7520043512925567,
+        "median_rms_px": 0.4539177944246836,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261896136475,
+      "processing_ms": 8.629818000144951,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.530911485999923,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7025935628385576,
+        "median_rms_px": 0.45429674481150273,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261929497559,
+      "processing_ms": 8.526881999841862,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.551171749000105,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7025935628385576,
+        "median_rms_px": 0.45429674481150273,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261929497559,
+      "processing_ms": 0.013342000102056772,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.5801225350001005,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6424362840368534,
+        "median_rms_px": 0.6424362840368534,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748261962858643,
+      "processing_ms": 8.772385999918697,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.610390049999978,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6511579066755411,
+        "median_rms_px": 0.6511579066755411,
+        "evaluations": 5
+      },
+      "image_stamp_ns": 1792748261996219482,
+      "processing_ms": 10.068609999962064,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.639720355000009,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6443952968278579,
+        "median_rms_px": 0.646094176723736,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262029580566,
+      "processing_ms": 9.124197000119239,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.668641490000027,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.42413150933164334,
+        "median_rms_px": 0.6478232453354948,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262062941650,
+      "processing_ms": 8.754837999958909,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.697547424000049,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6694177179232204,
+        "median_rms_px": 0.6477630780379858,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262096302490,
+      "processing_ms": 8.696878999899127,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.717707716999939,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6694177179232204,
+        "median_rms_px": 0.6477630780379858,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262096302490,
+      "processing_ms": 0.013158000001567416,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.747225618999892,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4386792069192655,
+        "median_rms_px": 0.6461390987574648,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262129663574,
+      "processing_ms": 9.374009999874033,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.776530585000046,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.425653708461342,
+        "median_rms_px": 0.6443683169709893,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262163024658,
+      "processing_ms": 9.03611700005058,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.805379979999998,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.43669999313565633,
+        "median_rms_px": 0.6374151642602807,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262196385498,
+      "processing_ms": 8.645824000041102,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.834246936999989,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7155015143171226,
+        "median_rms_px": 0.6384305010111354,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262229746582,
+      "processing_ms": 8.731429999897955,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.863027031999991,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7067763164897588,
+        "median_rms_px": 0.6519569536651871,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262263107666,
+      "processing_ms": 8.560358999829987,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.883137500999965,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7067763164897588,
+        "median_rms_px": 0.6519569536651871,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262263107666,
+      "processing_ms": 0.014303999932963052,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.912177929000109,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.461214285694644,
+        "median_rms_px": 0.461214285694644,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262296468506,
+      "processing_ms": 8.980934000192065,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.94169422899995,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4370278309540783,
+        "median_rms_px": 0.4427804858620407,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262329829590,
+      "processing_ms": 9.319826000137255,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.970732104000035,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.44403407837520265,
+        "median_rms_px": 0.44403407837520265,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262363190674,
+      "processing_ms": 8.844549000059487,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 6.999766618999956,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7149216816067199,
+        "median_rms_px": 0.44384333972363216,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262396551514,
+      "processing_ms": 8.796113000016703,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.020029934999911,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7149216816067199,
+        "median_rms_px": 0.44384333972363216,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262396551514,
+      "processing_ms": 0.014301999954113853,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.049620525999899,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7083868357286709,
+        "median_rms_px": 0.46261045659193817,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262429912598,
+      "processing_ms": 9.407483999893884,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.078392518000101,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.47710302607363697,
+        "median_rms_px": 0.47710302607363697,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262463273438,
+      "processing_ms": 8.66564600005404,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.107321578999972,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6535566588249355,
+        "median_rms_px": 0.6535566588249355,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262496634521,
+      "processing_ms": 8.73768800011021,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.13659417000008,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7351754712250538,
+        "median_rms_px": 0.6523329180218694,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262529995605,
+      "processing_ms": 9.180968999999095,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.1661546509999425,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4099060950035111,
+        "median_rms_px": 0.4769545625122259,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262563356445,
+      "processing_ms": 9.353082999950857,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.194895073999987,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6824088110056428,
+        "median_rms_px": 0.6551603946529119,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262596717529,
+      "processing_ms": 8.62769099990146,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.223810741000079,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.43817258867545605,
+        "median_rms_px": 0.6533242048804645,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262630078369,
+      "processing_ms": 8.687582999982624,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.244017449000012,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.43817258867545605,
+        "median_rms_px": 0.6533242048804645,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262630078369,
+      "processing_ms": 0.014654000096925301,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.272954592999895,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6655420272792266,
+        "median_rms_px": 0.6655420272792266,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262663439453,
+      "processing_ms": 8.762161000049673,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.30174149000004,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4631777077705104,
+        "median_rms_px": 0.6515590003038341,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262696800293,
+      "processing_ms": 8.632529000124123,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.33097682399989,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4083903443502547,
+        "median_rms_px": 0.47656541035831823,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262730161621,
+      "processing_ms": 8.991164000008212,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.351149600000099,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4083903443502547,
+        "median_rms_px": 0.47656541035831823,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262730161621,
+      "processing_ms": 0.014527000075759133,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.380104902000085,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7047101673547906,
+        "median_rms_px": 0.6539625034853014,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262763522949,
+      "processing_ms": 8.693846000142003,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.409050432999948,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6712285188865187,
+        "median_rms_px": 0.6705013292843228,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262796884521,
+      "processing_ms": 8.777062999797636,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.438470461999941,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6354562175342777,
+        "median_rms_px": 0.6354562175342777,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262830245850,
+      "processing_ms": 9.293997999975545,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.467457526000089,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.47315454815672775,
+        "median_rms_px": 0.6348346690981188,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262863607178,
+      "processing_ms": 8.792069000037372,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.496456148000107,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.41450777424017454,
+        "median_rms_px": 0.4734098537979363,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262896968506,
+      "processing_ms": 8.81224500017197,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.516653053000027,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.41450777424017454,
+        "median_rms_px": 0.4734098537979363,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262896968506,
+      "processing_ms": 0.014614000065193977,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.5456735539999045,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.45546618070386274,
+        "median_rms_px": 0.4734673068922446,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262930329834,
+      "processing_ms": 8.826475999967442,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.5750936310000725,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7262428424597273,
+        "median_rms_px": 0.4738750957232975,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262963691162,
+      "processing_ms": 9.283782000011342,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.604112174999955,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6927598274333143,
+        "median_rms_px": 0.6339878454491028,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748262997052490,
+      "processing_ms": 8.776349999834565,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.633485890999964,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.46795509455769496,
+        "median_rms_px": 0.6314077797216721,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263030413818,
+      "processing_ms": 9.201906000043891,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.662270749000072,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6245952598987934,
+        "median_rms_px": 0.6245952598987934,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263063775146,
+      "processing_ms": 8.696907000057763,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.6912242719999995,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6950504843517341,
+        "median_rms_px": 0.6255059887509435,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263097136719,
+      "processing_ms": 8.743643999878259,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.71134261799989,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6950504843517341,
+        "median_rms_px": 0.6255059887509435,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263097136719,
+      "processing_ms": 0.013434000038614613,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.739913550999972,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.42173172535382913,
+        "median_rms_px": 0.4730855008161777,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263130498047,
+      "processing_ms": 8.463271999971766,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.768661642000097,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6849384488779197,
+        "median_rms_px": 0.6243494164972376,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263163859375,
+      "processing_ms": 8.56425400002081,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.797641414000054,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7068675279039474,
+        "median_rms_px": 0.6819728771015559,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263197220703,
+      "processing_ms": 8.787194999968051,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.817764357999977,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7068675279039474,
+        "median_rms_px": 0.6819728771015559,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263197220703,
+      "processing_ms": 0.014181000096868956,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.847495950999928,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6914739349567373,
+        "median_rms_px": 0.6814799895964426,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263230582031,
+      "processing_ms": 9.570503000077224,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.876638404000005,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6566400258917225,
+        "median_rms_px": 0.6780179320277363,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263263943359,
+      "processing_ms": 8.880909000026804,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.905539699999963,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7033064070347419,
+        "median_rms_px": 0.6784357832842993,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263297304688,
+      "processing_ms": 8.698659999936353,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.93423163500006,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6875690326512046,
+        "median_rms_px": 0.6828015067308159,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263330666016,
+      "processing_ms": 8.629584999880535,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.954441749999887,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6875690326512046,
+        "median_rms_px": 0.6828015067308159,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263330666016,
+      "processing_ms": 0.015123999901334173,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 7.983162840999967,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6984804412079783,
+        "median_rms_px": 0.6853153362904909,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263364027344,
+      "processing_ms": 8.540888999959861,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.012230665000061,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.41583638244850274,
+        "median_rms_px": 0.6906564064783494,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263397388916,
+      "processing_ms": 8.99569800003519,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.04123093699991,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7413571371302311,
+        "median_rms_px": 0.6886570804893338,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263430750244,
+      "processing_ms": 8.792458000016268,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.070029716999898,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.68380502065863,
+        "median_rms_px": 0.6881345388865543,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263464111572,
+      "processing_ms": 8.709215000180848,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.099553573000094,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4285786914732142,
+        "median_rms_px": 0.6942095458294315,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263497472900,
+      "processing_ms": 9.354340999834676,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.128281405000052,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6790025396857022,
+        "median_rms_px": 0.6903542696527425,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263530834229,
+      "processing_ms": 8.632315999875573,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.157091818000026,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4611399113312503,
+        "median_rms_px": 0.6939801413032405,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263564195557,
+      "processing_ms": 8.608599999888611,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.177209221000112,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4611399113312503,
+        "median_rms_px": 0.6939801413032405,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263564195557,
+      "processing_ms": 0.01412100004927197,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.206028974999981,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.42924644766920533,
+        "median_rms_px": 0.6895566653175609,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263597556885,
+      "processing_ms": 8.588766999992004,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.234802518999913,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4560915056105954,
+        "median_rms_px": 0.4607710789717517,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263630918213,
+      "processing_ms": 8.598412000083044,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.263669894000031,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.44000787483168396,
+        "median_rms_px": 0.4569590625369187,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263664279541,
+      "processing_ms": 8.53700800007573,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.29249331899996,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7352382792613977,
+        "median_rms_px": 0.46059097171995894,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263697641113,
+      "processing_ms": 8.644222999919293,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.312710891000052,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7352382792613977,
+        "median_rms_px": 0.46059097171995894,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263697641113,
+      "processing_ms": 0.014343999964694376,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.341537695999932,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7294826313863279,
+        "median_rms_px": 0.4598663894709158,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263731001953,
+      "processing_ms": 8.626832999880207,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.3702936709999,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7227155231131231,
+        "median_rms_px": 0.4598499264679191,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263764363037,
+      "processing_ms": 8.59626099986599,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.40231225599996,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.46714109552177085,
+        "median_rms_px": 0.46714109552177085,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263797724121,
+      "processing_ms": 11.810542000148416,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.422562102000029,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.46714109552177085,
+        "median_rms_px": 0.46714109552177085,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263797724121,
+      "processing_ms": 0.04571899989969097,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.451515812000025,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6754314062062136,
+        "median_rms_px": 0.46711263478616766,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263831085205,
+      "processing_ms": 8.743506999962847,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.480611962000012,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6714360626802983,
+        "median_rms_px": 0.6714360626802983,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263864446045,
+      "processing_ms": 9.038124000198877,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.509367803000032,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6992765598187116,
+        "median_rms_px": 0.6679841047994362,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263897807129,
+      "processing_ms": 8.552788000088185,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.538133475999985,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7159000844407185,
+        "median_rms_px": 0.6944158604144711,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263931168213,
+      "processing_ms": 8.659531999910541,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.566928964999988,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6848653449285035,
+        "median_rms_px": 0.6889460249575511,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263964529297,
+      "processing_ms": 8.58987500009789,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.59572660799995,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6571068706781259,
+        "median_rms_px": 0.6833000830006152,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748263997890137,
+      "processing_ms": 8.635480000066309,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.625099751000107,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6955532578565351,
+        "median_rms_px": 0.6834655760957904,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264031251221,
+      "processing_ms": 9.205471000086618,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.64533224999991,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6955532578565351,
+        "median_rms_px": 0.6834655760957904,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264031251221,
+      "processing_ms": 0.02081499997075298,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.674224906000063,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6518027376605235,
+        "median_rms_px": 0.6567874041314822,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264064612305,
+      "processing_ms": 8.774814000162223,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.703118015999962,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6833168048672127,
+        "median_rms_px": 0.6799238976484334,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264097973145,
+      "processing_ms": 8.688618999940445,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.732490417000008,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.46703138701476155,
+        "median_rms_px": 0.6843090928472071,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264131334229,
+      "processing_ms": 9.076036999886128,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.761360795999963,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.43589001553079293,
+        "median_rms_px": 0.6896724159500541,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264164695313,
+      "processing_ms": 8.675994999975956,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.790257078999957,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.42359253127449703,
+        "median_rms_px": 0.6667536477282356,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264198056152,
+      "processing_ms": 8.634433999986868,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.810466772999916,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.42359253127449703,
+        "median_rms_px": 0.6667536477282356,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264198056152,
+      "processing_ms": 0.014346999932968174,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.839356449999968,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4327745162399167,
+        "median_rms_px": 0.6661450233676874,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264231417236,
+      "processing_ms": 8.684970000103931,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.867972056000099,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.44265490900415866,
+        "median_rms_px": 0.46874989114667126,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264264778076,
+      "processing_ms": 8.53254900016509,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.896693108999898,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7697779217347936,
+        "median_rms_px": 0.4694568459238351,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264298139160,
+      "processing_ms": 8.547970000108762,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.9264452110001,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7298276029003019,
+        "median_rms_px": 0.469483525073361,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264331500244,
+      "processing_ms": 9.513384999991104,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.946682647999978,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7298276029003019,
+        "median_rms_px": 0.469483525073361,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264331500244,
+      "processing_ms": 0.018461000081515522,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 8.9757160260001,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.44077453570787173,
+        "median_rms_px": 0.4443542190053807,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264364861084,
+      "processing_ms": 8.8486859999648,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.005525113999965,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4273275760930715,
+        "median_rms_px": 0.4410826992316225,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264398222168,
+      "processing_ms": 9.662230999992971,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.03490677700006,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4366782886659329,
+        "median_rms_px": 0.4387451474901086,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264431583008,
+      "processing_ms": 9.243170999980066,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.063921833999984,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4730357635478336,
+        "median_rms_px": 0.4409719726822869,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264464944092,
+      "processing_ms": 8.723832999976366,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.08416156599992,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4730357635478336,
+        "median_rms_px": 0.4409719726822869,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264464944092,
+      "processing_ms": 0.01750899991748156,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.113366708000058,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7069021503398382,
+        "median_rms_px": 0.4457061645923626,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264498305176,
+      "processing_ms": 9.007333999988987,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.143155376000095,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.40736109853094726,
+        "median_rms_px": 0.4471660756095467,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264531666016,
+      "processing_ms": 9.352197999987766,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.172079953000093,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.66564124859522,
+        "median_rms_px": 0.47213707356737067,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264565027100,
+      "processing_ms": 8.754824000106964,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.201583945000039,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4792211740298546,
+        "median_rms_px": 0.47263519574839974,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264598387939,
+      "processing_ms": 9.304848000056154,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.231506524999986,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7069035052481751,
+        "median_rms_px": 0.4726703548243763,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264631749023,
+      "processing_ms": 9.722563999957856,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.260489471000028,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7127119398532032,
+        "median_rms_px": 0.47807679509202705,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264665109863,
+      "processing_ms": 8.877440999867758,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.280902646999948,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7127119398532032,
+        "median_rms_px": 0.47807679509202705,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264665109863,
+      "processing_ms": 0.031087000024854206,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.310968851000098,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7491620285872038,
+        "median_rms_px": 0.6598640436430999,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264698470947,
+      "processing_ms": 9.835826999960773,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.340343283000038,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6728275111127987,
+        "median_rms_px": 0.6728275111127987,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264731832031,
+      "processing_ms": 9.200380000038422,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.370866686999989,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4154370689775607,
+        "median_rms_px": 0.6717855616960686,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264765192871,
+      "processing_ms": 10.29008000000431,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.399386857000081,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7123704524315132,
+        "median_rms_px": 0.671016026665664,
+        "evaluations": 3
+      },
+      "image_stamp_ns": 1792748264798553955,
+      "processing_ms": 8.224021999922115,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.429161552000096,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6914771283231881,
+        "median_rms_px": 0.6838541442010589,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264831915039,
+      "processing_ms": 9.487451000040892,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.458884576999935,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7158005385606606,
+        "median_rms_px": 0.6914922595517504,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264865276123,
+      "processing_ms": 9.501815000021452,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.479180934999931,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7158005385606606,
+        "median_rms_px": 0.6914922595517504,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264865276123,
+      "processing_ms": 0.014825999869572115,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.50837462000004,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6450297596057231,
+        "median_rms_px": 0.6882215866587891,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264898636963,
+      "processing_ms": 9.002354000131163,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.537909316999958,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.42003287477988965,
+        "median_rms_px": 0.6945702852449837,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264931998047,
+      "processing_ms": 9.356480999940686,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.565828198999952,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7081807230041237,
+        "median_rms_px": 0.6947391700030797,
+        "evaluations": 3
+      },
+      "image_stamp_ns": 1792748264965359131,
+      "processing_ms": 7.740911999917444,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.5946010749999,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6971173031843443,
+        "median_rms_px": 0.6955734895654581,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748264998720215,
+      "processing_ms": 8.567569999968327,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.623705882999957,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7741977432721809,
+        "median_rms_px": 0.6937568879397575,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748265032081055,
+      "processing_ms": 8.747625000069092,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.64389396799993,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7741977432721809,
+        "median_rms_px": 0.6937568879397575,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748265032081055,
+      "processing_ms": 0.013851000176146044,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.672829100999934,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7318597666363645,
+        "median_rms_px": 0.7018078414290921,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748265065442139,
+      "processing_ms": 8.751078999921447,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.702001854999935,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.4341229487903993,
+        "median_rms_px": 0.6945257042890453,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748265098803223,
+      "processing_ms": 8.856950999870605,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.731345856999951,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6555204178325167,
+        "median_rms_px": 0.694508010855402,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748265132164307,
+      "processing_ms": 9.145110999952522,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.760361892999981,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7372931509624618,
+        "median_rms_px": 0.6946874986482368,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748265165525146,
+      "processing_ms": 8.946884999886606,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.780601486000023,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7372931509624618,
+        "median_rms_px": 0.6946874986482368,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748265165525146,
+      "processing_ms": 0.01518199997008196,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.809899289999976,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6752798071972433,
+        "median_rms_px": 0.6949688004995674,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748265198886230,
+      "processing_ms": 9.080648000008296,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.839409559999922,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.7165846420835278,
+        "median_rms_px": 0.7001038598444111,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748265232247314,
+      "processing_ms": 9.3153479999728,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.869611867000003,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.41324029636877124,
+        "median_rms_px": 0.6937835073675445,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748265265608154,
+      "processing_ms": 9.921091000023807,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.899897837000026,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6444688190977583,
+        "median_rms_px": 0.6739496570037765,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748265298969238,
+      "processing_ms": 10.015356999929281,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.928791082000089,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.43089575575555317,
+        "median_rms_px": 0.6633154240933818,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748265332330322,
+      "processing_ms": 8.706904000064242,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.958243437999954,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6900799131573239,
+        "median_rms_px": 0.6637543245726382,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748265365691162,
+      "processing_ms": 9.212286999854769,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 9.97844162499996,
+      "valid": false,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.6900799131573239,
+        "median_rms_px": 0.6637543245726382,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748265365691162,
+      "processing_ms": 0.014923999970051227,
+      "acquisition_error": "No images"
+    },
+    {
+      "elapsed_s": 10.007770602999926,
+      "valid": true,
+      "reason": "",
+      "estimator": {
+        "frames": 9,
+        "latest_rms_px": 0.42006480760768655,
+        "median_rms_px": 0.6661589036758698,
+        "evaluations": 4
+      },
+      "image_stamp_ns": 1792748265399052246,
+      "processing_ms": 9.139369999957125,
+      "acquisition_error": "No images"
+    }
+  ]
+}

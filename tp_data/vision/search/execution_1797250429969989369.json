@@ -1,0 +1,594 @@
+{
+  "outcome": "returned_to_search",
+  "failure": null,
+  "events": [
+    {
+      "phase": "recovery",
+      "time_unix_s": 1797250429.8527772,
+      "joints": {
+        "shoulder_pan_joint": 1.5704785585403442,
+        "shoulder_lift_joint": -2.094297071496481,
+        "elbow_joint": 0.6986635367022913,
+        "wrist_1_joint": -0.5239139360240479,
+        "wrist_2_joint": -1.5704644362079065,
+        "wrist_3_joint": 1.5712484121322632
+      },
+      "timings_s": [
+        {
+          "operation": "plan",
+          "completed": true,
+          "seconds": 2.5579399960006413,
+          "preceding_phases": [
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7928.901511667,
+              "service": "/move_group/get_parameters",
+              "attempt": 1,
+              "seconds": 0.020718548000331793,
+              "scope": "before_operation"
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7928.923778109,
+              "service": "/robot_state_publisher/get_parameters",
+              "attempt": 1,
+              "seconds": 0.020160466000561428,
+              "scope": "before_operation"
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7928.947443382,
+              "service": "/move_group/get_parameters",
+              "attempt": 1,
+              "seconds": 0.020329465000031632,
+              "scope": "before_operation"
+            },
+            {
+              "name": "discover_model",
+              "started_monotonic_s": 7928.900535554,
+              "seconds": 0.06888091400014673,
+              "scope": "before_operation"
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7928.980080481,
+              "service": "/controller_manager/list_controllers",
+              "attempt": 1,
+              "seconds": 0.02030948899937357,
+              "scope": "before_operation"
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7929.001729472,
+              "service": "/move_group/get_parameters",
+              "attempt": 1,
+              "seconds": 0.020257987000150024,
+              "scope": "before_operation"
+            },
+            {
+              "name": "calibration",
+              "started_monotonic_s": 7929.280934056,
+              "seconds": 0.1155573820005884,
+              "scope": "before_operation"
+            },
+            {
+              "name": "readiness",
+              "started_monotonic_s": 7928.969430099,
+              "seconds": 0.42709029799971177,
+              "scope": "before_operation"
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7929.476172515,
+              "service": "/get_planning_scene",
+              "attempt": 1,
+              "seconds": 0.004397726000206603,
+              "scope": "before_operation"
+            },
+            {
+              "name": "scene_snapshot",
+              "started_monotonic_s": 7929.400519745,
+              "seconds": 0.08099339199998212,
+              "scope": "before_operation"
+            },
+            {
+              "name": "measurement",
+              "started_monotonic_s": 7929.490672091,
+              "seconds": 0.10058309099986218,
+              "scope": "before_operation"
+            },
+            {
+              "name": "measurement",
+              "started_monotonic_s": 7929.79190738,
+              "seconds": 0.10084239599927969,
+              "scope": "before_operation"
+            },
+            {
+              "name": "stationary",
+              "started_monotonic_s": 7929.490667449,
+              "seconds": 0.4020960769994417,
+              "scope": "before_operation"
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7929.895565823,
+              "service": "/get_planning_scene",
+              "attempt": 1,
+              "seconds": 0.0030656520002594334,
+              "scope": "before_operation"
+            },
+            {
+              "name": "scene_snapshot",
+              "started_monotonic_s": 7929.89465288,
+              "seconds": 0.004890840999905777,
+              "scope": "before_operation"
+            },
+            {
+              "name": "measurement",
+              "started_monotonic_s": 7929.905275341,
+              "seconds": 0.10159081700021488,
+              "scope": "before_operation"
+            },
+            {
+              "name": "measurement",
+              "started_monotonic_s": 7930.20698311,
+              "seconds": 0.1005225610006164,
+              "scope": "before_operation"
+            },
+            {
+              "name": "stationary",
+              "started_monotonic_s": 7929.905269809,
+              "seconds": 0.4022480209996502,
+              "scope": "before_operation"
+            }
+          ],
+          "phases": [
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7930.312834798,
+              "service": "/move_group/get_parameters",
+              "attempt": 1,
+              "seconds": 0.002394297999671835
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7930.316147458,
+              "service": "/robot_state_publisher/get_parameters",
+              "attempt": 1,
+              "seconds": 0.00297184200007905
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7930.324545754,
+              "service": "/move_group/get_parameters",
+              "attempt": 1,
+              "seconds": 0.0029336710003917688
+            },
+            {
+              "name": "discover_model",
+              "started_monotonic_s": 7930.311876145,
+              "seconds": 0.017421409000235144
+            },
+            {
+              "name": "measurement",
+              "started_monotonic_s": 7930.329312801,
+              "seconds": 0.10183411700018041
+            },
+            {
+              "name": "measurement",
+              "started_monotonic_s": 7930.631247315,
+              "seconds": 0.10050064200004272
+            },
+            {
+              "name": "stationary",
+              "started_monotonic_s": 7930.329308448,
+              "seconds": 0.40245331400001305
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7930.733164924,
+              "service": "/compute_fk",
+              "attempt": 1,
+              "seconds": 0.0022802369994678884
+            },
+            {
+              "name": "fk",
+              "started_monotonic_s": 7930.731891699,
+              "seconds": 0.0036105950002820464
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7930.73619025,
+              "service": "/compute_fk",
+              "attempt": 1,
+              "seconds": 0.0021408940001492738
+            },
+            {
+              "name": "fk",
+              "started_monotonic_s": 7930.735510421,
+              "seconds": 0.002868710000257124
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7930.739840534,
+              "service": "/check_state_validity",
+              "attempt": 1,
+              "seconds": 0.0023046249998515123
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7930.742722947,
+              "service": "/get_planning_scene",
+              "attempt": 1,
+              "seconds": 0.0043336589997124975
+            },
+            {
+              "name": "scene_snapshot",
+              "started_monotonic_s": 7930.742171953,
+              "seconds": 0.0059224979995633475
+            },
+            {
+              "name": "scene_hash",
+              "started_monotonic_s": 7930.742167066,
+              "seconds": 0.0071872550006446545
+            },
+            {
+              "name": "planner",
+              "started_monotonic_s": 7930.751640028,
+              "service": "/plan_kinematic_path",
+              "attempt": 1,
+              "seconds": 0.031231267000293883
+            },
+            {
+              "name": "dynamics_fit",
+              "started_monotonic_s": 7930.784531473,
+              "seconds": 0.6366673349994016
+            },
+            {
+              "name": "collision_check",
+              "started_monotonic_s": 7931.430617792,
+              "samples": 477,
+              "seconds": 0.41621248600040417
+            },
+            {
+              "name": "path_validation",
+              "started_monotonic_s": 7931.423891689,
+              "seconds": 0.4236312530001669
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7931.849081665,
+              "service": "/compute_fk",
+              "attempt": 1,
+              "seconds": 0.003598115999920992
+            },
+            {
+              "name": "fk",
+              "started_monotonic_s": 7931.847757219,
+              "seconds": 0.004995453999981692
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7931.853713172,
+              "service": "/get_planning_scene",
+              "attempt": 1,
+              "seconds": 0.005235014999925625
+            },
+            {
+              "name": "scene_snapshot",
+              "started_monotonic_s": 7931.85279305,
+              "seconds": 0.007046763999824179
+            },
+            {
+              "name": "scene_hash",
+              "started_monotonic_s": 7931.852788516,
+              "seconds": 0.007343962000049942
+            },
+            {
+              "name": "measurement",
+              "started_monotonic_s": 7931.860144059,
+              "seconds": 0.10134251500039682
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7931.962535144,
+              "service": "/controller_manager/list_controllers",
+              "attempt": 1,
+              "seconds": 0.0031280200000765035
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7931.966461643,
+              "service": "/move_group/get_parameters",
+              "attempt": 1,
+              "seconds": 0.004137937999985297
+            },
+            {
+              "name": "calibration",
+              "started_monotonic_s": 7932.174749829,
+              "seconds": 0.14558241000031558
+            },
+            {
+              "name": "readiness",
+              "started_monotonic_s": 7931.961516516,
+              "seconds": 0.35884284299936553
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7932.327527321,
+              "service": "/get_planning_scene",
+              "attempt": 1,
+              "seconds": 0.0035714690002350835
+            },
+            {
+              "name": "scene_snapshot",
+              "started_monotonic_s": 7932.326604586,
+              "seconds": 0.00558190999981889
+            },
+            {
+              "name": "display",
+              "started_monotonic_s": 7932.364773083,
+              "seconds": 0.5005198899998504
+            }
+          ]
+        },
+        {
+          "operation": "execute",
+          "completed": true,
+          "seconds": 14.815550327999517,
+          "preceding_phases": [],
+          "phases": [
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7962.117446675,
+              "service": "/get_planning_scene",
+              "attempt": 1,
+              "seconds": 0.008233057000325061
+            },
+            {
+              "name": "scene_snapshot",
+              "started_monotonic_s": 7962.116513776,
+              "seconds": 0.009933518000252661
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7962.14471328,
+              "service": "/move_group/get_parameters",
+              "attempt": 1,
+              "seconds": 0.004278062999219401
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7962.149863288,
+              "service": "/robot_state_publisher/get_parameters",
+              "attempt": 1,
+              "seconds": 0.0035696340000868076
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7962.157866407,
+              "service": "/move_group/get_parameters",
+              "attempt": 1,
+              "seconds": 0.0055640319997110055
+            },
+            {
+              "name": "discover_model",
+              "started_monotonic_s": 7962.143683625,
+              "seconds": 0.02123199899961037
+            },
+            {
+              "name": "measurement",
+              "started_monotonic_s": 7962.164932212,
+              "seconds": 0.10207511899989186
+            },
+            {
+              "name": "measurement",
+              "started_monotonic_s": 7962.469335757,
+              "seconds": 0.10325230499984173
+            },
+            {
+              "name": "stationary",
+              "started_monotonic_s": 7962.16492775,
+              "seconds": 0.4076749320001909
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7962.5866528,
+              "service": "/controller_manager/list_controllers",
+              "attempt": 1,
+              "seconds": 0.00458872200033511
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7962.592181778,
+              "service": "/move_group/get_parameters",
+              "attempt": 1,
+              "seconds": 0.004161198000474542
+            },
+            {
+              "name": "calibration",
+              "started_monotonic_s": 7962.802887474,
+              "seconds": 0.202352590999908
+            },
+            {
+              "name": "readiness",
+              "started_monotonic_s": 7962.585514697,
+              "seconds": 0.41976456100019277
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7963.006299259,
+              "service": "/get_planning_scene",
+              "attempt": 1,
+              "seconds": 0.007560627000202658
+            },
+            {
+              "name": "scene_snapshot",
+              "started_monotonic_s": 7963.005298009,
+              "seconds": 0.009417110999493161
+            },
+            {
+              "name": "scene_hash",
+              "started_monotonic_s": 7963.005291456,
+              "seconds": 0.009703345999696467
+            },
+            {
+              "name": "collision_check",
+              "started_monotonic_s": 7963.024446609,
+              "samples": 477,
+              "seconds": 0.5399341379998077
+            },
+            {
+              "name": "path_validation",
+              "started_monotonic_s": 7963.015009868,
+              "seconds": 0.5500558020003155
+            },
+            {
+              "name": "measurement",
+              "started_monotonic_s": 7963.56509075,
+              "seconds": 0.10240056199927494
+            },
+            {
+              "name": "measurement",
+              "started_monotonic_s": 7963.870050163,
+              "seconds": 0.10268621500017616
+            },
+            {
+              "name": "stationary",
+              "started_monotonic_s": 7963.565086272,
+              "seconds": 0.40766410599917435
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7963.973775707,
+              "service": "/controller_manager/list_controllers",
+              "attempt": 1,
+              "seconds": 0.004905705000055605
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7963.979515638,
+              "service": "/move_group/get_parameters",
+              "attempt": 1,
+              "seconds": 0.003798801000812091
+            },
+            {
+              "name": "calibration",
+              "started_monotonic_s": 7964.190877981,
+              "seconds": 0.15664220100006787
+            },
+            {
+              "name": "readiness",
+              "started_monotonic_s": 7963.97278444,
+              "seconds": 0.3747697649996553
+            },
+            {
+              "name": "rpc",
+              "started_monotonic_s": 7964.34855918,
+              "service": "/get_planning_scene",
+              "attempt": 1,
+              "seconds": 0.007004940000115312
+            },
+            {
+              "name": "scene_snapshot",
+              "started_monotonic_s": 7964.347605149,
+              "seconds": 0.008760497999901418
+            },
+            {
+              "name": "scene_hash",
+              "started_monotonic_s": 7964.347590815,
+              "seconds": 0.00904292599989276
+            },
+            {
+              "name": "motion",
+              "seconds": 12.36376627699974
+            },
+            {
+              "name": "measurement",
+              "started_monotonic_s": 7976.723314548,
+              "seconds": 0.10209330999987287
+            },
+            {
+              "name": "measurement",
+              "started_monotonic_s": 7976.826149219,
+              "seconds": 0.10232270500000595
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "detection_progress": {},
+  "total_visits": 1,
+  "dropped_oldest_events": 0,
+  "gripper_io_sent": false,
+  "search_only": true,
+  "scene_validation": {
+    "scene_hash": "69aa7fd54e2ebf7a7ddbce78f57d5ba1a423b3e0057addcafcd4fa64af53a559",
+    "scene_contract_schema": 1,
+    "table_object_ids": [
+      "table_search_envelope"
+    ],
+    "tool_attachment_ids": [
+      "tool_search_assembly"
+    ],
+    "scene_contract_sha256": "0e27f0ed362208675993f8c2ae530c35846231f3afa7355b97d9d036884ee7a2"
+  },
+  "raster": {
+    "schema": 1,
+    "kind": "base_only_search_v1",
+    "centre_joints_rad": {
+      "shoulder_pan_joint": 1.5707963267948966,
+      "shoulder_lift_joint": -2.0943951023931953,
+      "elbow_joint": 0.6983062337229312,
+      "wrist_1_joint": -0.5235987755982988,
+      "wrist_2_joint": -1.5707963267948966,
+      "wrist_3_joint": 1.5707963267948966
+    },
+    "axes_rad": {
+      "shoulder_pan_joint": [
+        0.0,
+        0.26179938779914935,
+        0.5235987755982989,
+        0.7853981633974483,
+        1.0471975511965979,
+        1.3089969389957472,
+        1.5707963267948966,
+        1.832595714594046,
+        2.0943951023931953,
+        2.356194490192345,
+        2.617993877991494,
+        2.879793265790644,
+        3.141592653589793
+      ],
+      "wrist_2_joint": [
+        -1.5707963267948966
+      ],
+      "wrist_3_joint": [
+        1.5707963267948966
+      ]
+    },
+    "order_slow_to_fast": [
+      "shoulder_pan_joint",
+      "wrist_2_joint",
+      "wrist_3_joint"
+    ],
+    "half_ranges_deg": {
+      "shoulder_pan_joint": 90.0,
+      "wrist_2_joint": 0.0,
+      "wrist_3_joint": 0.0
+    },
+    "step_deg": 15.0,
+    "target_count": 13,
+    "robot_motion": false,
+    "validated_motion_path": false,
+    "limitations": [
+      "This compact specification is not a trajectory or an executable plan.",
+      "Recovery, centre-to-first-view and every transition require collision-checked planning.",
+      "Wrist3 revolution count is preserved without angle wrapping.",
+      "Observed objects can end the search early; complete raster coverage is not guaranteed."
+    ]
+  },
+  "configured_scene_collision_checks": true,
+  "execution_backend": "moveit"
+}

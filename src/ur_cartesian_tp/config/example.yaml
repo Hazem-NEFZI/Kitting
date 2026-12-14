@@ -1,0 +1,9 @@
+# Documentation of CLI defaults, not a ROS parameter file.
+reference_frame: base_link
+tool_frame: tool0
+planning_group: ur_manipulator
+controller: scaled_joint_trajectory_controller
+velocity_scaling: 0.05
+acceleration_scaling: 0.05
+workspace_m: [-0.6, -0.6, -0.1, 0.6, 0.6, 0.9]
+# Bounds are a target filter, not a table/hardware collision model.

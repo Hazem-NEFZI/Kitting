@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "kind": "conservative_collision_geometry_draft",
+  "source_measurements": "workspace_measurements_20261126.json",
+  "robot_motion": false,
+  "environment_verified": false,
+  "applied_to_moveit": false,
+  "table_orientation_required_for_this_envelope": false,
+  "table": {
+    "frame": "base_link",
+    "primitive": "cylinder",
+    "height_m": 0.05,
+    "radius_m": 0.71,
+    "farthest_table_corner_from_base_m": 0.7032780389006897,
+    "draft_centre_m": [
+      0,
+      0,
+      -0.025
+    ],
+    "assumption": "Tabletop coincides with base_link Z=0; must verify the mount-frame reference before applying.",
+    "construction": "Circular over-approximation enclosing all rotations of the reported rectangle around the reported base centre; at least 5 mm radial margin.",
+    "limitation": "Also blocks space outside the actual table; does not model above-table fixtures, table legs or other equipment."
+  },
+  "gripper": {
+    "reported_enclosing_dimensions_m": [
+      0.09,
+      0.06,
+      0.15
+    ],
+    "pose_in_tool0": null,
+    "camera_mount_connectors_cables_included": false,
+    "limitation": "Dimensions recorded only; upper reference and assembly envelope remain unverified."
+  },
+  "physical_execution_ready": false,
+  "remaining_geometry": [
+    "Complete mounted assembly envelope and its transform",
+    "Obstacles along recovery and search routes",
+    "Mount-frame tabletop-height verification"
+  ]
+}

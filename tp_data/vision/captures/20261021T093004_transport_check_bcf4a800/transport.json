@@ -1,0 +1,87 @@
+{
+  "robot_motion": false,
+  "results": {
+    "best_effort": {
+      "image_publishers": [
+        {
+          "node": "/camera/camera",
+          "reliability": "ReliabilityPolicy.RELIABLE",
+          "durability": "DurabilityPolicy.TRANSIENT_LOCAL"
+        }
+      ],
+      "images": {
+        "frames": 232,
+        "effective_fps": 19.31952903718843,
+        "max_arrival_gap_ms": 367.53281999972387,
+        "max_sensor_gap_ms": 366.922607,
+        "max_age_ms": 34.801051,
+        "stale_frames": 0,
+        "future_frames": 0,
+        "passed": false
+      },
+      "camera_info": {
+        "frames": 360,
+        "effective_fps": 29.978579540464807,
+        "max_arrival_gap_ms": 34.827160000531876,
+        "max_sensor_gap_ms": 33.360596,
+        "max_age_ms": 35.184398,
+        "stale_frames": 0,
+        "future_frames": 0,
+        "passed": true
+      },
+      "matched_pairs": {
+        "frames": 232,
+        "effective_fps": 19.31952903718843,
+        "max_arrival_gap_ms": 367.6641590000145,
+        "max_sensor_gap_ms": 366.922607,
+        "max_age_ms": 35.59612,
+        "stale_frames": 0,
+        "future_frames": 0,
+        "passed": false
+      },
+      "last_acquisition_error": "No image/CameraInfo pair received"
+    },
+    "reliable": {
+      "image_publishers": [
+        {
+          "node": "/camera/camera",
+          "reliability": "ReliabilityPolicy.RELIABLE",
+          "durability": "DurabilityPolicy.TRANSIENT_LOCAL"
+        }
+      ],
+      "images": {
+        "frames": 360,
+        "effective_fps": 29.978661638325125,
+        "max_arrival_gap_ms": 44.597635000172886,
+        "max_sensor_gap_ms": 33.359619,
+        "max_age_ms": 45.188484,
+        "stale_frames": 0,
+        "future_frames": 0,
+        "passed": true
+      },
+      "camera_info": {
+        "frames": 360,
+        "effective_fps": 29.978661638325125,
+        "max_arrival_gap_ms": 34.8952599997574,
+        "max_sensor_gap_ms": 33.359619,
+        "max_age_ms": 35.764004,
+        "stale_frames": 0,
+        "future_frames": 0,
+        "passed": true
+      },
+      "matched_pairs": {
+        "frames": 360,
+        "effective_fps": 29.978661638325125,
+        "max_arrival_gap_ms": 44.747490999725414,
+        "max_sensor_gap_ms": 33.359619,
+        "max_age_ms": 45.498287999999995,
+        "stale_frames": 0,
+        "future_frames": 0,
+        "passed": true
+      },
+      "last_acquisition_error": "No image/CameraInfo pair received"
+    }
+  },
+  "recommended_qos": "reliable",
+  "next_step": "Run check-feedback with the recommended QoS before any motion."
+}

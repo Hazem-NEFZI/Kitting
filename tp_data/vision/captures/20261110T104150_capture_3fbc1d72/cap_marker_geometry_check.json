@@ -1,0 +1,9 @@
+{
+  "robot_motion": false,
+  "status": "rejected_oblique_cap",
+  "normalized_axis_ratio": 0.7863935270243977,
+  "required_minimum": 0.8,
+  "expected_cap_height_above_marker_mm": 122,
+  "source_image": "image.png",
+  "limitation": "No height comparison computed; retain existing obliqueness rejection."
+}

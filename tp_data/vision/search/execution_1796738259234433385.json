@@ -1,0 +1,127 @@
+{
+  "outcome": "targets_remembered",
+  "failure": null,
+  "events": [
+    {
+      "phase": "recovery",
+      "time_unix_s": 1796738221.2236936,
+      "joints": {
+        "shoulder_pan_joint": 1.5710259675979614,
+        "shoulder_lift_joint": -2.0942541561522425,
+        "elbow_joint": 0.6985819975482386,
+        "wrist_1_joint": -0.5230880540660401,
+        "wrist_2_joint": -1.5705159346209925,
+        "wrist_3_joint": 1.5711177587509155
+      }
+    },
+    {
+      "phase": "sweep",
+      "view_index": 1,
+      "time_unix_s": 1796738229.641642,
+      "joints": {
+        "shoulder_pan_joint": 1.3094440698623657,
+        "shoulder_lift_joint": -2.0945755443968714,
+        "elbow_joint": 0.698618237172262,
+        "wrist_1_joint": -0.5233768981746216,
+        "wrist_2_joint": -1.5703437964068812,
+        "wrist_3_joint": 1.570965051651001
+      }
+    }
+  ],
+  "detection_progress": {
+    "confirmation": "READY",
+    "confirmed_roles": [
+      "marker",
+      "bottle"
+    ],
+    "sample_counts": {
+      "marker": 20,
+      "bottle": 20
+    },
+    "marker_seen": true,
+    "bottle_seen": false,
+    "rejection_counts": {
+      "Marker 0 not decoded; visible IDs: []": 5,
+      "No unambiguous upright/lying bottle candidate": 5,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.21', 'Horizontal marker reprojection error exceeds 1.5 px: 2.21']": 1,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 1.73', 'Horizontal marker reprojection error exceeds 1.5 px: 1.73']": 2,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 1.78', 'Horizontal marker reprojection error exceeds 1.5 px: 1.78']": 1,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.08', 'Horizontal marker reprojection error exceeds 1.5 px: 2.08']": 1,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.26', 'Horizontal marker reprojection error exceeds 1.5 px: 2.26']": 1,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 2.28', 'Horizontal marker reprojection error exceeds 1.5 px: 2.28']": 1,
+      "No valid horizontal marker fit: ['Horizontal marker reprojection error exceeds 1.5 px: 1.74', 'Horizontal marker reprojection error exceeds 1.5 px: 1.74']": 1
+    }
+  },
+  "total_visits": 2,
+  "dropped_oldest_events": 0,
+  "gripper_io_sent": false,
+  "search_only": true,
+  "scene_validation": {
+    "scene_hash": "35d7b0a62cbd619fde682fd50fe259327c31755dff437f0b754659943513e9ed",
+    "scene_contract_schema": 1,
+    "table_object_ids": [
+      "table_search_envelope"
+    ],
+    "tool_attachment_ids": [
+      "tool_search_assembly"
+    ],
+    "scene_contract_sha256": "bc1f9be78c71310db62e7130b7611b12651209bb1a02f3510b21e1cfa06db89c"
+  },
+  "raster": {
+    "schema": 1,
+    "kind": "base_only_search_v1",
+    "centre_joints_rad": {
+      "shoulder_pan_joint": 1.5707963267948966,
+      "shoulder_lift_joint": -2.0943951023931953,
+      "elbow_joint": 0.6983062337229312,
+      "wrist_1_joint": -0.5235987755982988,
+      "wrist_2_joint": -1.5707963267948966,
+      "wrist_3_joint": 1.5707963267948966
+    },
+    "axes_rad": {
+      "shoulder_pan_joint": [
+        0.0,
+        0.26179938779914935,
+        0.5235987755982989,
+        0.7853981633974483,
+        1.0471975511965979,
+        1.3089969389957472,
+        1.5707963267948966,
+        1.832595714594046,
+        2.0943951023931953,
+        2.356194490192345,
+        2.617993877991494,
+        2.879793265790644,
+        3.141592653589793
+      ],
+      "wrist_2_joint": [
+        -1.5707963267948966
+      ],
+      "wrist_3_joint": [
+        1.5707963267948966
+      ]
+    },
+    "order_slow_to_fast": [
+      "shoulder_pan_joint",
+      "wrist_2_joint",
+      "wrist_3_joint"
+    ],
+    "half_ranges_deg": {
+      "shoulder_pan_joint": 90.0,
+      "wrist_2_joint": 0.0,
+      "wrist_3_joint": 0.0
+    },
+    "step_deg": 15.0,
+    "target_count": 13,
+    "robot_motion": false,
+    "validated_motion_path": false,
+    "limitations": [
+      "This compact specification is not a trajectory or an executable plan.",
+      "Recovery, centre-to-first-view and every transition require collision-checked planning.",
+      "Wrist3 revolution count is preserved without angle wrapping.",
+      "Observed objects can end the search early; complete raster coverage is not guaranteed."
+    ]
+  },
+  "configured_scene_collision_checks": true,
+  "execution_backend": "moveit"
+}

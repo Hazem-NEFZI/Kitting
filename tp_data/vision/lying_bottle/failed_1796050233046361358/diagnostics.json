@@ -1,0 +1,11 @@
+{
+  "robot_motion": false,
+  "grasp_authorized": false,
+  "rejection_counts": {
+    "Waiting for joints covering the image timestamp": 1,
+    "Need exactly one destination marker 0 with pose; decoded IDs: []": 297,
+    "Image/joint timing differs by more than 5 ms": 1
+  },
+  "last_decoded_ids": [],
+  "image_file": "image.png"
+}

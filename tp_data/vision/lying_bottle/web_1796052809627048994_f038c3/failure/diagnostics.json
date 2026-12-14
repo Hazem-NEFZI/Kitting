@@ -1,0 +1,73 @@
+{
+  "robot_motion": false,
+  "grasp_authorized": false,
+  "rejection_counts": {
+    "Waiting for measured joints": 42,
+    "Waiting for joints covering the image timestamp": 1,
+    "Need exactly one destination marker 0 with pose; decoded IDs: []": 241
+  },
+  "last_decoded_ids": [],
+  "image_file": "image.png",
+  "evidence": {
+    "image_stamp_ns": 1796052820590738770,
+    "joints": {
+      "shoulder_pan_joint": 1.5535130500793457,
+      "shoulder_lift_joint": -1.7185703716673792,
+      "elbow_joint": 0.5610397497760218,
+      "wrist_1_joint": -0.6013854306987305,
+      "wrist_2_joint": -1.4932869116412562,
+      "wrist_3_joint": 1.5284451246261597
+    },
+    "calibration": {
+      "width": 640,
+      "height": 480,
+      "frame_id": "camera_color_optical_frame",
+      "distortion_model": "plumb_bob",
+      "k": [
+        603.71875,
+        0.0,
+        329.0629577636719,
+        0.0,
+        603.6610107421875,
+        243.52255249023438,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "d": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "T_base_camera": [
+      [
+        0.9988509518704551,
+        -0.02277816662606757,
+        -0.04216551994984903,
+        -0.16592497029472164
+      ],
+      [
+        -0.014442711077279697,
+        -0.9819954706133938,
+        0.18835154310893587,
+        0.22658189073436735
+      ],
+      [
+        -0.04569665244002272,
+        -0.1875261336985706,
+        -0.9811960890341144,
+        0.49769209697749167
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "markers": []
+  }
+}
